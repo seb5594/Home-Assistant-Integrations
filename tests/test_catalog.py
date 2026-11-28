@@ -1,11 +1,12 @@
 """Validate the checked-in public catalog and its presentation."""
 
+import html
 import json
 import re
 import unittest
 from pathlib import Path
 
-from scripts.sync_catalog import render_readme
+from scripts.sync_catalog import localized_readme, render_readme
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -17,8 +18,14 @@ class CatalogTests(unittest.TestCase):
     def test_readme_is_reproducible_and_uses_friendly_names(self):
         rendered = render_readme(self.items)
         self.assertEqual(rendered, (ROOT / "README.md").read_text("utf-8"))
+        german = render_readme(self.items, language="de")
+        self.assertEqual(german, (ROOT / "README.de.md").read_text("utf-8"))
+        self.assertNotIn("| ---", rendered)
+        self.assertNotIn("| ---", german)
+        self.assertIn("README.de.md", rendered)
+        self.assertIn("README.md", german)
         for item in self.items:
-            self.assertIn(f'height="48" alt=""> {item["name"]}', rendered)
+            self.assertIn(f'height="48" alt=""> {html.escape(item["name"], quote=False)}', rendered)
             self.assertNotIn(f"### [{item['domain']}]", rendered)
             self.assertTrue((ROOT / item["logo"]).is_file())
 
@@ -33,15 +40,28 @@ class CatalogTests(unittest.TestCase):
             },
         }
         rendered = render_readme(items, statistics)
-        self.assertIn("| ☑ | [1,200]", rendered)
-        self.assertIn("| ☐ | [34]", rendered)
-        self.assertIn("**1 / 2** | **1,234**", rendered)
+        self.assertIn("Marketplace listed", rendered)
+        self.assertIn("Custom repository", rendered)
+        self.assertIn("**1 / 2 Marketplace**", rendered)
+        self.assertIn("**Total downloads: 1,234**", rendered)
+        self.assertIn("Downloads gesamt: 1.234", render_readme(items, statistics, "de"))
         self.assertIn("2026-11-20", rendered)
 
     def test_missing_statistics_are_unknown_instead_of_zero(self):
         rendered = render_readme(self.items[:1], {})
-        self.assertIn("| — | [—]", rendered)
-        self.assertNotIn("**Total", rendered)
+        self.assertIn("Marketplace status unknown", rendered)
+        self.assertIn("**Total downloads: —**", rendered)
+
+    def test_language_selection(self):
+        files = {"README.md": b"# English\n\nEnglish summary.",
+                 "README.de.md": "# Deutsch\n\nDeutsche Beschreibung.".encode()}
+        self.assertEqual(localized_readme(files, "fallback", "de"),
+                         {"description": "Deutsche Beschreibung.", "path": "README.de.md"})
+        self.assertEqual(localized_readme(files, "fallback", "en")["path"], "README.md")
+        files.pop("README.de.md")
+        self.assertEqual(localized_readme(files, "fallback", "de"),
+                         {"description": "English summary.", "path": "README.md"})
+        self.assertEqual(localized_readme({}, "fallback", "de")["description"], "fallback")
 
     def test_lock_and_gitmodules_agree(self):
         legacy = json.loads((ROOT / ".github/catalog.json").read_text("utf-8"))

@@ -16,6 +16,16 @@
     },
     "homeassistant": "2022.8.0",
     "description": "A custom Home Assistant component for predicting when to change car tires based on the season",
+    "readmes": {
+      "en": {
+        "description": "Tells you when it is time to switch between summer and winter tires. The integration combines the winter tire rules of your country (many of them have fixed dates, some only apply when the roads are wintry), the weather forecast or your own outdoor temperature sensor, and the plain calendar. The result is a sensor you can use in automations, plus an optional persistent notification when the tires on your car no longer match the season.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Sagt dir, wann es Zeit ist, zwischen Sommer- und Winterreifen zu wechseln. Die Integration verbindet die Winterreifen-Regeln deines Landes (manche gelten zu festen Terminen, andere nur bei winterlichen Straßen), die Wettervorhersage oder deinen eigenen Außentemperatursensor und den Kalender. Heraus kommt ein Sensor für Automatisierungen und, wenn du willst, eine dauerhafte Benachrichtigung, sobald die montierten Reifen nicht mehr zur Jahreszeit passen.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "60 passed",
@@ -39,6 +49,16 @@
     },
     "homeassistant": "2023.6.0",
     "description": "Home Assistant / HACS integration for smart cat litter boxes that use the UBPet / AIRROBO cloud: UPET, UBPet, AIR PET, AIRROBO, Robotail and Meowant. Multi-account, multi-region, 20 languages, MQTT push and visit statistics.",
+    "readmes": {
+      "en": {
+        "description": "A Home Assistant integration for smart cat litter boxes that share the UBPet / AIRROBO cloud API: **UPET, UBPet, AIR PET, AIRROBO, Robotail and Meowant**. Several accounts, providers and account regions run side by side in one integration, each with its own connection.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Eine Home-Assistant-Integration für smarte Katzenklos, die dieselbe Cloud-API nutzen: **UPET, UBPet, AIR PET, AIRROBO, Robotail und Meowant**. Mehrere Konten, Anbieter und Kontoregionen laufen nebeneinander in einer Integration, jedes mit eigener Verbindung.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "165 passed",
@@ -62,6 +82,16 @@
     },
     "homeassistant": "2021.11.5",
     "description": "Home Assistant custom component to find cigarettes vending machines around your home location or next one by person entity",
+    "readmes": {
+      "en": {
+        "description": "Find the nearest **mapped** cigarette vending machines from a Home Assistant location or a person's current coordinates. OpenStreetMap/Overpass supplies international coverage without an API key. The integration cannot promise that every real machine is mapped, still operating, or accessible at the time of your visit.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Die Integration sucht den nächsten **in OpenStreetMap erfassten** Zigarettenautomaten am Standort von Home Assistant oder einer Person. Über Overpass ist die Suche international und ohne API-Schlüssel möglich. Die Standorte sind nicht vollständig; Betrieb und Zugänglichkeit eines Automaten lassen sich daraus nicht garantieren.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "4 passed",
@@ -85,6 +115,16 @@
     },
     "homeassistant": "2024.7.0",
     "description": "A custom Home Assistant component to modify the config entry option permission hidden by a gear to allow regular users to see and set integration settings",
+    "readmes": {
+      "en": {
+        "description": "A custom Home Assistant component to modify the config entry option permission hidden by a gear, to allow regular users to see and set integration settings.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Eine Home-Assistant-Komponente, die das hinter dem Zahnrad versteckte Recht für die Optionen eines Konfigurationseintrags erweitert, damit auch normale Benutzer Einstellungen einer Integration sehen und ändern können.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "90 passed",
@@ -108,6 +148,16 @@
     },
     "homeassistant": "2023.7.0",
     "description": "Translate custom Home Assistant integrations with DeepL, phrase selection, usage previews and recoverable originals.",
+    "readmes": {
+      "en": {
+        "description": "Translate individual phrases in HACS integrations from within Home Assistant. Compare source and target text, fill missing phrases or retranslate a selection using your existing DeepL or Google Translator account, or both.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Ergänze die Übersetzungen deiner HACS-Integrationen direkt in Home Assistant. Du siehst Quelltext und vorhandene Übersetzung nebeneinander und entscheidest für jede Phrase, ob DeepL oder Google Übersetzer sie bearbeiten soll.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "14 passed",
@@ -131,6 +181,16 @@
     },
     "homeassistant": "2023.7.0",
     "description": "DeepL translation for Home Assistant: API and MCP backends, structured text translation, caching and usage sensors.",
+    "readmes": {
+      "en": {
+        "description": "Use DeepL from anywhere in Home Assistant: translate texts and files from automations, scripts, dashboards or other integrations, and keep an eye on how much of your character quota is left. It works with the free API plan (keys ending in `:fx`) as well as with a regular DeepL API subscription.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "DeepL überall in Home Assistant nutzen: Texte und Dateien aus Automatisierungen, Skripten, Dashboards oder anderen Integrationen übersetzen und im Blick behalten, wie viel vom Zeichenkontingent noch übrig ist. Die Integration funktioniert mit dem kostenlosen API-Tarif (Schlüssel enden auf `:fx`) und mit einem regulären DeepL-API-Abo.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "40 passed",
@@ -154,6 +214,16 @@
     },
     "homeassistant": "2026.5.0",
     "description": "Home Assistant / HACS integration for network/usb/serial/bluetooth  thermal printers",
+    "readmes": {
+      "en": {
+        "description": "Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, USB, bluetooth, or serial thermal printer and start printing in minutes.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, USB, bluetooth, or serial thermal printer and start printing in minutes.",
+        "path": "README.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "",
     "tests": "",
@@ -177,6 +247,16 @@
     },
     "homeassistant": "2024.12.0",
     "description": "Design and print labels, shopping lists, QR codes and notes on ESC/POS thermal printers – with a Material designer panel for Home Assistant.",
+    "readmes": {
+      "en": {
+        "description": "**▶ Try the live demo** – the real designer in your browser, no installation needed. Nothing is printed there; \"Print\" saves a PNG.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "**▶ Live-Demo ausprobieren** – der echte Designer im Browser, ohne Installation. Gedruckt wird dort nichts; „Drucken“ speichert ein PNG.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "20 passed",
@@ -200,6 +280,16 @@
     },
     "homeassistant": "2023.7.0",
     "description": "Google Translator for Home Assistant",
+    "readmes": {
+      "en": {
+        "description": "Use Google Translate from anywhere in Home Assistant: translate texts and structured files from automations, scripts, dashboards or other integrations, and keep an eye on how many characters you have used this month. It works **without an account**, and with an API key for the official Cloud Translation API if you want a service with a contract.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Nutze Google Übersetzer überall in Home Assistant: Übersetze Texte und strukturierte Dateien aus Automatisierungen, Skripten, Dashboards oder anderen Integrationen und behalte im Blick, wie viele Zeichen du diesen Monat verbraucht hast. Es funktioniert **ohne Konto** und mit einem API-Schlüssel für die offizielle Cloud Translation API, wenn du einen Dienst mit Vertrag möchtest.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "23 passed",
@@ -223,6 +313,16 @@
     },
     "homeassistant": "2022.8.0",
     "description": "Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no extra apps required.",
+    "readmes": {
+      "en": {
+        "description": "Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no app required.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no app required.",
+        "path": "README.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "15 passed",
@@ -246,6 +346,16 @@
     },
     "homeassistant": "2023.2.0",
     "description": "A custom integration for Ninebot and Xiaomi E-Scooter's in Home Assistant",
+    "readmes": {
+      "en": {
+        "description": "Local Home Assistant integration for Ninebot/Segway e-scooters and compatible Xiaomi models. No cloud account required.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Local Home Assistant integration for Ninebot/Segway e-scooters and compatible Xiaomi models. No cloud account required.",
+        "path": "README.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "328 passed",
@@ -269,6 +379,16 @@
     },
     "homeassistant": "2023.7.0",
     "description": "Home Assistant custom component for the enterprise software Perdis by INIT",
+    "readmes": {
+      "en": {
+        "description": "I wanted my duty roster in Home Assistant: when I have to get up, when the shift starts, how long the rest will be – without opening the portal all the time. So I built this integration. If you feel the same, feel free to use it.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Ich wollte meinen Dienstplan in Home Assistant haben: wann ich aufstehen muss, wann der Dienst anfängt, wie lang die Ruhezeit wird – ohne ständig im Portal nachzuschauen. Also habe ich mir diese Integration gebaut. Wenn es dir genauso geht, nutz sie gern.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "74 passed",
@@ -292,6 +412,16 @@
     },
     "homeassistant": "2022.4.0",
     "description": "A extended integration of the builtin pulseaudio_loopback component from home assistant core to fullfill my needs",
+    "readmes": {
+      "en": {
+        "description": "This is a custom component for Home Assistant that extends the original PulseAudio Loopback integration by adding advanced audio routing parameters.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "This is a custom component for Home Assistant that extends the original PulseAudio Loopback integration by adding advanced audio routing parameters.",
+        "path": "README.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "",
@@ -315,6 +445,16 @@
     },
     "homeassistant": "2021.12.0",
     "description": "Home Assistant custom integration to create progressive web apps (pwa)",
+    "readmes": {
+      "en": {
+        "description": "Want a kitchen dashboard on a wall tablet, a garden view on your phone, or a few controls for visitors? PWA Web-App Studio turns an existing Home Assistant dashboard or a selection of Lovelace cards into a web app. Each app gets its own link, icon, colors and access settings.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Du willst dein Küchen-Dashboard aufs Wandtablet holen, den Garten vom Handy aus im Blick behalten oder Besuchern ein paar Bedienelemente freigeben? Mit PWA Web-App Studio machst du aus einem Home-Assistant-Dashboard oder aus einzelnen Lovelace-Karten eine Web-App. Jede App bekommt einen eigenen Link, ein eigenes Symbol, eigene Farben und eine eigene Freigabe.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "2 passed",
@@ -338,6 +478,16 @@
     },
     "homeassistant": "2026.11.0",
     "description": "Home Assistant custom component for GTA 6 by Rockstar Games",
+    "readmes": {
+      "en": {
+        "description": "Track your GTA VI progress and turn game activity into Home Assistant automations. Rockstar &amp; Leonida Companion is a community integration that can run with just the local tracker. Existing gaming entities add play detection and session tracking.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Die Home-Assistant-Integration erfasst deinen GTA-VI-Fortschritt und meldet, wenn du spielst. Du kannst die Checklisten auch ohne verknüpfte Konsole verwenden.",
+        "path": "README.de.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "",
@@ -361,6 +511,16 @@
     },
     "homeassistant": "2026.3.0",
     "description": "Custom integration to prevent vacuum map changes by default vacuum.start action",
+    "readmes": {
+      "en": {
+        "description": "Makes `vacuum.start` clean your rooms one by one instead of running the vendor's \"full clean\", so your saved floor plan stays untouched.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Makes `vacuum.start` clean your rooms one by one instead of running the vendor's \"full clean\", so your saved floor plan stays untouched.",
+        "path": "README.md"
+      }
+    },
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
     "tests": "5 passed",

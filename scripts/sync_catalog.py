@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Discover published integration releases; generate metadata and gitlinks.
 
-No private workflow engine is needed. All generated metadata and file hashes
+Generated from hass-workflows; the mirrored files support offline validation. All generated metadata and file hashes
 come from an immutable source commit. A failed discovery never prunes entries.
 """
 
@@ -23,6 +23,11 @@ from urllib.error import HTTPError
 from urllib.parse import quote, unquote
 from urllib.request import Request, urlopen
 from zipfile import ZipFile
+
+if __package__:
+    from .catalog_excerpt import first_paragraph
+else:
+    from catalog_excerpt import first_paragraph
 
 ROOT = Path(__file__).resolve().parents[1]
 COMPONENT = ROOT / "custom_components/seb5594_integration_catalog"
@@ -63,6 +68,23 @@ def write_public_feed(items):
             for item in items
         ],
     })
+
+
+def localized_readme(files, fallback, language):
+    """Select a release-pinned README and return its first usable prose paragraph."""
+    names = ("README.de.md", "README.md") if language == "de" else ("README.md",)
+    for name in names:
+        if name not in files:
+            continue
+        markdown = files[name].decode("utf-8", errors="replace")
+        # Managed project headers contain HTML headings and badge navigation, not prose.
+        markdown = re.sub(r"<!--\s*header:begin\b.*?<!--\s*header:end\b.*?-->", "", markdown, flags=re.S)
+        summary = first_paragraph(markdown, 500, "")
+        if summary != "See the source repository for details.":
+            return {"description": summary, "path": name}
+    # Keep the documentation link valid even if the README is empty.
+    path = next((name for name in names if name in files), "")
+    return {"description": html.escape(fallback, quote=False), "path": path}
 
 
 def inspect_repository(repo):
@@ -132,6 +154,10 @@ def inspect_repository(repo):
         "package": {"name": filename, "url": package_url, "sha256": package_hash},
         "homeassistant": hacs.get("homeassistant", ""),
         "description": repo.get("description") or manifest["name"],
+        "readmes": {
+            language: localized_readme(files, repo.get("description") or manifest["name"], language)
+            for language in ("en", "de")
+        },
         "changelog": next((p for p in ("CHANGELOG.md", "CHANGES.md") if p in files), ""),
         "ci": next((p.split("/")[-1] for p in (
             ".github/workflows/ci.yml", ".github/workflows/test.yml"
@@ -229,70 +255,110 @@ def badge(label, message, color="1877A5", url=""):
     return f"[{image}]({url})" if url else image
 
 
-def render_readme(items, statistics=None):
-    body = (ROOT / "templates/README.md").read_text("utf-8")
+LABELS = {
+    "en": {
+        "release": "release", "checks": "release checks", "tests": "tests", "downloads": "downloads",
+        "issues": "issues", "install": "Open in HACS", "package": "Release package",
+        "docs": "Documentation", "changelog": "Changelog", "details": "Release and source details",
+        "published": "Published release", "source": "Source", "pinned": "Pinned commit",
+        "listed": "Marketplace listed", "custom": "Custom repository", "unknown": "Marketplace status unknown",
+        "total": "Total downloads", "integration": "integrations", "minimum": "See documentation",
+        "fallback": "English documentation", "submodule": "Git submodule",
+        "stats": "Downloads count release asset downloads across all published GitHub releases, including pre-releases. GitHub-generated source archives are excluded. Repeat downloads count again, so these figures do not measure unique users or active installations.",
+        "updated": "Data checked on {date} (UTC), refreshed by the hourly catalog sync.",
+        "official": "Official HACS / Marketplace catalog",
+    },
+    "de": {
+        "release": "Version", "checks": "Release-Prüfungen", "tests": "Tests", "downloads": "Downloads",
+        "issues": "Issues", "install": "In HACS öffnen", "package": "Release-Paket",
+        "docs": "Dokumentation", "changelog": "Änderungen", "details": "Release- und Quellcodedetails",
+        "published": "Veröffentlichter Release", "source": "Quellcode", "pinned": "Fixierter Commit",
+        "listed": "Im Marketplace gelistet", "custom": "Benutzerdefiniertes Repository",
+        "unknown": "Marketplace-Status unbekannt", "total": "Downloads gesamt", "integration": "Integrationen",
+        "minimum": "Siehe Dokumentation", "fallback": "Englische Dokumentation", "submodule": "Git-Submodul",
+        "stats": "Gezählt werden Downloads von Release-Dateien aller veröffentlichten GitHub-Releases einschließlich Vorabversionen. Automatisch erzeugte Quellcodearchive sind ausgeschlossen. Mehrfachdownloads werden mitgezählt; die Zahlen entsprechen weder eindeutigen Nutzern noch aktiven Installationen.",
+        "updated": "Datenstand: {date} (UTC), stündliche Aktualisierung durch den Katalog-Sync.",
+        "official": "Offizieller HACS-/Marketplace-Katalog",
+    },
+}
+
+
+def render_readme(items, statistics=None, language="en"):
+    """Render the same release snapshot in either language, without network access."""
+    labels = LABELS[language]
+    template = "README.de.md" if language == "de" else "README.md"
+    body = (ROOT / "templates" / template).read_text("utf-8")
     statistics = read_statistics() if statistics is None else statistics
     repository_statistics = statistics.get("repositories", {})
     overview, cards = [], []
     totals, listed = [], 0
+    memberships_known = 0
     for item in items:
         repo = item["repository"]
         url = f"https://github.com/{repo}"
         hacs = f"https://my.home-assistant.io/redirect/hacs_repository/?owner={OWNER}&repository={repo.split('/')[1]}&category=integration"
         stats = repository_statistics.get(repo, {})
         membership = stats.get("marketplace")
-        marketplace = {True: "☑", False: "☐", None: "—"}[membership]
+        marketplace = labels[{True: "listed", False: "custom", None: "unknown"}[membership]]
+        memberships_known += membership is not None
         count = stats.get("downloads")
-        count_text = f"{count:,}" if count is not None else "—"
+        count_text = format_count(count, language) if count is not None else "—"
         if count is not None:
             totals.append(count)
         listed += membership is True
-        overview.append(
-            f"| <img src=\"{item['logo']}\" height=\"44\" alt=\"\"> "
-            f"| **[{item['name']}]({url})** | [{item['release_tag']}]({item['release_url']}) "
-            f"| {item['homeassistant'] or 'See documentation'} | {marketplace} "
-            f"| [{count_text}]({url}/releases) | [Install]({hacs}) |"
-        )
-        version = badge("release", item["release_tag"], url=item["release_url"])
+        name = html.escape(item["name"], quote=False)
+        overview.append(f"- **[{name}]({url})** · [{item['release_tag']}]({item['release_url']})")
+        version = badge(labels["release"], item["release_tag"], url=item["release_url"])
         minimum = badge("Home Assistant", "≥ " + item["homeassistant"]) if item["homeassistant"] else ""
-        checks = (f"[![release checks](https://img.shields.io/github/check-runs/{repo}/{item['commit']}?label=release%20checks)]({url}/commit/{item['commit']}/checks)"
+        checks = (f"[![{labels['checks']}](https://img.shields.io/github/check-runs/{repo}/{item['commit']}?label={quote(labels['checks'])})]({url}/commit/{item['commit']}/checks)"
                   if item["ci"] else "")
-        tests = badge("tests", item["tests"], "2F855A") if item["tests"] else ""
-        downloads = f"[![release downloads](https://img.shields.io/github/downloads/{repo}/{quote(item['release_tag'], safe='')}/total?label=downloads)]({item['package_url']})"
-        issues = f"[![issues](https://img.shields.io/github/issues/{repo}?label=issues)]({url}/issues)"
-        changelog = f" · [Changelog]({url}/blob/{quote(item['release_tag'], safe='')}/{item['changelog']})" if item["changelog"] else ""
+        test_value = item["tests"].replace(" passed", " bestanden") if language == "de" else item["tests"]
+        tests = badge(labels["tests"], test_value, "2F855A") if test_value else ""
+        downloads = f"[![{labels['downloads']}](https://img.shields.io/github/downloads/{repo}/{quote(item['release_tag'], safe='')}/total?label={quote(labels['downloads'])})]({item['package_url']})"
+        issues = f"[![{labels['issues']}](https://img.shields.io/github/issues/{repo}?label={quote(labels['issues'])})]({url}/issues)"
+        changelog = f" · [{labels['changelog']}]({url}/blob/{item['commit']}/{item['changelog']})" if item["changelog"] else ""
+        doc = item.get("readmes", {}).get(language, {})
+        description = doc.get("description") or html.escape(item["description"], quote=False)
+        doc_path = doc.get("path", "")
+        doc_url = f"{url}/blob/{item['commit']}/{doc_path}" if doc_path else f"{url}/tree/{item['commit']}"
+        doc_label = labels["fallback"] if language == "de" and doc_path == "README.md" else labels["docs"]
+        rows = [" ".join(filter(None, (version, minimum))), " ".join(filter(None, (checks, tests))), f"{downloads} {issues}"]
+        badges = "\n\n".join(row for row in rows if row)
         cards.append(
-            f"### <img src=\"{item['logo']}\" height=\"48\" alt=\"\"> {item['name']}\n\n"
-            f"{item['description']}\n\n"
-            f"{version} {minimum}<br>\n{checks} {tests} {downloads} {issues}\n\n"
-            f"[**Open in HACS**]({hacs}) · [Release package]({item['package_url']}) · [Documentation]({url}/tree/{quote(item['release_tag'], safe='')}){changelog}\n\n"
-            f"<details>\n<summary>Release and source details</summary>\n\n"
-            f"- Domain: `{item['domain']}`\n"
-            f"- Published release: [{item['release_tag']}]({item['release_url']})\n"
-            f"- Source: [`integrations/{item['domain']}`](integrations/{item['domain']}) (Git submodule)\n"
-            f"- Pinned commit: [`{item['commit'][:7]}`]({url}/commit/{item['commit']})\n\n"
+            f"### <img src=\"{item['logo']}\" height=\"48\" alt=\"\"> {name}\n\n"
+            f"{description}\n\n"
+            f"[**{labels['install']}**]({hacs}) · [{doc_label}]({doc_url})\n\n"
+            f"{badges}\n\n"
+            f"**{marketplace}** · [{labels['total']}: {count_text}]({url}/releases)\n\n"
+            f"[{labels['package']}]({item['package_url']}){changelog}\n\n"
+            f"<details>\n<summary>{labels['details']}</summary>\n\n"
+            f"- Domain: " + chr(96) + item["domain"] + chr(96) + "\n"
+            f"- {labels['published']}: [{item['release_tag']}]({item['release_url']})\n"
+            f"- {labels['source']}: [" + chr(96) + f"integrations/{item['domain']}" + chr(96) + f"](integrations/{item['domain']}) ({labels['submodule']})\n"
+            f"- {labels['pinned']}: [" + chr(96) + item["commit"][:7] + chr(96) + f"]({url}/commit/{item['commit']})\n\n"
             f"</details>\n"
         )
-    if len(totals) == len(items):
-        overview.append(
-            f"| | **Total · {len(items)} integrations** | | | **{listed} / {len(items)}** "
-            f"| **{sum(totals):,}** | |"
-        )
     source = statistics.get("catalog_commit", "master")
+    membership_total = f"{listed} / {len(items)}" if memberships_known == len(items) else "—"
+    download_total = format_count(sum(totals), language) if len(totals) == len(items) else "—"
     summary = (
-        f"☑ Listed in the [official HACS / Marketplace catalog]"
-        f"(https://github.com/hacs/default/blob/{source}/integration). "
-        "☐ Available through a custom repository.\n\n"
-        "Downloads count release asset downloads across all published GitHub releases, including "
-        "pre-releases. GitHub-generated source archives are excluded. Repeat downloads count "
-        "again, so these figures do not measure unique users or active installations."
+        f"**{len(items)} {labels['integration']}** · "
+        f"**{membership_total} Marketplace** · **{labels['total']}: {download_total}**\n\n"
+        f"[{labels['official']}](https://github.com/hacs/default/blob/{source}/integration). "
+        f"{labels['stats']}"
     )
     if statistics.get("date"):
-        summary += f" Data checked on {statistics['date']} (UTC), refreshed by the hourly catalog sync."
+        summary += " " + labels["updated"].format(date=statistics["date"])
     body = body.replace("{{STATISTICS}}", summary)
     body = body.replace("{{COUNT}}", str(len(items)))
     body = body.replace("{{OVERVIEW}}", "\n".join(overview))
     return body.replace("{{INTEGRATIONS}}", "\n---\n\n".join(cards))
+
+
+def format_count(count, language):
+    """Format download counts without depending on the runner's installed locales."""
+    formatted = f"{count:,}"
+    return formatted.replace(",", ".") if language == "de" else formatted
 
 
 def sync_submodules(items):
@@ -348,6 +414,7 @@ def main():
         # changes receive a new manifest version and a HACS release.
     write_public_feed(items)
     (ROOT / "README.md").write_text(render_readme(items), "utf-8")
+    (ROOT / "README.de.md").write_text(render_readme(items, language="de"), "utf-8")
     sources = "# Brand assets\n\nSource graphics retain their original rights and licenses.\n\n" + "\n".join(
         f"- **{item['name']}** (`{item['logo']}`): {item['logo_source']}" for item in items
     )
