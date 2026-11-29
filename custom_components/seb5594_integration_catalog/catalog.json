@@ -544,6 +544,40 @@
     "logo_source": "Original catalog fallback symbol; not a source project brand asset."
   },
   {
+    "repository": "seb5594/hass-tasso_tierregister-integration",
+    "commit": "64cc09034c25e3de75f376fc9524febc847c07f8",
+    "domain": "tasso_tierregister",
+    "name": "TASSO Tierregister",
+    "version": "0.1.0",
+    "release_tag": "v0.1.0",
+    "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/v0.1.0",
+    "published_at": "2026-11-29T05:54:49Z",
+    "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/v0.1.0/tasso_tierregister.zip",
+    "package": {
+      "name": "tasso_tierregister.zip",
+      "url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/v0.1.0/tasso_tierregister.zip",
+      "sha256": "8b0cafe6ab0acc9a85a8b89a0e2ade3605778253f0e964d2233c459b95eb4404"
+    },
+    "homeassistant": "2021.11.5",
+    "description": "Home Assistant custom component to localize missing pets provided by the German Pet Registry TASSO e.V.",
+    "readmes": {
+      "en": {
+        "description": "Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO and does not access private owner data.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Öffentliche Suchmeldungen vermisster Tiere von TASSO e.V. im eigenen Umkreis anzeigen. Unabhängiges Community-Projekt ohne Verbindung zu TASSO und ohne Zugriff auf private Halterdaten.",
+        "path": "README.de.md"
+      }
+    },
+    "teasers": {},
+    "changelog": "CHANGELOG.md",
+    "ci": "ci.yml",
+    "tests": "",
+    "logo": "assets/catalog.svg",
+    "logo_source": "Original catalog fallback symbol; not a source project brand asset."
+  },
+  {
     "repository": "seb5594/hass-vacuum_mapguard-integration",
     "commit": "7da509aa57121a11e7cc5a6db514f545c940eb6a",
     "domain": "vacuum_mapguard",

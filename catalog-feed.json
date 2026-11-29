@@ -146,6 +146,15 @@
       "package_url": "https://github.com/seb5594/hass-gta6-integration/releases/download/v0.1.0/rockstar_companion.zip"
     },
     {
+      "repository": "seb5594/hass-tasso_tierregister-integration",
+      "domain": "tasso_tierregister",
+      "name": "TASSO Tierregister",
+      "version": "0.1.0",
+      "release_tag": "v0.1.0",
+      "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/v0.1.0",
+      "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/v0.1.0/tasso_tierregister.zip"
+    },
+    {
       "repository": "seb5594/hass-vacuum_mapguard-integration",
       "domain": "vacuum_mapguard",
       "name": "Vacuum MapGuard",

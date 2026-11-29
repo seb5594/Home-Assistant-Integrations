@@ -64,6 +64,10 @@
     "commit": "f847011148959560354e56068e6c5af80befa6d4"
   },
   {
+    "repository": "seb5594/hass-tasso_tierregister-integration",
+    "commit": "64cc09034c25e3de75f376fc9524febc847c07f8"
+  },
+  {
     "repository": "seb5594/hass-vacuum_mapguard-integration",
     "commit": "7da509aa57121a11e7cc5a6db514f545c940eb6a"
   }
