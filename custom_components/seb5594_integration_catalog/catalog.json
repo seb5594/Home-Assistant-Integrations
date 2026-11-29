@@ -545,18 +545,18 @@
   },
   {
     "repository": "seb5594/hass-tasso_tierregister-integration",
-    "commit": "64cc09034c25e3de75f376fc9524febc847c07f8",
+    "commit": "4d8f055a75693764e2180047801c7454dcbacd96",
     "domain": "tasso_tierregister",
     "name": "TASSO Tierregister",
-    "version": "0.1.0",
-    "release_tag": "v0.1.0",
-    "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/v0.1.0",
-    "published_at": "2026-11-29T05:54:49Z",
-    "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/v0.1.0/tasso_tierregister.zip",
+    "version": "2026.11.29",
+    "release_tag": "2026.11.29",
+    "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.11.29",
+    "published_at": "2026-11-29T06:42:30Z",
+    "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.11.29/tasso_tierregister.zip",
     "package": {
       "name": "tasso_tierregister.zip",
-      "url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/v0.1.0/tasso_tierregister.zip",
-      "sha256": "8b0cafe6ab0acc9a85a8b89a0e2ade3605778253f0e964d2233c459b95eb4404"
+      "url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.11.29/tasso_tierregister.zip",
+      "sha256": "08e969cb9634561d34ef149bef38709d12a7fa3db6f9ace7355292f6a53f47d0"
     },
     "homeassistant": "2021.11.5",
     "description": "Home Assistant custom component to localize missing pets provided by the German Pet Registry TASSO e.V.",
@@ -573,7 +573,7 @@
     "teasers": {},
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
-    "tests": "",
+    "tests": "2 passed",
     "logo": "assets/catalog.svg",
     "logo_source": "Original catalog fallback symbol; not a source project brand asset."
   },
