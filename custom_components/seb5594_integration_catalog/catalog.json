@@ -1,5 +1,39 @@
 [
   {
+    "repository": "seb5594/hass-action_eu_discounter-integration",
+    "commit": "55e532ed5ffd5f29eec06ef9b764752068c55979",
+    "domain": "action_eu_discounter",
+    "name": "Action (European Discounter)",
+    "version": "2026.11.29",
+    "release_tag": "2026.11.29",
+    "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.11.29",
+    "published_at": "2026-11-29T01:32:16Z",
+    "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.11.29/action_eu_discounter.zip",
+    "package": {
+      "name": "action_eu_discounter.zip",
+      "url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.11.29/action_eu_discounter.zip",
+      "sha256": "5a0e31aec3cc93ad10d80429e175a33ed0a2e4fc3d5ef51b9dd596c48e83e925"
+    },
+    "homeassistant": "2025.8.0",
+    "description": "Home Assistant custom component round about the european non-food discounter \"Action\"",
+    "readmes": {
+      "en": {
+        "description": "🇬🇧 English · 🇩🇪 Deutsch",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "🇩🇪 Deutsch · 🇬🇧 English",
+        "path": "README.de.md"
+      }
+    },
+    "teasers": {},
+    "changelog": "",
+    "ci": "ci.yml",
+    "tests": "",
+    "logo": "assets/brands/action_eu_discounter.png",
+    "logo_source": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.11.29 (action_eu_discounter.zip: brand/logo.png)"
+  },
+  {
     "repository": "seb5594/hass-car_tires_season-integration",
     "commit": "8c52ca0792bb35ae622b3b28618a310e8519f142",
     "domain": "car_tires_season",
