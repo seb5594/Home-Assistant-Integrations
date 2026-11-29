@@ -27,30 +27,30 @@ Willkommen in meiner Sammlung an Home-Assistant-Integrationen! 🏠 Hier findest
 
 ## Auf einen Blick
 
-🧩 **16 Integrationen** · ✅ **12 / 16 Marketplace** · ⬇ **Downloads gesamt: 3.968**
+🧩 **16 Integrationen** · ✅ **12 / 16 Marketplace** · ⬇ **Downloads gesamt: 3.984**
 
 [Offizieller HACS-/Marketplace-Katalog](https://github.com/hacs/default/blob/9ee667a59db08d77ca47e565f3d9f4c9da5491d2/integration). Gezählt werden Downloads von Release-Dateien aller veröffentlichten GitHub-Releases einschließlich Vorabversionen. Automatisch erzeugte Quellcodearchive sind ausgeschlossen. Mehrfachdownloads werden mitgezählt; die Zahlen entsprechen weder eindeutigen Nutzern noch aktiven Installationen. Datenstand: 2026-11-29 (UTC), stündliche Aktualisierung durch den Katalog-Sync.
 
-Hier findest du alle meine Integrationen auf einen Blick. Tippe auf den Projektnamen oder eine Kennzahl, um direkt zu den Details zu springen.
+Was macht die Integration? Welche Version brauche ich? Hier siehst du es auf einen Blick! Tippe auf den Projektnamen oder eine Kennzahl, um direkt zu den Details zu springen.
 
 | 🧩 Integration | 📦 Release / HA | Store | ⬇ Downloads |
 | :--- | :---: | :---: | ---: |
-| <a href="#integration-car-tires-season"><img src="assets/brands/car_tires_season.png" height="28" alt=""> <strong>Car Tires Season</strong><br><sub>Sagt dir, wann es Zeit ist, zwischen Sommer- und Winterreifen zu wechseln. Die Integration…</sub></a> | <a href="#integration-car-tires-season">2026.11.19<br><sub>HA ≥ 2022.8.0</sub></a> | <a href="#integration-car-tires-season"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-car-tires-season">214</a> |
-| <a href="#integration-ubpet-cat-litter-hub"><img src="assets/brands/ubpet_cat_litter_hub.png" height="28" alt=""> <strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong><br><sub>Eine Home-Assistant-Integration für smarte Katzenklos, die dieselbe Cloud-API nutzen: UPET,…</sub></a> | <a href="#integration-ubpet-cat-litter-hub">2026.11.20<br><sub>HA ≥ 2023.6.0</sub></a> | <a href="#integration-ubpet-cat-litter-hub"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-ubpet-cat-litter-hub">386</a> |
-| <a href="#integration-cigarette-vending-finder"><img src="assets/brands/cigarette_vending_finder.png" height="28" alt=""> <strong>Cigarette Vending Finder</strong><br><sub>Die Integration sucht den nächsten in OpenStreetMap erfassten Zigarettenautomaten am Standort…</sub></a> | <a href="#integration-cigarette-vending-finder">2026.11.28.2<br><sub>HA ≥ 2021.11.5</sub></a> | <a href="#integration-cigarette-vending-finder"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-cigarette-vending-finder">118</a> |
-| <a href="#integration-config-entry-panel"><img src="assets/brands/config_entry_panel.png" height="28" alt=""> <strong>Config Entry Panel</strong><br><sub>Eine Home-Assistant-Komponente, die das hinter dem Zahnrad versteckte Recht für die Optionen…</sub></a> | <a href="#integration-config-entry-panel">2026.11.26.3<br><sub>HA ≥ 2024.7.0</sub></a> | <a href="#integration-config-entry-panel"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-config-entry-panel">35</a> |
-| <a href="#integration-custom-integration-translator"><img src="assets/brands/custom_integration_translator.png" height="28" alt=""> <strong>Custom Integration Translator</strong><br><sub>Ergänze die Übersetzungen deiner HACS-Integrationen direkt in Home Assistant. Du siehst…</sub></a> | <a href="#integration-custom-integration-translator">2026.11.20<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-custom-integration-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-custom-integration-translator">322</a> |
-| <a href="#integration-deepl-translator"><img src="assets/brands/deepl_translator.png" height="28" alt=""> <strong>DeepL Translator</strong><br><sub>DeepL überall in Home Assistant nutzen: Texte und Dateien aus Automatisierungen, Skripten,…</sub></a> | <a href="#integration-deepl-translator">2026.11.20<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-deepl-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-deepl-translator">353</a> |
-| <a href="#integration-escpos-printer"><img src="assets/brands/escpos_printer.png" height="28" alt=""> <strong>ESC/POS Thermal Printer</strong><br><sub>Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any…</sub></a> | <a href="#integration-escpos-printer">2026.11.26<br><sub>HA ≥ 2026.5.0</sub></a> | <a href="#integration-escpos-printer"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-escpos-printer">160</a> |
-| <a href="#integration-escpos-designer"><img src="assets/brands/escpos_designer.png" height="28" alt=""> <strong>ESC/POS Thermal Printer Designer</strong><br><sub>▶ Live-Demo ausprobieren – der echte Designer im Browser, ohne Installation. Gedruckt wird…</sub></a> | <a href="#integration-escpos-designer">2026.11.27.1<br><sub>HA ≥ 2024.12.0</sub></a> | <a href="#integration-escpos-designer"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-escpos-designer">154</a> |
-| <a href="#integration-google-translator"><img src="assets/brands/google_translator.png" height="28" alt=""> <strong>Google Translator</strong><br><sub>Nutze Google Übersetzer überall in Home Assistant: Übersetze Texte und strukturierte Dateien…</sub></a> | <a href="#integration-google-translator">2026.11.26<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-google-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-google-translator">212</a> |
-| <a href="#integration-medication-monitoring"><img src="assets/brands/medication_monitoring.png" height="28" alt=""> <strong>Medication Monitoring</strong><br><sub>Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no…</sub></a> | <a href="#integration-medication-monitoring">2026.11.20<br><sub>HA ≥ 2022.8.0</sub></a> | <a href="#integration-medication-monitoring"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-medication-monitoring">365</a> |
-| <a href="#integration-ninebot-e-scooters"><img src="assets/brands/ninebot_e_scooters.png" height="28" alt=""> <strong>Ninebot E-Scooters</strong><br><sub>Local Home Assistant integration for Ninebot/Segway e-scooters and compatible Xiaomi models.…</sub></a> | <a href="#integration-ninebot-e-scooters">2026.11.20<br><sub>HA ≥ 2023.2.0</sub></a> | <a href="#integration-ninebot-e-scooters"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-ninebot-e-scooters">532</a> |
-| <a href="#integration-perdis-roster"><img src="assets/brands/perdis_roster.png" height="28" alt=""> <strong>PERDIS Duty Roster</strong><br><sub>Ich wollte meinen Dienstplan in Home Assistant haben: wann ich aufstehen muss, wann der Dienst…</sub></a> | <a href="#integration-perdis-roster">2026.11.26.10<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-perdis-roster"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-perdis-roster">203</a> |
-| <a href="#integration-pulseaudio-loopback"><img src="assets/brands/pulseaudio_loopback.png" height="28" alt=""> <strong>PulseAudio Loopback Extended</strong><br><sub>This is a custom component for Home Assistant that extends the original PulseAudio Loopback…</sub></a> | <a href="#integration-pulseaudio-loopback">v1.0.0<br><sub>HA ≥ 2022.4.0</sub></a> | <a href="#integration-pulseaudio-loopback"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-pulseaudio-loopback">344</a> |
-| <a href="#integration-pwa-app-studio"><img src="assets/brands/pwa_app_studio.png" height="28" alt=""> <strong>PWA Web-App Studio</strong><br><sub>Du willst dein Küchen-Dashboard aufs Wandtablet holen, den Garten vom Handy aus im Blick…</sub></a> | <a href="#integration-pwa-app-studio">2026.11.27.1<br><sub>HA ≥ 2021.12.0</sub></a> | <a href="#integration-pwa-app-studio"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-pwa-app-studio">117</a> |
-| <a href="#integration-rockstar-companion"><img src="assets/catalog.svg" height="28" alt=""> <strong>Rockstar &amp; Leonida Companion</strong><br><sub>Die Home-Assistant-Integration erfasst deinen GTA-VI-Fortschritt und meldet, wenn du spielst.…</sub></a> | <a href="#integration-rockstar-companion">v0.1.0<br><sub>HA ≥ 2026.11.0</sub></a> | <a href="#integration-rockstar-companion"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-rockstar-companion">85</a> |
-| <a href="#integration-vacuum-mapguard"><img src="assets/brands/vacuum_mapguard.png" height="28" alt=""> <strong>Vacuum MapGuard</strong><br><sub>Makes vacuum.start clean your rooms one by one instead of running the vendor&#x27;s &quot;full clean&quot;,…</sub></a> | <a href="#integration-vacuum-mapguard">v1.1.4<br><sub>HA ≥ 2026.3.0</sub></a> | <a href="#integration-vacuum-mapguard"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-vacuum-mapguard">368</a> |
+| <a href="#integration-car-tires-season"><img src="assets/brands/car_tires_season.png" height="28" alt=""> <strong>Car Tires Season</strong><br><sub>Den richtigen Zeitpunkt für den Reifenwechsel finden.</sub></a> | <a href="#integration-car-tires-season">2026.11.19<br><sub>HA ≥ 2022.8.0</sub></a> | <a href="#integration-car-tires-season"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-car-tires-season">215</a> |
+| <a href="#integration-ubpet-cat-litter-hub"><img src="assets/brands/ubpet_cat_litter_hub.png" height="28" alt=""> <strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong><br><sub>Smarte Katzenklos und ihre Besuchsstatistik im Blick.</sub></a> | <a href="#integration-ubpet-cat-litter-hub">2026.11.20<br><sub>HA ≥ 2023.6.0</sub></a> | <a href="#integration-ubpet-cat-litter-hub"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-ubpet-cat-litter-hub">387</a> |
+| <a href="#integration-cigarette-vending-finder"><img src="assets/brands/cigarette_vending_finder.png" height="28" alt=""> <strong>Cigarette Vending Finder</strong><br><sub>Erfasste Zigarettenautomaten in der Nähe finden.</sub></a> | <a href="#integration-cigarette-vending-finder">2026.11.28.2<br><sub>HA ≥ 2021.11.5</sub></a> | <a href="#integration-cigarette-vending-finder"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-cigarette-vending-finder">119</a> |
+| <a href="#integration-config-entry-panel"><img src="assets/brands/config_entry_panel.png" height="28" alt=""> <strong>Config Entry Panel</strong><br><sub>Integrationseinstellungen auch für normale Nutzer.</sub></a> | <a href="#integration-config-entry-panel">2026.11.26.3<br><sub>HA ≥ 2024.7.0</sub></a> | <a href="#integration-config-entry-panel"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-config-entry-panel">36</a> |
+| <a href="#integration-custom-integration-translator"><img src="assets/brands/custom_integration_translator.png" height="28" alt=""> <strong>Custom Integration Translator</strong><br><sub>HACS-Übersetzungen Phrase für Phrase bearbeiten.</sub></a> | <a href="#integration-custom-integration-translator">2026.11.20<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-custom-integration-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-custom-integration-translator">323</a> |
+| <a href="#integration-deepl-translator"><img src="assets/brands/deepl_translator.png" height="28" alt=""> <strong>DeepL Translator</strong><br><sub>Texte und Dokumente mit DeepL übersetzen.</sub></a> | <a href="#integration-deepl-translator">2026.11.20<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-deepl-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-deepl-translator">354</a> |
+| <a href="#integration-escpos-printer"><img src="assets/brands/escpos_printer.png" height="28" alt=""> <strong>ESC/POS Thermal Printer</strong><br><sub>Belege, Etiketten und QR-Codes per Automation drucken.</sub></a> | <a href="#integration-escpos-printer">2026.11.26<br><sub>HA ≥ 2026.5.0</sub></a> | <a href="#integration-escpos-printer"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-escpos-printer">161</a> |
+| <a href="#integration-escpos-designer"><img src="assets/brands/escpos_designer.png" height="28" alt=""> <strong>ESC/POS Thermal Printer Designer</strong><br><sub>Thermodruck-Layouts direkt im Browser gestalten.</sub></a> | <a href="#integration-escpos-designer">2026.11.27.1<br><sub>HA ≥ 2024.12.0</sub></a> | <a href="#integration-escpos-designer"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-escpos-designer">155</a> |
+| <a href="#integration-google-translator"><img src="assets/brands/google_translator.png" height="28" alt=""> <strong>Google Translator</strong><br><sub>Google-Übersetzungen auch ohne Konto.</sub></a> | <a href="#integration-google-translator">2026.11.26<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-google-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-google-translator">213</a> |
+| <a href="#integration-medication-monitoring"><img src="assets/brands/medication_monitoring.png" height="28" alt=""> <strong>Medication Monitoring</strong><br><sub>Medikamente und verpasste Einnahmen lokal im Blick.</sub></a> | <a href="#integration-medication-monitoring">2026.11.20<br><sub>HA ≥ 2022.8.0</sub></a> | <a href="#integration-medication-monitoring"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-medication-monitoring">366</a> |
+| <a href="#integration-ninebot-e-scooters"><img src="assets/brands/ninebot_e_scooters.png" height="28" alt=""> <strong>Ninebot E-Scooters</strong><br><sub>Ninebot- und Xiaomi-E-Scooter lokal anbinden.</sub></a> | <a href="#integration-ninebot-e-scooters">2026.11.20<br><sub>HA ≥ 2023.2.0</sub></a> | <a href="#integration-ninebot-e-scooters"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-ninebot-e-scooters">533</a> |
+| <a href="#integration-perdis-roster"><img src="assets/brands/perdis_roster.png" height="28" alt=""> <strong>PERDIS Duty Roster</strong><br><sub>Dein nächster Dienst direkt aus PERDIS.</sub></a> | <a href="#integration-perdis-roster">2026.11.26.10<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-perdis-roster"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-perdis-roster">204</a> |
+| <a href="#integration-pulseaudio-loopback"><img src="assets/brands/pulseaudio_loopback.png" height="28" alt=""> <strong>PulseAudio Loopback Extended</strong><br><sub>PulseAudio-Loopback und Audio-Routing feinjustieren.</sub></a> | <a href="#integration-pulseaudio-loopback">v1.0.0<br><sub>HA ≥ 2022.4.0</sub></a> | <a href="#integration-pulseaudio-loopback"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-pulseaudio-loopback">345</a> |
+| <a href="#integration-pwa-app-studio"><img src="assets/brands/pwa_app_studio.png" height="28" alt=""> <strong>PWA Web-App Studio</strong><br><sub>Aus Dashboards eigene Web-Apps machen.</sub></a> | <a href="#integration-pwa-app-studio">2026.11.27.1<br><sub>HA ≥ 2021.12.0</sub></a> | <a href="#integration-pwa-app-studio"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-pwa-app-studio">118</a> |
+| <a href="#integration-rockstar-companion"><img src="assets/catalog.svg" height="28" alt=""> <strong>Rockstar &amp; Leonida Companion</strong><br><sub>GTA-VI-Fortschritt und Spielzeiten erfassen.</sub></a> | <a href="#integration-rockstar-companion">v0.1.0<br><sub>HA ≥ 2026.11.0</sub></a> | <a href="#integration-rockstar-companion"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-rockstar-companion">86</a> |
+| <a href="#integration-vacuum-mapguard"><img src="assets/brands/vacuum_mapguard.png" height="28" alt=""> <strong>Vacuum MapGuard</strong><br><sub>Raum für Raum reinigen, ohne die Karte zu verlieren.</sub></a> | <a href="#integration-vacuum-mapguard">v1.1.4<br><sub>HA ≥ 2026.3.0</sub></a> | <a href="#integration-vacuum-mapguard"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-vacuum-mapguard">369</a> |
 
 ✅ Im offiziellen Store gelistet · ➕ Als benutzerdefiniertes Repository hinzufügen · ❔ Unbekannt. Klicke auf einen verlinkten Wert, um direkt zur Integration zu springen.
 
@@ -93,21 +93,18 @@ Projektbeschreibungen werden bevorzugt aus der deutschen README übernommen. Ist
 
 <a name="integration-car-tires-season"></a>
 
-### <img src="assets/brands/car_tires_season.png" height="48" alt=""> Car Tires Season
+### <img src="assets/brands/car_tires_season.png" height="48" alt=""><br>Car Tires Season
 
 Sagt dir, wann es Zeit ist, zwischen Sommer- und Winterreifen zu wechseln. Die Integration verbindet die Winterreifen-Regeln deines Landes (manche gelten zu festen Terminen, andere nur bei winterlichen Straßen), die Wettervorhersage oder deinen eigenen Außentemperatursensor und den Kalender. Heraus kommt ein Sensor für Automatisierungen und, wenn du willst, eine dauerhafte Benachrichtigung, sobald die montierten Reifen nicht mehr zur Jahreszeit passen.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-car_tires_season-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-car_tires_season-integration/blob/8c52ca0792bb35ae622b3b28618a310e8519f142/README.de.md)
-
-[![Version: 2026.11.19](https://img.shields.io/static/v1?label=Version&message=2026.11.19&color=1877A5&style=flat)](https://github.com/seb5594/hass-car_tires_season-integration/releases/tag/2026.11.19) ![Home Assistant: ≥ 2022.8.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202022.8.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-car_tires_season-integration/8c52ca0792bb35ae622b3b28618a310e8519f142?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-car_tires_season-integration/commit/8c52ca0792bb35ae622b3b28618a310e8519f142/checks) ![Tests: 60 bestanden](https://img.shields.io/static/v1?label=Tests&message=60%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-car_tires_season-integration/2026.11.19/total?label=Downloads)](https://github.com/seb5594/hass-car_tires_season-integration/releases/download/2026.11.19/car_tires_season.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-car_tires_season-integration?label=Issues)](https://github.com/seb5594/hass-car_tires_season-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 214](https://github.com/seb5594/hass-car_tires_season-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-car_tires_season-integration/releases/download/2026.11.19/car_tires_season.zip) · [Änderungen](https://github.com/seb5594/hass-car_tires_season-integration/blob/8c52ca0792bb35ae622b3b28618a310e8519f142/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-car_tires_season-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-car_tires_season-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-car_tires_season-integration/blob/8c52ca0792bb35ae622b3b28618a310e8519f142/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-car_tires_season-integration/releases/tag/2026.11.19"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.19&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.19" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202022.8.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2022.8.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-car_tires_season-integration/commit/8c52ca0792bb35ae622b3b28618a310e8519f142/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-car_tires_season-integration/8c52ca0792bb35ae622b3b28618a310e8519f142?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=60%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 60 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-car_tires_season-integration/releases/download/2026.11.19/car_tires_season.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-car_tires_season-integration/2026.11.19/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-car_tires_season-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-car_tires_season-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-car_tires_season-integration/releases">Downloads gesamt: 215</a><br>
+  📦 <a href="https://github.com/seb5594/hass-car_tires_season-integration/releases/download/2026.11.19/car_tires_season.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-car_tires_season-integration/blob/8c52ca0792bb35ae622b3b28618a310e8519f142/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-car_tires_season-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -125,21 +122,18 @@ Sagt dir, wann es Zeit ist, zwischen Sommer- und Winterreifen zu wechseln. Die I
 
 <a name="integration-ubpet-cat-litter-hub"></a>
 
-### <img src="assets/brands/ubpet_cat_litter_hub.png" height="48" alt=""> Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant
+### <img src="assets/brands/ubpet_cat_litter_hub.png" height="48" alt=""><br>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant
 
 Eine Home-Assistant-Integration für smarte Katzenklos, die dieselbe Cloud-API nutzen: **UPET, UBPet, AIR PET, AIRROBO, Robotail und Meowant**. Mehrere Konten, Anbieter und Kontoregionen laufen nebeneinander in einer Integration, jedes mit eigener Verbindung.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-ubpet_cat_litter_hub-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/blob/63bdae70134f0f9c41dd0e267ea598341f8fb9c5/README.de.md)
-
-[![Version: 2026.11.20](https://img.shields.io/static/v1?label=Version&message=2026.11.20&color=1877A5&style=flat)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/tag/2026.11.20) ![Home Assistant: ≥ 2023.6.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202023.6.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-ubpet_cat_litter_hub-integration/63bdae70134f0f9c41dd0e267ea598341f8fb9c5?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/commit/63bdae70134f0f9c41dd0e267ea598341f8fb9c5/checks) ![Tests: 165 bestanden](https://img.shields.io/static/v1?label=Tests&message=165%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-ubpet_cat_litter_hub-integration/2026.11.20/total?label=Downloads)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.11.20/ubpet_cat_litter_hub.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-ubpet_cat_litter_hub-integration?label=Issues)](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 386](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.11.20/ubpet_cat_litter_hub.zip) · [Änderungen](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/blob/63bdae70134f0f9c41dd0e267ea598341f8fb9c5/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-ubpet_cat_litter_hub-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/blob/63bdae70134f0f9c41dd0e267ea598341f8fb9c5/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/tag/2026.11.20"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.20&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.20" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.6.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.6.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/commit/63bdae70134f0f9c41dd0e267ea598341f8fb9c5/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-ubpet_cat_litter_hub-integration/63bdae70134f0f9c41dd0e267ea598341f8fb9c5?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=165%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 165 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.11.20/ubpet_cat_litter_hub.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-ubpet_cat_litter_hub-integration/2026.11.20/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-ubpet_cat_litter_hub-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases">Downloads gesamt: 387</a><br>
+  📦 <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.11.20/ubpet_cat_litter_hub.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/blob/63bdae70134f0f9c41dd0e267ea598341f8fb9c5/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -157,21 +151,18 @@ Eine Home-Assistant-Integration für smarte Katzenklos, die dieselbe Cloud-API n
 
 <a name="integration-cigarette-vending-finder"></a>
 
-### <img src="assets/brands/cigarette_vending_finder.png" height="48" alt=""> Cigarette Vending Finder
+### <img src="assets/brands/cigarette_vending_finder.png" height="48" alt=""><br>Cigarette Vending Finder
 
 Die Integration sucht den nächsten **in OpenStreetMap erfassten** Zigarettenautomaten am Standort von Home Assistant oder einer Person. Über Overpass ist die Suche international und ohne API-Schlüssel möglich. Die Standorte sind nicht vollständig; Betrieb und Zugänglichkeit eines Automaten lassen sich daraus nicht garantieren.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-cigarette_vending_finder-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-cigarette_vending_finder-integration/blob/47a2656808dc00ee20d512f5726879b059dd07bc/README.de.md)
-
-[![Version: 2026.11.28.2](https://img.shields.io/static/v1?label=Version&message=2026.11.28.2&color=1877A5&style=flat)](https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases/tag/2026.11.28.2) ![Home Assistant: ≥ 2021.11.5](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202021.11.5&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-cigarette_vending_finder-integration/47a2656808dc00ee20d512f5726879b059dd07bc?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-cigarette_vending_finder-integration/commit/47a2656808dc00ee20d512f5726879b059dd07bc/checks) ![Tests: 4 bestanden](https://img.shields.io/static/v1?label=Tests&message=4%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-cigarette_vending_finder-integration/2026.11.28.2/total?label=Downloads)](https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases/download/2026.11.28.2/cigarette_vending_finder.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-cigarette_vending_finder-integration?label=Issues)](https://github.com/seb5594/hass-cigarette_vending_finder-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 118](https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases/download/2026.11.28.2/cigarette_vending_finder.zip) · [Änderungen](https://github.com/seb5594/hass-cigarette_vending_finder-integration/blob/47a2656808dc00ee20d512f5726879b059dd07bc/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-cigarette_vending_finder-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-cigarette_vending_finder-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-cigarette_vending_finder-integration/blob/47a2656808dc00ee20d512f5726879b059dd07bc/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases/tag/2026.11.28.2"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.28.2&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.28.2" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202021.11.5&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2021.11.5" height="26"><br>
+  <a href="https://github.com/seb5594/hass-cigarette_vending_finder-integration/commit/47a2656808dc00ee20d512f5726879b059dd07bc/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-cigarette_vending_finder-integration/47a2656808dc00ee20d512f5726879b059dd07bc?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=4%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 4 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases/download/2026.11.28.2/cigarette_vending_finder.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-cigarette_vending_finder-integration/2026.11.28.2/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-cigarette_vending_finder-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-cigarette_vending_finder-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases">Downloads gesamt: 119</a><br>
+  📦 <a href="https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases/download/2026.11.28.2/cigarette_vending_finder.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-cigarette_vending_finder-integration/blob/47a2656808dc00ee20d512f5726879b059dd07bc/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-cigarette_vending_finder-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -189,21 +180,18 @@ Die Integration sucht den nächsten **in OpenStreetMap erfassten** Zigarettenaut
 
 <a name="integration-config-entry-panel"></a>
 
-### <img src="assets/brands/config_entry_panel.png" height="48" alt=""> Config Entry Panel
+### <img src="assets/brands/config_entry_panel.png" height="48" alt=""><br>Config Entry Panel
 
 Eine Home-Assistant-Komponente, die das hinter dem Zahnrad versteckte Recht für die Optionen eines Konfigurationseintrags erweitert, damit auch normale Benutzer Einstellungen einer Integration sehen und ändern können.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-config_entry_panel-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-config_entry_panel-integration/blob/da162ac2c40b885a56679142fb33815d61f539d9/README.de.md)
-
-[![Version: 2026.11.26.3](https://img.shields.io/static/v1?label=Version&message=2026.11.26.3&color=1877A5&style=flat)](https://github.com/seb5594/hass-config_entry_panel-integration/releases/tag/2026.11.26.3) ![Home Assistant: ≥ 2024.7.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202024.7.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-config_entry_panel-integration/da162ac2c40b885a56679142fb33815d61f539d9?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-config_entry_panel-integration/commit/da162ac2c40b885a56679142fb33815d61f539d9/checks) ![Tests: 90 bestanden](https://img.shields.io/static/v1?label=Tests&message=90%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-config_entry_panel-integration/2026.11.26.3/total?label=Downloads)](https://github.com/seb5594/hass-config_entry_panel-integration/releases/download/2026.11.26.3/config_entry_panel.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-config_entry_panel-integration?label=Issues)](https://github.com/seb5594/hass-config_entry_panel-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 35](https://github.com/seb5594/hass-config_entry_panel-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-config_entry_panel-integration/releases/download/2026.11.26.3/config_entry_panel.zip) · [Änderungen](https://github.com/seb5594/hass-config_entry_panel-integration/blob/da162ac2c40b885a56679142fb33815d61f539d9/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-config_entry_panel-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-config_entry_panel-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-config_entry_panel-integration/blob/da162ac2c40b885a56679142fb33815d61f539d9/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-config_entry_panel-integration/releases/tag/2026.11.26.3"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.26.3&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.26.3" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202024.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2024.7.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-config_entry_panel-integration/commit/da162ac2c40b885a56679142fb33815d61f539d9/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-config_entry_panel-integration/da162ac2c40b885a56679142fb33815d61f539d9?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=90%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 90 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-config_entry_panel-integration/releases/download/2026.11.26.3/config_entry_panel.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-config_entry_panel-integration/2026.11.26.3/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-config_entry_panel-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-config_entry_panel-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-config_entry_panel-integration/releases">Downloads gesamt: 36</a><br>
+  📦 <a href="https://github.com/seb5594/hass-config_entry_panel-integration/releases/download/2026.11.26.3/config_entry_panel.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-config_entry_panel-integration/blob/da162ac2c40b885a56679142fb33815d61f539d9/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-config_entry_panel-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -221,21 +209,18 @@ Eine Home-Assistant-Komponente, die das hinter dem Zahnrad versteckte Recht für
 
 <a name="integration-custom-integration-translator"></a>
 
-### <img src="assets/brands/custom_integration_translator.png" height="48" alt=""> Custom Integration Translator
+### <img src="assets/brands/custom_integration_translator.png" height="48" alt=""><br>Custom Integration Translator
 
 Ergänze die Übersetzungen deiner HACS-Integrationen direkt in Home Assistant. Du siehst Quelltext und vorhandene Übersetzung nebeneinander und entscheidest für jede Phrase, ob DeepL oder Google Übersetzer sie bearbeiten soll.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-custom_integrations_translator-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/062eb6ad9e6351cc82f73b69c927805c6b06222b/README.de.md)
-
-[![Version: 2026.11.20](https://img.shields.io/static/v1?label=Version&message=2026.11.20&color=1877A5&style=flat)](https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.11.20) ![Home Assistant: ≥ 2023.7.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202023.7.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-custom_integrations_translator-integration/062eb6ad9e6351cc82f73b69c927805c6b06222b?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-custom_integrations_translator-integration/commit/062eb6ad9e6351cc82f73b69c927805c6b06222b/checks) ![Tests: 14 bestanden](https://img.shields.io/static/v1?label=Tests&message=14%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-custom_integrations_translator-integration/2026.11.20/total?label=Downloads)](https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.11.20/custom_integration_translator.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-custom_integrations_translator-integration?label=Issues)](https://github.com/seb5594/hass-custom_integrations_translator-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 322](https://github.com/seb5594/hass-custom_integrations_translator-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.11.20/custom_integration_translator.zip) · [Änderungen](https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/062eb6ad9e6351cc82f73b69c927805c6b06222b/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-custom_integrations_translator-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-custom_integrations_translator-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/062eb6ad9e6351cc82f73b69c927805c6b06222b/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.11.20"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.20&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.20" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/commit/062eb6ad9e6351cc82f73b69c927805c6b06222b/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-custom_integrations_translator-integration/062eb6ad9e6351cc82f73b69c927805c6b06222b?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=14%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 14 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.11.20/custom_integration_translator.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-custom_integrations_translator-integration/2026.11.20/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-custom_integrations_translator-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases">Downloads gesamt: 323</a><br>
+  📦 <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.11.20/custom_integration_translator.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/062eb6ad9e6351cc82f73b69c927805c6b06222b/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -253,21 +238,18 @@ Ergänze die Übersetzungen deiner HACS-Integrationen direkt in Home Assistant. 
 
 <a name="integration-deepl-translator"></a>
 
-### <img src="assets/brands/deepl_translator.png" height="48" alt=""> DeepL Translator
+### <img src="assets/brands/deepl_translator.png" height="48" alt=""><br>DeepL Translator
 
 DeepL überall in Home Assistant nutzen: Texte und Dateien aus Automatisierungen, Skripten, Dashboards oder anderen Integrationen übersetzen und im Blick behalten, wie viel vom Zeichenkontingent noch übrig ist. Die Integration funktioniert mit dem kostenlosen API-Tarif (Schlüssel enden auf `:fx`) und mit einem regulären DeepL-API-Abo.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-deepl_translator-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-deepl_translator-integration/blob/2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109/README.de.md)
-
-[![Version: 2026.11.20](https://img.shields.io/static/v1?label=Version&message=2026.11.20&color=1877A5&style=flat)](https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.11.20) ![Home Assistant: ≥ 2023.7.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202023.7.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-deepl_translator-integration/2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-deepl_translator-integration/commit/2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109/checks) ![Tests: 40 bestanden](https://img.shields.io/static/v1?label=Tests&message=40%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-deepl_translator-integration/2026.11.20/total?label=Downloads)](https://github.com/seb5594/hass-deepl_translator-integration/releases/download/2026.11.20/deepl_translator.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-deepl_translator-integration?label=Issues)](https://github.com/seb5594/hass-deepl_translator-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 353](https://github.com/seb5594/hass-deepl_translator-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-deepl_translator-integration/releases/download/2026.11.20/deepl_translator.zip) · [Änderungen](https://github.com/seb5594/hass-deepl_translator-integration/blob/2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-deepl_translator-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-deepl_translator-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-deepl_translator-integration/blob/2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.11.20"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.20&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.20" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-deepl_translator-integration/commit/2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-deepl_translator-integration/2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=40%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 40 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-deepl_translator-integration/releases/download/2026.11.20/deepl_translator.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-deepl_translator-integration/2026.11.20/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-deepl_translator-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-deepl_translator-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-deepl_translator-integration/releases">Downloads gesamt: 354</a><br>
+  📦 <a href="https://github.com/seb5594/hass-deepl_translator-integration/releases/download/2026.11.20/deepl_translator.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-deepl_translator-integration/blob/2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-deepl_translator-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -285,19 +267,17 @@ DeepL überall in Home Assistant nutzen: Texte und Dateien aus Automatisierungen
 
 <a name="integration-escpos-printer"></a>
 
-### <img src="assets/brands/escpos_printer.png" height="48" alt=""> ESC/POS Thermal Printer
+### <img src="assets/brands/escpos_printer.png" height="48" alt=""><br>ESC/POS Thermal Printer
 
 Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, USB, bluetooth, or serial thermal printer and start printing in minutes.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-escpos-thermal-printer-integration&category=integration) · 📖 [Englische Dokumentation](https://github.com/seb5594/hass-escpos-thermal-printer-integration/blob/3e8050575b64f0d8de1bee356fa94e39c7c3cd86/README.md)
-
-[![Version: 2026.11.26](https://img.shields.io/static/v1?label=Version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.11.26) ![Home Assistant: ≥ 2026.5.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202026.5.0&color=1877A5&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printer-integration/2026.11.26/total?label=Downloads)](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.11.26/escpos_printer.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-escpos-thermal-printer-integration?label=Issues)](https://github.com/seb5594/hass-escpos-thermal-printer-integration/issues)
-
-**Benutzerdefiniertes Repository** · ⬇ [Downloads gesamt: 160](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.11.26/escpos_printer.zip) · [Änderungen](https://github.com/seb5594/hass-escpos-thermal-printer-integration/blob/3e8050575b64f0d8de1bee356fa94e39c7c3cd86/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-escpos-thermal-printer-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-escpos-thermal-printer-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/blob/3e8050575b64f0d8de1bee356fa94e39c7c3cd86/README.md">Englische Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.11.26"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.26&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.26" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.5.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2026.5.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.11.26/escpos_printer.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printer-integration/2026.11.26/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-escpos-thermal-printer-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases">Downloads gesamt: 161</a><br>
+  📦 <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.11.26/escpos_printer.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/blob/3e8050575b64f0d8de1bee356fa94e39c7c3cd86/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -315,21 +295,18 @@ Print receipts, labels, QR codes, and more from Home Assistant automations. Conn
 
 <a name="integration-escpos-designer"></a>
 
-### <img src="assets/brands/escpos_designer.png" height="48" alt=""> ESC/POS Thermal Printer Designer
+### <img src="assets/brands/escpos_designer.png" height="48" alt=""><br>ESC/POS Thermal Printer Designer
 
 **▶ Live-Demo ausprobieren** – der echte Designer im Browser, ohne Installation. Gedruckt wird dort nichts; „Drucken“ speichert ein PNG.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-escpos-thermal-printing-designer-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/blob/2a41a1b27f477b2eba07214b52b2121754a23fb7/README.de.md)
-
-[![Version: 2026.11.27.1](https://img.shields.io/static/v1?label=Version&message=2026.11.27.1&color=1877A5&style=flat)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/tag/2026.11.27.1) ![Home Assistant: ≥ 2024.12.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202024.12.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-escpos-thermal-printing-designer-integration/2a41a1b27f477b2eba07214b52b2121754a23fb7?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/commit/2a41a1b27f477b2eba07214b52b2121754a23fb7/checks) ![Tests: 20 bestanden](https://img.shields.io/static/v1?label=Tests&message=20%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printing-designer-integration/2026.11.27.1/total?label=Downloads)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/download/2026.11.27.1/escpos_designer.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-escpos-thermal-printing-designer-integration?label=Issues)](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 154](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/download/2026.11.27.1/escpos_designer.zip) · [Änderungen](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/blob/2a41a1b27f477b2eba07214b52b2121754a23fb7/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-escpos-thermal-printing-designer-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/blob/2a41a1b27f477b2eba07214b52b2121754a23fb7/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/tag/2026.11.27.1"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.27.1&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.27.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202024.12.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2024.12.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/commit/2a41a1b27f477b2eba07214b52b2121754a23fb7/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-escpos-thermal-printing-designer-integration/2a41a1b27f477b2eba07214b52b2121754a23fb7?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=20%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 20 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/download/2026.11.27.1/escpos_designer.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printing-designer-integration/2026.11.27.1/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-escpos-thermal-printing-designer-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases">Downloads gesamt: 155</a><br>
+  📦 <a href="https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/download/2026.11.27.1/escpos_designer.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/blob/2a41a1b27f477b2eba07214b52b2121754a23fb7/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -347,21 +324,18 @@ Print receipts, labels, QR codes, and more from Home Assistant automations. Conn
 
 <a name="integration-google-translator"></a>
 
-### <img src="assets/brands/google_translator.png" height="48" alt=""> Google Translator
+### <img src="assets/brands/google_translator.png" height="48" alt=""><br>Google Translator
 
 Nutze Google Übersetzer überall in Home Assistant: Übersetze Texte und strukturierte Dateien aus Automatisierungen, Skripten, Dashboards oder anderen Integrationen und behalte im Blick, wie viele Zeichen du diesen Monat verbraucht hast. Es funktioniert **ohne Konto** und mit einem API-Schlüssel für die offizielle Cloud Translation API, wenn du einen Dienst mit Vertrag möchtest.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-google_translator-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-google_translator-integration/blob/51e0322947a1c48ad571c05ca657e42a465c7c89/README.de.md)
-
-[![Version: 2026.11.26](https://img.shields.io/static/v1?label=Version&message=2026.11.26&color=1877A5&style=flat)](https://github.com/seb5594/hass-google_translator-integration/releases/tag/2026.11.26) ![Home Assistant: ≥ 2023.7.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202023.7.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-google_translator-integration/51e0322947a1c48ad571c05ca657e42a465c7c89?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-google_translator-integration/commit/51e0322947a1c48ad571c05ca657e42a465c7c89/checks) ![Tests: 23 bestanden](https://img.shields.io/static/v1?label=Tests&message=23%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-google_translator-integration/2026.11.26/total?label=Downloads)](https://github.com/seb5594/hass-google_translator-integration/releases/download/2026.11.26/google_translator.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-google_translator-integration?label=Issues)](https://github.com/seb5594/hass-google_translator-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 212](https://github.com/seb5594/hass-google_translator-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-google_translator-integration/releases/download/2026.11.26/google_translator.zip) · [Änderungen](https://github.com/seb5594/hass-google_translator-integration/blob/51e0322947a1c48ad571c05ca657e42a465c7c89/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-google_translator-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-google_translator-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-google_translator-integration/blob/51e0322947a1c48ad571c05ca657e42a465c7c89/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-google_translator-integration/releases/tag/2026.11.26"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.26&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.26" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-google_translator-integration/commit/51e0322947a1c48ad571c05ca657e42a465c7c89/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-google_translator-integration/51e0322947a1c48ad571c05ca657e42a465c7c89?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=23%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 23 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-google_translator-integration/releases/download/2026.11.26/google_translator.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-google_translator-integration/2026.11.26/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-google_translator-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-google_translator-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-google_translator-integration/releases">Downloads gesamt: 213</a><br>
+  📦 <a href="https://github.com/seb5594/hass-google_translator-integration/releases/download/2026.11.26/google_translator.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-google_translator-integration/blob/51e0322947a1c48ad571c05ca657e42a465c7c89/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-google_translator-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -379,21 +353,18 @@ Nutze Google Übersetzer überall in Home Assistant: Übersetze Texte und strukt
 
 <a name="integration-medication-monitoring"></a>
 
-### <img src="assets/brands/medication_monitoring.png" height="48" alt=""> Medication Monitoring
+### <img src="assets/brands/medication_monitoring.png" height="48" alt=""><br>Medication Monitoring
 
 Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no app required.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-medication_monitoring-integration&category=integration) · 📖 [Englische Dokumentation](https://github.com/seb5594/hass-medication_monitoring-integration/blob/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/README.md)
-
-[![Version: 2026.11.20](https://img.shields.io/static/v1?label=Version&message=2026.11.20&color=1877A5&style=flat)](https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.11.20) ![Home Assistant: ≥ 2022.8.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202022.8.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-medication_monitoring-integration/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-medication_monitoring-integration/commit/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/checks) ![Tests: 15 bestanden](https://img.shields.io/static/v1?label=Tests&message=15%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-medication_monitoring-integration/2026.11.20/total?label=Downloads)](https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.11.20/medication_monitoring.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-medication_monitoring-integration?label=Issues)](https://github.com/seb5594/hass-medication_monitoring-integration/issues)
-
-**Benutzerdefiniertes Repository** · ⬇ [Downloads gesamt: 365](https://github.com/seb5594/hass-medication_monitoring-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.11.20/medication_monitoring.zip) · [Änderungen](https://github.com/seb5594/hass-medication_monitoring-integration/blob/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-medication_monitoring-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-medication_monitoring-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-medication_monitoring-integration/blob/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/README.md">Englische Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.11.20"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.20&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.20" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202022.8.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2022.8.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-medication_monitoring-integration/commit/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-medication_monitoring-integration/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=15%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 15 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.11.20/medication_monitoring.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-medication_monitoring-integration/2026.11.20/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-medication_monitoring-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-medication_monitoring-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases">Downloads gesamt: 366</a><br>
+  📦 <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.11.20/medication_monitoring.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-medication_monitoring-integration/blob/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-medication_monitoring-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -411,21 +382,18 @@ Track medications, scheduled doses, streaks, and overdue alerts — entirely loc
 
 <a name="integration-ninebot-e-scooters"></a>
 
-### <img src="assets/brands/ninebot_e_scooters.png" height="48" alt=""> Ninebot E-Scooters
+### <img src="assets/brands/ninebot_e_scooters.png" height="48" alt=""><br>Ninebot E-Scooters
 
 Local Home Assistant integration for Ninebot/Segway e-scooters and compatible Xiaomi models. No cloud account required.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-ninebot_e_scooters-integration&category=integration) · 📖 [Englische Dokumentation](https://github.com/seb5594/hass-ninebot_e_scooters-integration/blob/3bdb2802f5743e64b5a689fee3285cf8e516a3e8/README.md)
-
-[![Version: 2026.11.20](https://img.shields.io/static/v1?label=Version&message=2026.11.20&color=1877A5&style=flat)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.11.20) ![Home Assistant: ≥ 2023.2.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202023.2.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-ninebot_e_scooters-integration/3bdb2802f5743e64b5a689fee3285cf8e516a3e8?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/commit/3bdb2802f5743e64b5a689fee3285cf8e516a3e8/checks) ![Tests: 328 bestanden](https://img.shields.io/static/v1?label=Tests&message=328%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-ninebot_e_scooters-integration/2026.11.20/total?label=Downloads)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.11.20/ninebot_e_scooters.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-ninebot_e_scooters-integration?label=Issues)](https://github.com/seb5594/hass-ninebot_e_scooters-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 532](https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.11.20/ninebot_e_scooters.zip) · [Änderungen](https://github.com/seb5594/hass-ninebot_e_scooters-integration/blob/3bdb2802f5743e64b5a689fee3285cf8e516a3e8/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-ninebot_e_scooters-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-ninebot_e_scooters-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-ninebot_e_scooters-integration/blob/3bdb2802f5743e64b5a689fee3285cf8e516a3e8/README.md">Englische Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.11.20"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.20&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.20" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.2.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.2.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-ninebot_e_scooters-integration/commit/3bdb2802f5743e64b5a689fee3285cf8e516a3e8/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-ninebot_e_scooters-integration/3bdb2802f5743e64b5a689fee3285cf8e516a3e8?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=328%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 328 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.11.20/ninebot_e_scooters.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-ninebot_e_scooters-integration/2026.11.20/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-ninebot_e_scooters-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-ninebot_e_scooters-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases">Downloads gesamt: 533</a><br>
+  📦 <a href="https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.11.20/ninebot_e_scooters.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-ninebot_e_scooters-integration/blob/3bdb2802f5743e64b5a689fee3285cf8e516a3e8/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-ninebot_e_scooters-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -443,21 +411,18 @@ Local Home Assistant integration for Ninebot/Segway e-scooters and compatible Xi
 
 <a name="integration-perdis-roster"></a>
 
-### <img src="assets/brands/perdis_roster.png" height="48" alt=""> PERDIS Duty Roster
+### <img src="assets/brands/perdis_roster.png" height="48" alt=""><br>PERDIS Duty Roster
 
 Ich wollte meinen Dienstplan in Home Assistant haben: wann ich aufstehen muss, wann der Dienst anfängt, wie lang die Ruhezeit wird – ohne ständig im Portal nachzuschauen. Also habe ich mir diese Integration gebaut. Wenn es dir genauso geht, nutz sie gern.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-perdis_roster-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-perdis_roster-integration/blob/6f79381616271a9e38e350b89137c31bb465fbff/README.de.md)
-
-[![Version: 2026.11.26.10](https://img.shields.io/static/v1?label=Version&message=2026.11.26.10&color=1877A5&style=flat)](https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.11.26.10) ![Home Assistant: ≥ 2023.7.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202023.7.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-perdis_roster-integration/6f79381616271a9e38e350b89137c31bb465fbff?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-perdis_roster-integration/commit/6f79381616271a9e38e350b89137c31bb465fbff/checks) ![Tests: 74 bestanden](https://img.shields.io/static/v1?label=Tests&message=74%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-perdis_roster-integration/2026.11.26.10/total?label=Downloads)](https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.11.26.10/perdis_roster.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-perdis_roster-integration?label=Issues)](https://github.com/seb5594/hass-perdis_roster-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 203](https://github.com/seb5594/hass-perdis_roster-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.11.26.10/perdis_roster.zip) · [Änderungen](https://github.com/seb5594/hass-perdis_roster-integration/blob/6f79381616271a9e38e350b89137c31bb465fbff/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-perdis_roster-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-perdis_roster-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-perdis_roster-integration/blob/6f79381616271a9e38e350b89137c31bb465fbff/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.11.26.10"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.26.10&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.26.10" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-perdis_roster-integration/commit/6f79381616271a9e38e350b89137c31bb465fbff/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-perdis_roster-integration/6f79381616271a9e38e350b89137c31bb465fbff?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=74%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 74 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.11.26.10/perdis_roster.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-perdis_roster-integration/2026.11.26.10/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-perdis_roster-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-perdis_roster-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases">Downloads gesamt: 204</a><br>
+  📦 <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.11.26.10/perdis_roster.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-perdis_roster-integration/blob/6f79381616271a9e38e350b89137c31bb465fbff/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-perdis_roster-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -475,21 +440,18 @@ Ich wollte meinen Dienstplan in Home Assistant haben: wann ich aufstehen muss, w
 
 <a name="integration-pulseaudio-loopback"></a>
 
-### <img src="assets/brands/pulseaudio_loopback.png" height="48" alt=""> PulseAudio Loopback Extended
+### <img src="assets/brands/pulseaudio_loopback.png" height="48" alt=""><br>PulseAudio Loopback Extended
 
 This is a custom component for Home Assistant that extends the original PulseAudio Loopback integration by adding advanced audio routing parameters.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-pulseaudio_loopback_extended-integration&category=integration) · 📖 [Englische Dokumentation](https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/blob/e5ae68c4dd650afa5e3118ebfc83461084dd373f/README.md)
-
-[![Version: v1.0.0](https://img.shields.io/static/v1?label=Version&message=v1.0.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/releases/tag/v1.0.0) ![Home Assistant: ≥ 2022.4.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202022.4.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-pulseaudio_loopback_extended-integration/e5ae68c4dd650afa5e3118ebfc83461084dd373f?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/commit/e5ae68c4dd650afa5e3118ebfc83461084dd373f/checks)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-pulseaudio_loopback_extended-integration/v1.0.0/total?label=Downloads)](https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/releases/download/v1.0.0/pulseaudio_loopback.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-pulseaudio_loopback_extended-integration?label=Issues)](https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/issues)
-
-**Benutzerdefiniertes Repository** · ⬇ [Downloads gesamt: 344](https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/releases/download/v1.0.0/pulseaudio_loopback.zip) · [Änderungen](https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/blob/e5ae68c4dd650afa5e3118ebfc83461084dd373f/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-pulseaudio_loopback_extended-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/blob/e5ae68c4dd650afa5e3118ebfc83461084dd373f/README.md">Englische Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/releases/tag/v1.0.0"><img src="https://img.shields.io/static/v1?label=Version&amp;message=v1.0.0&amp;color=1877A5&amp;style=flat" alt="Version: v1.0.0" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202022.4.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2022.4.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/commit/e5ae68c4dd650afa5e3118ebfc83461084dd373f/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-pulseaudio_loopback_extended-integration/e5ae68c4dd650afa5e3118ebfc83461084dd373f?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a><br>
+  <a href="https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/releases/download/v1.0.0/pulseaudio_loopback.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-pulseaudio_loopback_extended-integration/v1.0.0/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-pulseaudio_loopback_extended-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/releases">Downloads gesamt: 345</a><br>
+  📦 <a href="https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/releases/download/v1.0.0/pulseaudio_loopback.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration/blob/e5ae68c4dd650afa5e3118ebfc83461084dd373f/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-pulseaudio_loopback_extended-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -507,21 +469,18 @@ This is a custom component for Home Assistant that extends the original PulseAud
 
 <a name="integration-pwa-app-studio"></a>
 
-### <img src="assets/brands/pwa_app_studio.png" height="48" alt=""> PWA Web-App Studio
+### <img src="assets/brands/pwa_app_studio.png" height="48" alt=""><br>PWA Web-App Studio
 
 Du willst dein Küchen-Dashboard aufs Wandtablet holen, den Garten vom Handy aus im Blick behalten oder Besuchern ein paar Bedienelemente freigeben? Mit PWA Web-App Studio machst du aus einem Home-Assistant-Dashboard oder aus einzelnen Lovelace-Karten eine Web-App. Jede App bekommt einen eigenen Link, ein eigenes Symbol, eigene Farben und eine eigene Freigabe.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-pwa_app_studio-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-pwa_app_studio-integration/blob/e2df57e54051cc316f69de0f13a59c98a8a204a7/README.de.md)
-
-[![Version: 2026.11.27.1](https://img.shields.io/static/v1?label=Version&message=2026.11.27.1&color=1877A5&style=flat)](https://github.com/seb5594/hass-pwa_app_studio-integration/releases/tag/2026.11.27.1) ![Home Assistant: ≥ 2021.12.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202021.12.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-pwa_app_studio-integration/e2df57e54051cc316f69de0f13a59c98a8a204a7?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-pwa_app_studio-integration/commit/e2df57e54051cc316f69de0f13a59c98a8a204a7/checks) ![Tests: 2 bestanden](https://img.shields.io/static/v1?label=Tests&message=2%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-pwa_app_studio-integration/2026.11.27.1/total?label=Downloads)](https://github.com/seb5594/hass-pwa_app_studio-integration/releases/download/2026.11.27.1/pwa_app_studio.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-pwa_app_studio-integration?label=Issues)](https://github.com/seb5594/hass-pwa_app_studio-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 117](https://github.com/seb5594/hass-pwa_app_studio-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-pwa_app_studio-integration/releases/download/2026.11.27.1/pwa_app_studio.zip) · [Änderungen](https://github.com/seb5594/hass-pwa_app_studio-integration/blob/e2df57e54051cc316f69de0f13a59c98a8a204a7/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-pwa_app_studio-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-pwa_app_studio-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-pwa_app_studio-integration/blob/e2df57e54051cc316f69de0f13a59c98a8a204a7/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-pwa_app_studio-integration/releases/tag/2026.11.27.1"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.27.1&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.27.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202021.12.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2021.12.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-pwa_app_studio-integration/commit/e2df57e54051cc316f69de0f13a59c98a8a204a7/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-pwa_app_studio-integration/e2df57e54051cc316f69de0f13a59c98a8a204a7?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=2%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 2 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-pwa_app_studio-integration/releases/download/2026.11.27.1/pwa_app_studio.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-pwa_app_studio-integration/2026.11.27.1/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-pwa_app_studio-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-pwa_app_studio-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-pwa_app_studio-integration/releases">Downloads gesamt: 118</a><br>
+  📦 <a href="https://github.com/seb5594/hass-pwa_app_studio-integration/releases/download/2026.11.27.1/pwa_app_studio.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-pwa_app_studio-integration/blob/e2df57e54051cc316f69de0f13a59c98a8a204a7/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-pwa_app_studio-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -539,21 +498,18 @@ Du willst dein Küchen-Dashboard aufs Wandtablet holen, den Garten vom Handy aus
 
 <a name="integration-rockstar-companion"></a>
 
-### <img src="assets/catalog.svg" height="48" alt=""> Rockstar &amp; Leonida Companion
+### <img src="assets/catalog.svg" height="48" alt=""><br>Rockstar &amp; Leonida Companion
 
 Die Home-Assistant-Integration erfasst deinen GTA-VI-Fortschritt und meldet, wenn du spielst. Du kannst die Checklisten auch ohne verknüpfte Konsole verwenden.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-gta6-integration&category=integration) · 📖 [Dokumentation](https://github.com/seb5594/hass-gta6-integration/blob/f847011148959560354e56068e6c5af80befa6d4/README.de.md)
-
-[![Version: v0.1.0](https://img.shields.io/static/v1?label=Version&message=v0.1.0&color=1877A5&style=flat)](https://github.com/seb5594/hass-gta6-integration/releases/tag/v0.1.0) ![Home Assistant: ≥ 2026.11.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202026.11.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-gta6-integration/f847011148959560354e56068e6c5af80befa6d4?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-gta6-integration/commit/f847011148959560354e56068e6c5af80befa6d4/checks)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-gta6-integration/v0.1.0/total?label=Downloads)](https://github.com/seb5594/hass-gta6-integration/releases/download/v0.1.0/rockstar_companion.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-gta6-integration?label=Issues)](https://github.com/seb5594/hass-gta6-integration/issues)
-
-**Benutzerdefiniertes Repository** · ⬇ [Downloads gesamt: 85](https://github.com/seb5594/hass-gta6-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-gta6-integration/releases/download/v0.1.0/rockstar_companion.zip) · [Änderungen](https://github.com/seb5594/hass-gta6-integration/blob/f847011148959560354e56068e6c5af80befa6d4/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-gta6-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-gta6-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-gta6-integration/blob/f847011148959560354e56068e6c5af80befa6d4/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-gta6-integration/releases/tag/v0.1.0"><img src="https://img.shields.io/static/v1?label=Version&amp;message=v0.1.0&amp;color=1877A5&amp;style=flat" alt="Version: v0.1.0" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.11.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2026.11.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-gta6-integration/commit/f847011148959560354e56068e6c5af80befa6d4/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-gta6-integration/f847011148959560354e56068e6c5af80befa6d4?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a><br>
+  <a href="https://github.com/seb5594/hass-gta6-integration/releases/download/v0.1.0/rockstar_companion.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-gta6-integration/v0.1.0/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-gta6-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-gta6-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-gta6-integration/releases">Downloads gesamt: 86</a><br>
+  📦 <a href="https://github.com/seb5594/hass-gta6-integration/releases/download/v0.1.0/rockstar_companion.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-gta6-integration/blob/f847011148959560354e56068e6c5af80befa6d4/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-gta6-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
@@ -571,21 +527,18 @@ Die Home-Assistant-Integration erfasst deinen GTA-VI-Fortschritt und meldet, wen
 
 <a name="integration-vacuum-mapguard"></a>
 
-### <img src="assets/brands/vacuum_mapguard.png" height="48" alt=""> Vacuum MapGuard
+### <img src="assets/brands/vacuum_mapguard.png" height="48" alt=""><br>Vacuum MapGuard
 
 Makes `vacuum.start` clean your rooms one by one instead of running the vendor's "full clean", so your saved floor plan stays untouched.
 
-📲 [**In HACS öffnen**](https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&repository=hass-vacuum_mapguard-integration&category=integration) · 📖 [Englische Dokumentation](https://github.com/seb5594/hass-vacuum_mapguard-integration/blob/7da509aa57121a11e7cc5a6db514f545c940eb6a/README.md)
-
-[![Version: v1.1.4](https://img.shields.io/static/v1?label=Version&message=v1.1.4&color=1877A5&style=flat)](https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.4) ![Home Assistant: ≥ 2026.3.0](https://img.shields.io/static/v1?label=Home%20Assistant&message=%E2%89%A5%202026.3.0&color=1877A5&style=flat)
-
-[![Release-Prüfungen](https://img.shields.io/github/check-runs/seb5594/hass-vacuum_mapguard-integration/7da509aa57121a11e7cc5a6db514f545c940eb6a?label=Release-Pr%C3%BCfungen)](https://github.com/seb5594/hass-vacuum_mapguard-integration/commit/7da509aa57121a11e7cc5a6db514f545c940eb6a/checks) ![Tests: 5 bestanden](https://img.shields.io/static/v1?label=Tests&message=5%20bestanden&color=2F855A&style=flat)
-
-[![Downloads](https://img.shields.io/github/downloads/seb5594/hass-vacuum_mapguard-integration/v1.1.4/total?label=Downloads)](https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.4/vacuum_mapguard.zip) [![Issues](https://img.shields.io/github/issues/seb5594/hass-vacuum_mapguard-integration?label=Issues)](https://github.com/seb5594/hass-vacuum_mapguard-integration/issues)
-
-**Im Marketplace gelistet** · ⬇ [Downloads gesamt: 368](https://github.com/seb5594/hass-vacuum_mapguard-integration/releases)
-
-📦 [Release-Paket](https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.4/vacuum_mapguard.zip) · [Änderungen](https://github.com/seb5594/hass-vacuum_mapguard-integration/blob/7da509aa57121a11e7cc5a6db514f545c940eb6a/CHANGELOG.md) · [GitHub-Repository](https://github.com/seb5594/hass-vacuum_mapguard-integration)
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-vacuum_mapguard-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/blob/7da509aa57121a11e7cc5a6db514f545c940eb6a/README.md">Englische Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.4"><img src="https://img.shields.io/static/v1?label=Version&amp;message=v1.1.4&amp;color=1877A5&amp;style=flat" alt="Version: v1.1.4" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.3.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2026.3.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/commit/7da509aa57121a11e7cc5a6db514f545c940eb6a/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-vacuum_mapguard-integration/7da509aa57121a11e7cc5a6db514f545c940eb6a?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=5%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 5 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.4/vacuum_mapguard.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-vacuum_mapguard-integration/v1.1.4/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-vacuum_mapguard-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases">Downloads gesamt: 369</a><br>
+  📦 <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.4/vacuum_mapguard.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/blob/7da509aa57121a11e7cc5a6db514f545c940eb6a/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration">GitHub-Repository</a>
+</p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
