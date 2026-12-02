@@ -1,7 +1,7 @@
 [
   {
     "repository": "seb5594/hass-action_eu_discounter-integration",
-    "commit": "f3b562bfe0998e9aa78e2cdbf066e330b81d602b"
+    "commit": "d9909d57e45c14e21672fda4f388428e505e7c0a"
   },
   {
     "repository": "seb5594/hass-car_tires_season-integration",
@@ -26,6 +26,10 @@
   {
     "repository": "seb5594/hass-deepl_translator-integration",
     "commit": "2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109"
+  },
+  {
+    "repository": "seb5594/hass-dynamic_browser_helper-integration",
+    "commit": "03ef63ecbc78036353a29d7b85487ad4f778b71a"
   },
   {
     "repository": "seb5594/hass-escpos-thermal-printer-integration",

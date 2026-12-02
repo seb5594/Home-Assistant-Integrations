@@ -19,6 +19,9 @@
 [submodule "deepl_translator"]
 	path = integrations/deepl_translator
 	url = https://github.com/seb5594/hass-deepl_translator-integration.git
+[submodule "dynamic_browser_helper"]
+	path = integrations/dynamic_browser_helper
+	url = https://github.com/seb5594/hass-dynamic_browser_helper-integration.git
 [submodule "escpos_printer"]
 	path = integrations/escpos_printer
 	url = https://github.com/seb5594/hass-escpos-thermal-printer-integration.git
