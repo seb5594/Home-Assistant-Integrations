@@ -239,37 +239,37 @@
   },
   {
     "repository": "seb5594/hass-dynamic_browser_helper-integration",
-    "commit": "7ecd5bdbf324455c10116105ad4d39352344d327",
+    "commit": "b320552db77c2c2d4770c7460f6ca59a31349775",
     "domain": "dynamic_browser_helper",
     "name": "Dynamic Browser Helper",
-    "version": "2026.12.02",
-    "release_tag": "2026.12.02",
-    "release_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/tag/2026.12.02",
-    "published_at": "2026-12-02T16:35:30Z",
-    "package_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/download/2026.12.02/dynamic_browser_helper.zip",
+    "version": "2026.12.04",
+    "release_tag": "2026.12.04",
+    "release_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/tag/2026.12.04",
+    "published_at": "2026-12-04T16:43:22Z",
+    "package_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/download/2026.12.04/dynamic_browser_helper.zip",
     "package": {
       "name": "dynamic_browser_helper.zip",
-      "url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/download/2026.12.02/dynamic_browser_helper.zip",
-      "sha256": "e7fd3cc6fa64017b362ff3cd103edc00f42a4e76029de8cc999c6678d177c907"
+      "url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/download/2026.12.04/dynamic_browser_helper.zip",
+      "sha256": "cdf365ab0c2665ecf11a1d244f2aafc33031cf8df405c3f35ef6b635abc1055a"
     },
     "homeassistant": "2025.11.1",
     "description": "Home Assistant custom component which allows to open a window/popup web browser view to login on a website as example",
     "readmes": {
       "en": {
-        "description": "English · Deutsch",
+        "description": "🇬🇧 English · 🇩🇪 Deutsch",
         "path": "README.md"
       },
       "de": {
-        "description": "Dynamic Browser Helper koordiniert Anmeldungen, Freigaben und manuelle Prüfungen bei externen Anbietern. Der zugewiesene Nutzer öffnet die HTTPS-Seite im eigenen Browser. Eine aufrufende Integration kann die Rückgabe des Anbieters prüfen und ihren Einrichtungsdialog fortsetzen.",
+        "description": "**Dynamic Browser Helper** ist ein generisches Interaktions-Toolkit für Home Assistant, mit dem andere Integrationen eine Live-Browser-Antwort ihrer Nutzer einholen können - ein Cookie, ein ausgefülltes Formular, eine bestätigte OAuth-Session - **ohne Supervisor, ohne dediziertes Chromium-Add-on und unabhängig vom Hosting-Modus.** Es nutzt den Browser, den der Nutzer bereits hat: ein Desktop-Chrome, mobiles Safari, das WebView der Home-Assistant-Companion-App, alles mit Cookie-Store und…",
         "path": "README.de.md"
       }
     },
     "teasers": {},
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
-    "tests": "2 passed",
+    "tests": "16 passed",
     "logo": "assets/brands/dynamic_browser_helper.png",
-    "logo_source": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/tag/2026.12.02 (dynamic_browser_helper.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/tag/2026.12.04 (dynamic_browser_helper.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-escpos-thermal-printer-integration",

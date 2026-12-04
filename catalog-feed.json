@@ -68,10 +68,10 @@
       "repository": "seb5594/hass-dynamic_browser_helper-integration",
       "domain": "dynamic_browser_helper",
       "name": "Dynamic Browser Helper",
-      "version": "2026.12.02",
-      "release_tag": "2026.12.02",
-      "release_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/tag/2026.12.02",
-      "package_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/download/2026.12.02/dynamic_browser_helper.zip"
+      "version": "2026.12.04",
+      "release_tag": "2026.12.04",
+      "release_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/tag/2026.12.04",
+      "package_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/download/2026.12.04/dynamic_browser_helper.zip"
     },
     {
       "repository": "seb5594/hass-escpos-thermal-printer-integration",
