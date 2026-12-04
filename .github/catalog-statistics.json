@@ -4,79 +4,79 @@
   "repositories": {
     "seb5594/hass-action_eu_discounter-integration": {
       "marketplace": false,
-      "downloads": 116
+      "downloads": 117
     },
     "seb5594/hass-car_tires_season-integration": {
       "marketplace": true,
-      "downloads": 276
+      "downloads": 277
     },
     "seb5594/hass-ubpet_cat_litter_hub-integration": {
       "marketplace": true,
-      "downloads": 462
+      "downloads": 463
     },
     "seb5594/hass-cigarette_vending_finder-integration": {
       "marketplace": true,
-      "downloads": 180
+      "downloads": 181
     },
     "seb5594/hass-config_entry_panel-integration": {
       "marketplace": true,
-      "downloads": 99
+      "downloads": 100
     },
     "seb5594/hass-custom_integrations_translator-integration": {
       "marketplace": true,
-      "downloads": 385
+      "downloads": 386
     },
     "seb5594/hass-deepl_translator-integration": {
       "marketplace": true,
-      "downloads": 415
+      "downloads": 416
     },
     "seb5594/hass-dynamic_browser_helper-integration": {
       "marketplace": false,
-      "downloads": 25
+      "downloads": 26
     },
     "seb5594/hass-escpos-thermal-printer-integration": {
       "marketplace": false,
-      "downloads": 220
+      "downloads": 221
     },
     "seb5594/hass-escpos-thermal-printing-designer-integration": {
       "marketplace": true,
-      "downloads": 217
+      "downloads": 218
     },
     "seb5594/hass-google_translator-integration": {
       "marketplace": true,
-      "downloads": 279
+      "downloads": 280
     },
     "seb5594/hass-medication_monitoring-integration": {
       "marketplace": false,
-      "downloads": 424
+      "downloads": 425
     },
     "seb5594/hass-ninebot_e_scooters-integration": {
       "marketplace": true,
-      "downloads": 602
+      "downloads": 603
     },
     "seb5594/hass-perdis_roster-integration": {
       "marketplace": true,
-      "downloads": 267
+      "downloads": 268
     },
     "seb5594/hass-pulseaudio_loopback_extended-integration": {
       "marketplace": false,
-      "downloads": 403
+      "downloads": 404
     },
     "seb5594/hass-pwa_app_studio-integration": {
       "marketplace": true,
-      "downloads": 182
+      "downloads": 183
     },
     "seb5594/hass-gta6-integration": {
       "marketplace": false,
-      "downloads": 144
+      "downloads": 145
     },
     "seb5594/hass-tasso_tierregister-integration": {
       "marketplace": false,
-      "downloads": 50
+      "downloads": 53
     },
     "seb5594/hass-vacuum_mapguard-integration": {
       "marketplace": true,
-      "downloads": 429
+      "downloads": 430
     }
   }
 }
