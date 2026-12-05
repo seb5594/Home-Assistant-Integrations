@@ -27,7 +27,7 @@ Welcome to my collection of Home Assistant integrations! 🏠 From little helper
 
 ## At a glance
 
-🧩 **19 integrations** · ✅ **12 / 19 Marketplace** · ⬇ **Total downloads: 5,721**
+🧩 **19 integrations** · ✅ **12 / 19 Marketplace** · ⬇ **Total downloads: 5,722**
 
 [Official HACS / Marketplace catalog](https://github.com/hacs/default/blob/8d8d745fc824f5b03bf0fb7cf1de9e857ad49ca5/integration). Downloads count release asset downloads across all published GitHub releases, including pre-releases. GitHub-generated source archives are excluded. Repeat downloads count again, so these figures do not measure unique users or active installations. Data checked on 2026-12-05 (UTC), refreshed by the hourly catalog sync.
 
@@ -53,7 +53,7 @@ What does the integration do? Which version do I need? Here's everything at a gl
 | <a href="#integration-pwa-app-studio"><img src="assets/brands/pwa_app_studio.png" height="28" alt=""> <strong>PWA Web-App Studio</strong><br><sub>Turn dashboards into your own web apps.</sub></a> | <a href="#integration-pwa-app-studio">2026.11.27.1<br><sub>HA ≥ 2021.12.0</sub></a> | <a href="#integration-pwa-app-studio"><span title="Marketplace listed">✅</span></a> | <a href="#integration-pwa-app-studio">209</a> |
 | <a href="#integration-rockstar-companion"><img src="assets/catalog.svg" height="28" alt=""> <strong>Rockstar &amp; Leonida Companion</strong><br><sub>Track GTA VI progress and play sessions.</sub></a> | <a href="#integration-rockstar-companion">v0.1.0<br><sub>HA ≥ 2026.11.0</sub></a> | <a href="#integration-rockstar-companion"><span title="Custom repository">➕</span></a> | <a href="#integration-rockstar-companion">171</a> |
 | <a href="#integration-tasso-tierregister"><img src="assets/brands/tasso_tierregister.png" height="28" alt=""> <strong>TASSO Tierregister</strong><br><sub>Home Assistant custom component to localize missing pets provided by…</sub></a> | <a href="#integration-tasso-tierregister">2026.12.04.2<br><sub>HA ≥ 2021.11.5</sub></a> | <a href="#integration-tasso-tierregister"><span title="Custom repository">➕</span></a> | <a href="#integration-tasso-tierregister">88</a> |
-| <a href="#integration-vacuum-mapguard"><img src="assets/brands/vacuum_mapguard.png" height="28" alt=""> <strong>Vacuum MapGuard</strong><br><sub>Clean room by room without losing your saved map.</sub></a> | <a href="#integration-vacuum-mapguard">v1.1.4<br><sub>HA ≥ 2026.3.0</sub></a> | <a href="#integration-vacuum-mapguard"><span title="Marketplace listed">✅</span></a> | <a href="#integration-vacuum-mapguard">456</a> |
+| <a href="#integration-vacuum-mapguard"><img src="assets/brands/vacuum_mapguard.png" height="28" alt=""> <strong>Vacuum MapGuard</strong><br><sub>Clean room by room without losing your saved map.</sub></a> | <a href="#integration-vacuum-mapguard">v1.1.4<br><sub>HA ≥ 2026.3.0</sub></a> | <a href="#integration-vacuum-mapguard"><span title="Marketplace listed">✅</span></a> | <a href="#integration-vacuum-mapguard">457</a> |
 
 ✅ Listed in the official store · ➕ Add as a custom repository · ❔ Unknown. Click any linked value to jump to the project.
 
@@ -627,7 +627,7 @@ Makes `vacuum.start` clean your rooms one by one instead of running the vendor's
   <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.4"><img src="https://img.shields.io/static/v1?label=release&amp;message=v1.1.4&amp;color=1877A5&amp;style=flat" alt="release: v1.1.4" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.3.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2026.3.0" height="26"><br>
   <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/commit/7da509aa57121a11e7cc5a6db514f545c940eb6a/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-vacuum_mapguard-integration/7da509aa57121a11e7cc5a6db514f545c940eb6a?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=5%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 5 passed" height="22"><br>
   <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.4/vacuum_mapguard.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-vacuum_mapguard-integration/v1.1.4/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-vacuum_mapguard-integration?label=issues" alt="issues" height="20"></a><br>
-  <strong>Marketplace listed</strong> · ⬇ <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases">Total downloads: 456</a><br>
+  <strong>Marketplace listed</strong> · ⬇ <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases">Total downloads: 457</a><br>
   📦 <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.4/vacuum_mapguard.zip">Release package</a> · <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/blob/7da509aa57121a11e7cc5a6db514f545c940eb6a/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration">GitHub repository</a>
 </p>
 
