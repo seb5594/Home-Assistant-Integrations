@@ -545,18 +545,18 @@
   },
   {
     "repository": "seb5594/hass-tasso_tierregister-integration",
-    "commit": "54d64f41ca40ffb139fe786f8b5025437022c78c",
+    "commit": "7726e3e8828cce428845b445151d9733c64b4e4b",
     "domain": "tasso_tierregister",
-    "name": "TASSO Tierregister",
-    "version": "2026.12.05.1",
-    "release_tag": "2026.12.05.1",
-    "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.1",
-    "published_at": "2026-12-05T20:07:25Z",
-    "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.1/tasso_tierregister.zip",
+    "name": "TASSO e.V. Tierregister",
+    "version": "2026.12.05.2",
+    "release_tag": "2026.12.05.2",
+    "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.2",
+    "published_at": "2026-12-05T20:17:01Z",
+    "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.2/tasso_tierregister.zip",
     "package": {
       "name": "tasso_tierregister.zip",
-      "url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.1/tasso_tierregister.zip",
-      "sha256": "fa73f409d855bb76f2410680694f7425ebd404f0d380acd53dcce17aa3c43e79"
+      "url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.2/tasso_tierregister.zip",
+      "sha256": "c55c5e9e89476f809574181baf6f5c24f6b0b8139cc175989490043cb52e67b3"
     },
     "homeassistant": "2021.11.5",
     "description": "Home Assistant custom component to localize missing pets provided by the German Pet Registry TASSO e.V.",
@@ -575,7 +575,7 @@
     "ci": "ci.yml",
     "tests": "2 passed",
     "logo": "assets/brands/tasso_tierregister.png",
-    "logo_source": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.1 (tasso_tierregister.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.2 (tasso_tierregister.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-vacuum_mapguard-integration",

@@ -51,7 +51,7 @@ What does the integration do? Which version do I need? Here's everything at a gl
 | <a href="#integration-pulseaudio-loopback"><img src="assets/brands/pulseaudio_loopback.png" height="28" alt=""> <strong>PulseAudio Loopback Extended</strong><br><sub>Fine-tune PulseAudio loopback routing.</sub></a> | <a href="#integration-pulseaudio-loopback">v1.0.0<br><sub>HA ≥ 2022.4.0</sub></a> | <a href="#integration-pulseaudio-loopback"><span title="Custom repository">➕</span></a> | <a href="#integration-pulseaudio-loopback">470</a> |
 | <a href="#integration-pwa-app-studio"><img src="assets/brands/pwa_app_studio.png" height="28" alt=""> <strong>PWA Web-App Studio</strong><br><sub>Turn dashboards into your own web apps.</sub></a> | <a href="#integration-pwa-app-studio">2026.11.27.1<br><sub>HA ≥ 2021.12.0</sub></a> | <a href="#integration-pwa-app-studio"><span title="Marketplace listed">✅</span></a> | <a href="#integration-pwa-app-studio">249</a> |
 | <a href="#integration-rockstar-companion"><img src="assets/catalog.svg" height="28" alt=""> <strong>Rockstar &amp; Leonida Companion</strong><br><sub>Track GTA VI progress and play sessions.</sub></a> | <a href="#integration-rockstar-companion">v0.1.0<br><sub>HA ≥ 2026.11.0</sub></a> | <a href="#integration-rockstar-companion"><span title="Custom repository">➕</span></a> | <a href="#integration-rockstar-companion">211</a> |
-| <a href="#integration-tasso-tierregister"><img src="assets/brands/tasso_tierregister.png" height="28" alt=""> <strong>TASSO Tierregister</strong><br><sub>Home Assistant custom component to localize missing pets provided by…</sub></a> | <a href="#integration-tasso-tierregister">2026.12.05.1<br><sub>HA ≥ 2021.11.5</sub></a> | <a href="#integration-tasso-tierregister"><span title="Custom repository">➕</span></a> | <a href="#integration-tasso-tierregister">131</a> |
+| <a href="#integration-tasso-tierregister"><img src="assets/brands/tasso_tierregister.png" height="28" alt=""> <strong>TASSO e.V. Tierregister</strong><br><sub>Home Assistant custom component to localize missing pets provided by…</sub></a> | <a href="#integration-tasso-tierregister">2026.12.05.2<br><sub>HA ≥ 2021.11.5</sub></a> | <a href="#integration-tasso-tierregister"><span title="Custom repository">➕</span></a> | <a href="#integration-tasso-tierregister">131</a> |
 | <a href="#integration-vacuum-mapguard"><img src="assets/brands/vacuum_mapguard.png" height="28" alt=""> <strong>Vacuum MapGuard</strong><br><sub>Clean room by room without losing your saved map.</sub></a> | <a href="#integration-vacuum-mapguard">v1.1.4<br><sub>HA ≥ 2026.3.0</sub></a> | <a href="#integration-vacuum-mapguard"><span title="Marketplace listed">✅</span></a> | <a href="#integration-vacuum-mapguard">496</a> |
 
 ✅ Listed in the official store · ➕ Add as a custom repository · ❔ Unknown. Click any linked value to jump to the project.
@@ -559,26 +559,26 @@ Track your GTA VI progress and turn game activity into Home Assistant automation
 
 <a name="integration-tasso-tierregister"></a>
 
-### <img src="assets/brands/tasso_tierregister.png" height="48" alt=""><br>TASSO Tierregister
+### <img src="assets/brands/tasso_tierregister.png" height="48" alt=""><br>TASSO e.V. Tierregister
 
 Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO e.V. and does not access private owner data.
 
 <p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-tasso_tierregister-integration&amp;category=integration"><strong>Open in HACS</strong></a> · 📖 <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/blob/54d64f41ca40ffb139fe786f8b5025437022c78c/README.md">Documentation</a><br>
-  <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.1"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.05.1&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.05.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202021.11.5&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2021.11.5" height="26"><br>
-  <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/commit/54d64f41ca40ffb139fe786f8b5025437022c78c/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-tasso_tierregister-integration/54d64f41ca40ffb139fe786f8b5025437022c78c?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=2%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 2 passed" height="22"><br>
-  <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.1/tasso_tierregister.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-tasso_tierregister-integration/2026.12.05.1/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-tasso_tierregister-integration?label=issues" alt="issues" height="20"></a><br>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-tasso_tierregister-integration&amp;category=integration"><strong>Open in HACS</strong></a> · 📖 <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/blob/7726e3e8828cce428845b445151d9733c64b4e4b/README.md">Documentation</a><br>
+  <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.2"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.05.2&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.05.2" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202021.11.5&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2021.11.5" height="26"><br>
+  <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/commit/7726e3e8828cce428845b445151d9733c64b4e4b/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-tasso_tierregister-integration/7726e3e8828cce428845b445151d9733c64b4e4b?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=2%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 2 passed" height="22"><br>
+  <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.2/tasso_tierregister.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-tasso_tierregister-integration/2026.12.05.2/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-tasso_tierregister-integration?label=issues" alt="issues" height="20"></a><br>
   <strong>Custom repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/releases">Total downloads: 131</a><br>
-  📦 <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.1/tasso_tierregister.zip">Release package</a> · <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/blob/54d64f41ca40ffb139fe786f8b5025437022c78c/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-tasso_tierregister-integration">GitHub repository</a>
+  📦 <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.2/tasso_tierregister.zip">Release package</a> · <a href="https://github.com/seb5594/hass-tasso_tierregister-integration/blob/7726e3e8828cce428845b445151d9733c64b4e4b/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-tasso_tierregister-integration">GitHub repository</a>
 </p>
 
 <details>
 <summary>Release and source details</summary>
 
 - Domain: `tasso_tierregister`
-- Published release: [2026.12.05.1](https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.1)
+- Published release: [2026.12.05.2](https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.2)
 - Source: [`integrations/tasso_tierregister`](integrations/tasso_tierregister) (Git submodule)
-- Pinned commit: [`54d64f4`](https://github.com/seb5594/hass-tasso_tierregister-integration/commit/54d64f41ca40ffb139fe786f8b5025437022c78c)
+- Pinned commit: [`7726e3e`](https://github.com/seb5594/hass-tasso_tierregister-integration/commit/7726e3e8828cce428845b445151d9733c64b4e4b)
 
 </details>
 
