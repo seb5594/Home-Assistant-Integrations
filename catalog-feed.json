@@ -65,15 +65,6 @@
       "package_url": "https://github.com/seb5594/hass-deepl_translator-integration/releases/download/2026.11.20/deepl_translator.zip"
     },
     {
-      "repository": "seb5594/hass-dynamic_browser_helper-integration",
-      "domain": "dynamic_browser_helper",
-      "name": "Dynamic Browser Helper",
-      "version": "2026.12.04",
-      "release_tag": "2026.12.04",
-      "release_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/tag/2026.12.04",
-      "package_url": "https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/download/2026.12.04/dynamic_browser_helper.zip"
-    },
-    {
       "repository": "seb5594/hass-escpos-thermal-printer-integration",
       "domain": "escpos_printer",
       "name": "ESC/POS Thermal Printer",

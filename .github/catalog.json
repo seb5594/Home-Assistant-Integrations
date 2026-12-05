@@ -28,10 +28,6 @@
     "commit": "2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109"
   },
   {
-    "repository": "seb5594/hass-dynamic_browser_helper-integration",
-    "commit": "b320552db77c2c2d4770c7460f6ca59a31349775"
-  },
-  {
     "repository": "seb5594/hass-escpos-thermal-printer-integration",
     "commit": "3e8050575b64f0d8de1bee356fa94e39c7c3cd86"
   },

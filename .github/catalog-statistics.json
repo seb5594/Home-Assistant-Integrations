@@ -4,7 +4,7 @@
   "repositories": {
     "seb5594/hass-action_eu_discounter-integration": {
       "marketplace": false,
-      "downloads": 162
+      "downloads": 142
     },
     "seb5594/hass-car_tires_season-integration": {
       "marketplace": true,
@@ -29,10 +29,6 @@
     "seb5594/hass-deepl_translator-integration": {
       "marketplace": true,
       "downloads": 457
-    },
-    "seb5594/hass-dynamic_browser_helper-integration": {
-      "marketplace": false,
-      "downloads": 70
     },
     "seb5594/hass-escpos-thermal-printer-integration": {
       "marketplace": false,

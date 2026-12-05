@@ -9,7 +9,7 @@
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/releases/latest"><img src="https://img.shields.io/github/v/release/seb5594/Home-Assistant-Integrations?display_name=tag&amp;label=Hub-Version&amp;color=1877A5" alt="Hub-Version"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/releases"><img src="https://img.shields.io/github/downloads/seb5594/Home-Assistant-Integrations/total?label=Hub-Downloads&amp;color=1877A5" alt="Hub-Downloads"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-Integrations?label=Sterne" alt="GitHub-Sterne"></a><br>
-  <img src="https://img.shields.io/badge/Integrationen-19-1877A5" alt="19 Integrationen">
+  <img src="https://img.shields.io/badge/Integrationen-18-1877A5" alt="18 Integrationen">
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Integrations/ci.yml?branch=main&amp;label=Pr%C3%BCfungen" alt="Katalogprüfungen"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Integrations/update.yml?branch=main&amp;label=Katalog-Sync" alt="Katalog-Synchronisierung"></a>
 </p>
@@ -27,7 +27,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Integrationen! 🏠 Hier findest
 
 ## Auf einen Blick
 
-🧩 **19 Integrationen** · ✅ **12 / 19 Marketplace** · ⬇ **Downloads gesamt: 6.013**
+🧩 **18 Integrationen** · ✅ **12 / 18 Marketplace** · ⬇ **Downloads gesamt: 5.923**
 
 [Offizieller HACS-/Marketplace-Katalog](https://github.com/hacs/default/blob/8d8d745fc824f5b03bf0fb7cf1de9e857ad49ca5/integration). Gezählt werden Downloads von Release-Dateien aller veröffentlichten GitHub-Releases einschließlich Vorabversionen. Automatisch erzeugte Quellcodearchive sind ausgeschlossen. Mehrfachdownloads werden mitgezählt; die Zahlen entsprechen weder eindeutigen Nutzern noch aktiven Installationen. Datenstand: 2026-12-05 (UTC), stündliche Aktualisierung durch den Katalog-Sync.
 
@@ -35,14 +35,13 @@ Was macht die Integration? Welche Version brauche ich? Hier siehst du es auf ein
 
 | 🧩 Integration | 📦 Release / HA | Store | ⬇ Downloads |
 | :--- | :---: | :---: | ---: |
-| <a href="#integration-action-eu-discounter"><img src="assets/brands/action_eu_discounter.png" height="28" alt=""> <strong>Action (European Discounter)</strong><br><sub>🇩🇪 Deutsch · 🇬🇧 English</sub></a> | <a href="#integration-action-eu-discounter">2026.12.04<br><sub>HA ≥ 2025.8.0</sub></a> | <a href="#integration-action-eu-discounter"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-action-eu-discounter">162</a> |
+| <a href="#integration-action-eu-discounter"><img src="assets/brands/action_eu_discounter.png" height="28" alt=""> <strong>Action (European Discounter)</strong><br><sub>🇩🇪 Deutsch · 🇬🇧 English</sub></a> | <a href="#integration-action-eu-discounter">2026.12.04<br><sub>HA ≥ 2025.8.0</sub></a> | <a href="#integration-action-eu-discounter"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-action-eu-discounter">142</a> |
 | <a href="#integration-car-tires-season"><img src="assets/brands/car_tires_season.png" height="28" alt=""> <strong>Car Tires Season</strong><br><sub>Den richtigen Zeitpunkt für den Reifenwechsel finden.</sub></a> | <a href="#integration-car-tires-season">2026.11.19<br><sub>HA ≥ 2022.8.0</sub></a> | <a href="#integration-car-tires-season"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-car-tires-season">318</a> |
 | <a href="#integration-ubpet-cat-litter-hub"><img src="assets/brands/ubpet_cat_litter_hub.png" height="28" alt=""> <strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong><br><sub>Smarte Katzenklos und ihre Besuchsstatistik im Blick.</sub></a> | <a href="#integration-ubpet-cat-litter-hub">2026.11.20<br><sub>HA ≥ 2023.6.0</sub></a> | <a href="#integration-ubpet-cat-litter-hub"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-ubpet-cat-litter-hub">512</a> |
 | <a href="#integration-cigarette-vending-finder"><img src="assets/brands/cigarette_vending_finder.png" height="28" alt=""> <strong>Cigarette Vending Finder</strong><br><sub>Erfasste Zigarettenautomaten in der Nähe finden.</sub></a> | <a href="#integration-cigarette-vending-finder">2026.11.28.2<br><sub>HA ≥ 2021.11.5</sub></a> | <a href="#integration-cigarette-vending-finder"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-cigarette-vending-finder">222</a> |
 | <a href="#integration-config-entry-panel"><img src="assets/brands/config_entry_panel.png" height="28" alt=""> <strong>Config Entry Panel</strong><br><sub>Integrationseinstellungen auch für normale Nutzer.</sub></a> | <a href="#integration-config-entry-panel">2026.11.26.3<br><sub>HA ≥ 2024.7.0</sub></a> | <a href="#integration-config-entry-panel"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-config-entry-panel">141</a> |
 | <a href="#integration-custom-integration-translator"><img src="assets/brands/custom_integration_translator.png" height="28" alt=""> <strong>Custom Integration Translator</strong><br><sub>HACS-Übersetzungen Phrase für Phrase bearbeiten.</sub></a> | <a href="#integration-custom-integration-translator">2026.11.20<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-custom-integration-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-custom-integration-translator">427</a> |
 | <a href="#integration-deepl-translator"><img src="assets/brands/deepl_translator.png" height="28" alt=""> <strong>DeepL Translator</strong><br><sub>Texte und Dokumente mit DeepL übersetzen.</sub></a> | <a href="#integration-deepl-translator">2026.11.20<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-deepl-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-deepl-translator">457</a> |
-| <a href="#integration-dynamic-browser-helper"><img src="assets/brands/dynamic_browser_helper.png" height="28" alt=""> <strong>Dynamic Browser Helper</strong><br><sub>Dynamic Browser Helper ist ein generisches Interaktions-Toolkit für…</sub></a> | <a href="#integration-dynamic-browser-helper">2026.12.04<br><sub>HA ≥ 2025.11.1</sub></a> | <a href="#integration-dynamic-browser-helper"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-dynamic-browser-helper">70</a> |
 | <a href="#integration-escpos-printer"><img src="assets/brands/escpos_printer.png" height="28" alt=""> <strong>ESC/POS Thermal Printer</strong><br><sub>Belege, Etiketten und QR-Codes per Automation drucken.</sub></a> | <a href="#integration-escpos-printer">2026.11.26<br><sub>HA ≥ 2026.5.0</sub></a> | <a href="#integration-escpos-printer"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-escpos-printer">262</a> |
 | <a href="#integration-escpos-designer"><img src="assets/brands/escpos_designer.png" height="28" alt=""> <strong>ESC/POS Thermal Printer Designer</strong><br><sub>Thermodruck-Layouts direkt im Browser gestalten.</sub></a> | <a href="#integration-escpos-designer">2026.11.27.1<br><sub>HA ≥ 2024.12.0</sub></a> | <a href="#integration-escpos-designer"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-escpos-designer">263</a> |
 | <a href="#integration-google-translator"><img src="assets/brands/google_translator.png" height="28" alt=""> <strong>Google Translator</strong><br><sub>Google-Übersetzungen auch ohne Konto.</sub></a> | <a href="#integration-google-translator">2026.11.26<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-google-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-google-translator">323</a> |
@@ -105,7 +104,7 @@ Projektbeschreibungen werden bevorzugt aus der deutschen README übernommen. Ist
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.04"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.04&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.04" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202025.8.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2025.8.0" height="26"><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/commit/f57642864a880d4633e24c9a903e94dedcac83e1/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-action_eu_discounter-integration/f57642864a880d4633e24c9a903e94dedcac83e1?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=123%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 123 bestanden" height="22"><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.04/action_eu_discounter.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/2026.12.04/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-action_eu_discounter-integration?label=Issues" alt="Issues" height="20"></a><br>
-  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Downloads gesamt: 162</a><br>
+  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Downloads gesamt: 142</a><br>
   📦 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.04/action_eu_discounter.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-action_eu_discounter-integration">GitHub-Repository</a>
 </p>
 
@@ -290,35 +289,6 @@ DeepL überall in Home Assistant nutzen: Texte und Dateien aus Automatisierungen
 - Veröffentlichter Release: [2026.11.20](https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.11.20)
 - Quellcode: [`integrations/deepl_translator`](integrations/deepl_translator) (Git-Submodul)
 - Fixierter Commit: [`2a39e2a`](https://github.com/seb5594/hass-deepl_translator-integration/commit/2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109)
-
-</details>
-
-[⬆ Zurück zur Übersicht](#catalog-overview)
-
----
-
-<a name="integration-dynamic-browser-helper"></a>
-
-### <img src="assets/brands/dynamic_browser_helper.png" height="48" alt=""><br>Dynamic Browser Helper
-
-**Dynamic Browser Helper** ist ein generisches Interaktions-Toolkit für Home Assistant, mit dem andere Integrationen eine Live-Browser-Antwort ihrer Nutzer einholen können - ein Cookie, ein ausgefülltes Formular, eine bestätigte OAuth-Session - **ohne Supervisor, ohne dediziertes Chromium-Add-on und unabhängig vom Hosting-Modus.** Es nutzt den Browser, den der Nutzer bereits hat: ein Desktop-Chrome, mobiles Safari, das WebView der Home-Assistant-Companion-App, alles mit Cookie-Store und…
-
-<p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-dynamic_browser_helper-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-dynamic_browser_helper-integration/blob/b320552db77c2c2d4770c7460f6ca59a31349775/README.de.md">Dokumentation</a><br>
-  <a href="https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/tag/2026.12.04"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.04&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.04" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202025.11.1&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2025.11.1" height="26"><br>
-  <a href="https://github.com/seb5594/hass-dynamic_browser_helper-integration/commit/b320552db77c2c2d4770c7460f6ca59a31349775/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-dynamic_browser_helper-integration/b320552db77c2c2d4770c7460f6ca59a31349775?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=16%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 16 bestanden" height="22"><br>
-  <a href="https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/download/2026.12.04/dynamic_browser_helper.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-dynamic_browser_helper-integration/2026.12.04/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-dynamic_browser_helper-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-dynamic_browser_helper-integration?label=Issues" alt="Issues" height="20"></a><br>
-  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases">Downloads gesamt: 70</a><br>
-  📦 <a href="https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/download/2026.12.04/dynamic_browser_helper.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-dynamic_browser_helper-integration/blob/b320552db77c2c2d4770c7460f6ca59a31349775/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-dynamic_browser_helper-integration">GitHub-Repository</a>
-</p>
-
-<details>
-<summary>Release- und Quellcodedetails</summary>
-
-- Domain: `dynamic_browser_helper`
-- Veröffentlichter Release: [2026.12.04](https://github.com/seb5594/hass-dynamic_browser_helper-integration/releases/tag/2026.12.04)
-- Quellcode: [`integrations/dynamic_browser_helper`](integrations/dynamic_browser_helper) (Git-Submodul)
-- Fixierter Commit: [`b320552`](https://github.com/seb5594/hass-dynamic_browser_helper-integration/commit/b320552db77c2c2d4770c7460f6ca59a31349775)
 
 </details>
 
