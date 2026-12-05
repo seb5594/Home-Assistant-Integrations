@@ -2,7 +2,7 @@
 
 Source graphics retain their original rights and licenses.
 
-- **Action.com (European Non-Food-Discounter)** (`assets/brands/action_eu_discounter.png`): https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.05.4 (action_eu_discounter.zip: brand/logo.png)
+- **Action.com (European Non-Food-Discounter)** (`assets/brands/action_eu_discounter.png`): https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.05.5 (action_eu_discounter.zip: brand/logo.png)
 - **Car Tires Season** (`assets/brands/car_tires_season.png`): https://github.com/seb5594/hass-car_tires_season-integration/releases/tag/2026.11.19 (car_tires_season.zip: brand/icon.png)
 - **Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant** (`assets/brands/ubpet_cat_litter_hub.png`): https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/tag/2026.11.20 (ubpet_cat_litter_hub.zip: brand/logo.png)
 - **Cigarette Vending Finder** (`assets/brands/cigarette_vending_finder.png`): https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases/tag/2026.11.28.2 (cigarette_vending_finder.zip: brand/logo.png)
