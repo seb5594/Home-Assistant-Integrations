@@ -4,7 +4,7 @@
   "repositories": {
     "seb5594/hass-action_eu_discounter-integration": {
       "marketplace": false,
-      "downloads": 169
+      "downloads": 173
     },
     "seb5594/hass-car_tires_season-integration": {
       "marketplace": true,
@@ -52,7 +52,7 @@
     },
     "seb5594/hass-perdis_roster-integration": {
       "marketplace": true,
-      "downloads": 327
+      "downloads": 0
     },
     "seb5594/hass-pulseaudio_loopback_extended-integration": {
       "marketplace": false,
