@@ -4,7 +4,7 @@
   "repositories": {
     "seb5594/hass-action_eu_discounter-integration": {
       "marketplace": false,
-      "downloads": 182
+      "downloads": 183
     },
     "seb5594/hass-car_tires_season-integration": {
       "marketplace": true,
@@ -68,7 +68,7 @@
     },
     "seb5594/hass-tasso_tierregister-integration": {
       "marketplace": false,
-      "downloads": 129
+      "downloads": 131
     },
     "seb5594/hass-vacuum_mapguard-integration": {
       "marketplace": true,

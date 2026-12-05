@@ -545,28 +545,28 @@
   },
   {
     "repository": "seb5594/hass-tasso_tierregister-integration",
-    "commit": "4018521a6fe20dca2c4a5fa7f5f6c55abb9e064f",
+    "commit": "54d64f41ca40ffb139fe786f8b5025437022c78c",
     "domain": "tasso_tierregister",
     "name": "TASSO Tierregister",
-    "version": "2026.12.05",
-    "release_tag": "2026.12.05",
-    "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05",
-    "published_at": "2026-12-05T19:47:15Z",
-    "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05/tasso_tierregister.zip",
+    "version": "2026.12.05.1",
+    "release_tag": "2026.12.05.1",
+    "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.1",
+    "published_at": "2026-12-05T20:07:25Z",
+    "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.1/tasso_tierregister.zip",
     "package": {
       "name": "tasso_tierregister.zip",
-      "url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05/tasso_tierregister.zip",
-      "sha256": "830005898fe67d5d9e27388c30271ec011d5ffdd65d712a52c443a5fad6b3365"
+      "url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05.1/tasso_tierregister.zip",
+      "sha256": "fa73f409d855bb76f2410680694f7425ebd404f0d380acd53dcce17aa3c43e79"
     },
     "homeassistant": "2021.11.5",
     "description": "Home Assistant custom component to localize missing pets provided by the German Pet Registry TASSO e.V.",
     "readmes": {
       "en": {
-        "description": "Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO and does not access private owner data.",
+        "description": "Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO e.V. and does not access private owner data.",
         "path": "README.md"
       },
       "de": {
-        "description": "Öffentliche Suchmeldungen vermisster Tiere von TASSO e.V. im eigenen Umkreis anzeigen. Unabhängiges Community-Projekt ohne Verbindung zu TASSO und ohne Zugriff auf private Halterdaten.",
+        "description": "Öffentliche Suchmeldungen vermisster Tiere von TASSO e.V. im eigenen Umkreis anzeigen. Unabhängiges Community-Projekt ohne Verbindung zum TASSO e.V. und ohne Zugriff auf private Halterdaten.",
         "path": "README.de.md"
       }
     },
@@ -575,7 +575,7 @@
     "ci": "ci.yml",
     "tests": "2 passed",
     "logo": "assets/brands/tasso_tierregister.png",
-    "logo_source": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05 (tasso_tierregister.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.1 (tasso_tierregister.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-vacuum_mapguard-integration",
