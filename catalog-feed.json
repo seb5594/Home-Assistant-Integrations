@@ -149,10 +149,10 @@
       "repository": "seb5594/hass-tasso_tierregister-integration",
       "domain": "tasso_tierregister",
       "name": "TASSO Tierregister",
-      "version": "2026.12.04.2",
-      "release_tag": "2026.12.04.2",
-      "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.04.2",
-      "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.04.2/tasso_tierregister.zip"
+      "version": "2026.12.05",
+      "release_tag": "2026.12.05",
+      "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05",
+      "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.05/tasso_tierregister.zip"
     },
     {
       "repository": "seb5594/hass-vacuum_mapguard-integration",
