@@ -613,36 +613,36 @@
   },
   {
     "repository": "seb5594/hass-yubikey_totp_mfa_auth-integration",
-    "commit": "a4ff0aad50f128316b3ef25b6d6a988c575bd0b7",
+    "commit": "f17b8e9f3a0bb9645fa448eb97709e9e29de8dbd",
     "domain": "yubikey_totp_mfa",
-    "name": "YubiKey TOTP MFA Authentication",
-    "version": "1.0.0",
-    "release_tag": "v1.0.0",
-    "release_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.0.0",
-    "published_at": "2026-12-06T16:32:21Z",
-    "package_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.0.0/yubikey_totp_mfa.zip",
+    "name": "YubiKey OTP MFA Authentication",
+    "version": "1.1.0",
+    "release_tag": "v1.1.0",
+    "release_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.1.0",
+    "published_at": "2026-12-06T20:25:31Z",
+    "package_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.1.0/yubikey_totp_mfa.zip",
     "package": {
       "name": "yubikey_totp_mfa.zip",
-      "url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.0.0/yubikey_totp_mfa.zip",
-      "sha256": "d8894026a7582efbf4a4ef877bb0acc5a4413db03fb1b16695ad2d0111a3da8a"
+      "url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.1.0/yubikey_totp_mfa.zip",
+      "sha256": "fa13c4faf5f1e7dc4e72b126eed16f32c360b06981517d48664bb0b42eab884f"
     },
     "homeassistant": "2021.11.5",
     "description": "Native Home Assistant MFA using YubiKey OATH-TOTP and 44-character Yubico OTP, with per-user enrollment, replay protection, and rate limiting.",
     "readmes": {
       "en": {
-        "description": "Want to use a YubiKey you already have to protect your Home Assistant sign-in? This integration adds **YubiKey OATH-TOTP** to Home Assistant's own multi-factor authentication (MFA) screen. Your password stays the first step; the key's current one-time code is the second.",
+        "description": "Want to use a YubiKey you already have to protect your Home Assistant sign-in? This integration adds two YubiKey methods to Home Assistant's own multi-factor authentication (MFA) screen: **OATH-TOTP** (the familiar 6- or 8-digit code) and **Yubico OTP** (the 44-character code older keys type when touched). Your password stays the first step; your key's one-time code is the second.",
         "path": "README.md"
       },
       "de": {
-        "description": "Du möchtest deinen Home-Assistant-Login mit einem YubiKey absichern, den du ohnehin nutzt? Diese Integration ergänzt die eingebaute Multi-Faktor-Authentifizierung (MFA) um **YubiKey OATH-TOTP**. Dein Passwort bleibt der erste Schritt; danach gibst du den aktuellen Einmalcode vom Schlüssel ein.",
+        "description": "Du möchtest deinen Home-Assistant-Login mit einem YubiKey absichern, den du ohnehin nutzt? Diese Integration ergänzt die eingebaute Multi-Faktor-Authentifizierung (MFA) um zwei Verfahren: **OATH-TOTP** (den bekannten 6- oder 8-stelligen Code) und **Yubico OTP** (den 44-stelligen Code, den ältere Schlüssel nach Berührung eintippen). Dein Passwort bleibt der erste Schritt; danach gibst du den Einmalcode deines Schlüssels ein.",
         "path": "README.de.md"
       }
     },
     "teasers": {},
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
-    "tests": "",
+    "tests": "50 passed",
     "logo": "assets/brands/yubikey_totp_mfa.png",
-    "logo_source": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.0.0 (yubikey_totp_mfa.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.1.0 (yubikey_totp_mfa.zip: brand/logo.png)"
   }
 ]

@@ -20,4 +20,4 @@ Source graphics retain their original rights and licenses.
 - **PWA Web-App Studio** (`assets/brands/pwa_app_studio.png`): https://github.com/seb5594/hass-pwa_app_studio-integration/releases/tag/2026.11.27.1 (pwa_app_studio.zip: brand/icon.png)
 - **Rockstar & Leonida Companion** (`assets/catalog.svg`): Original catalog fallback symbol; not a source project brand asset.
 - **Vacuum MapGuard** (`assets/brands/vacuum_mapguard.png`): https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.8 (vacuum_mapguard.zip: brand/logo.png)
-- **YubiKey TOTP MFA Authentication** (`assets/brands/yubikey_totp_mfa.png`): https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.0.0 (yubikey_totp_mfa.zip: brand/logo.png)
+- **YubiKey OTP MFA Authentication** (`assets/brands/yubikey_totp_mfa.png`): https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.1.0 (yubikey_totp_mfa.zip: brand/logo.png)

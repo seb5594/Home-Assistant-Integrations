@@ -166,11 +166,11 @@
     {
       "repository": "seb5594/hass-yubikey_totp_mfa_auth-integration",
       "domain": "yubikey_totp_mfa",
-      "name": "YubiKey TOTP MFA Authentication",
-      "version": "1.0.0",
-      "release_tag": "v1.0.0",
-      "release_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.0.0",
-      "package_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.0.0/yubikey_totp_mfa.zip"
+      "name": "YubiKey OTP MFA Authentication",
+      "version": "1.1.0",
+      "release_tag": "v1.1.0",
+      "release_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.1.0",
+      "package_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.1.0/yubikey_totp_mfa.zip"
     }
   ]
 }

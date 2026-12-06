@@ -73,6 +73,6 @@
   },
   {
     "repository": "seb5594/hass-yubikey_totp_mfa_auth-integration",
-    "commit": "a4ff0aad50f128316b3ef25b6d6a988c575bd0b7"
+    "commit": "f17b8e9f3a0bb9645fa448eb97709e9e29de8dbd"
   }
 ]
