@@ -610,5 +610,39 @@
     "tests": "5 passed",
     "logo": "assets/brands/vacuum_mapguard.png",
     "logo_source": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.8 (vacuum_mapguard.zip: brand/logo.png)"
+  },
+  {
+    "repository": "seb5594/hass-yubikey_totp_mfa_auth-integration",
+    "commit": "a4ff0aad50f128316b3ef25b6d6a988c575bd0b7",
+    "domain": "yubikey_totp_mfa",
+    "name": "YubiKey TOTP MFA Authentication",
+    "version": "1.0.0",
+    "release_tag": "v1.0.0",
+    "release_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.0.0",
+    "published_at": "2026-12-06T16:32:21Z",
+    "package_url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.0.0/yubikey_totp_mfa.zip",
+    "package": {
+      "name": "yubikey_totp_mfa.zip",
+      "url": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.0.0/yubikey_totp_mfa.zip",
+      "sha256": "d8894026a7582efbf4a4ef877bb0acc5a4413db03fb1b16695ad2d0111a3da8a"
+    },
+    "homeassistant": "2021.11.5",
+    "description": "Native Home Assistant multi-factor authentication with YubiKey OATH-TOTP, per-user enrollment, replay protection, and rate limiting.",
+    "readmes": {
+      "en": {
+        "description": "Want to use a YubiKey you already have to protect your Home Assistant sign-in? This integration adds **YubiKey OATH-TOTP** to Home Assistant's own multi-factor authentication (MFA) screen. Your password stays the first step; the key's current one-time code is the second.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Du möchtest deinen Home-Assistant-Login mit einem YubiKey absichern, den du ohnehin nutzt? Diese Integration ergänzt die eingebaute Multi-Faktor-Authentifizierung (MFA) um **YubiKey OATH-TOTP**. Dein Passwort bleibt der erste Schritt; danach gibst du den aktuellen Einmalcode vom Schlüssel ein.",
+        "path": "README.de.md"
+      }
+    },
+    "teasers": {},
+    "changelog": "CHANGELOG.md",
+    "ci": "ci.yml",
+    "tests": "",
+    "logo": "assets/brands/yubikey_totp_mfa.png",
+    "logo_source": "https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.0.0 (yubikey_totp_mfa.zip: brand/logo.png)"
   }
 ]

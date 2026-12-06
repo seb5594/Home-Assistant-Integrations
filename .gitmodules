@@ -52,3 +52,6 @@
 [submodule "vacuum_mapguard"]
 	path = integrations/vacuum_mapguard
 	url = https://github.com/seb5594/hass-vacuum_mapguard-integration.git
+[submodule "yubikey_totp_mfa"]
+	path = integrations/yubikey_totp_mfa
+	url = https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration.git

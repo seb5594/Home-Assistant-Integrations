@@ -12,7 +12,7 @@
     },
     "seb5594/hass-ubpet_cat_litter_hub-integration": {
       "marketplace": true,
-      "downloads": 578
+      "downloads": 580
     },
     "seb5594/hass-cigarette_vending_finder-integration": {
       "marketplace": true,
@@ -72,7 +72,11 @@
     },
     "seb5594/hass-vacuum_mapguard-integration": {
       "marketplace": true,
-      "downloads": 545
+      "downloads": 547
+    },
+    "seb5594/hass-yubikey_totp_mfa_auth-integration": {
+      "marketplace": false,
+      "downloads": 0
     }
   }
 }

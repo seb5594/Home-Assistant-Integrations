@@ -9,7 +9,7 @@
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/releases/latest"><img src="https://img.shields.io/github/v/release/seb5594/Home-Assistant-Integrations?display_name=tag&amp;label=Hub-Version&amp;color=1877A5" alt="Hub-Version"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/releases"><img src="https://img.shields.io/github/downloads/seb5594/Home-Assistant-Integrations/total?label=Hub-Downloads&amp;color=1877A5" alt="Hub-Downloads"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-Integrations?label=Sterne" alt="GitHub-Sterne"></a><br>
-  <img src="https://img.shields.io/badge/Integrationen-18-1877A5" alt="18 Integrationen">
+  <img src="https://img.shields.io/badge/Integrationen-19-1877A5" alt="19 Integrationen">
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Integrations/ci.yml?branch=main&amp;label=Pr%C3%BCfungen" alt="Katalogprüfungen"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Integrations/update.yml?branch=main&amp;label=Katalog-Sync" alt="Katalog-Synchronisierung"></a>
 </p>
@@ -27,7 +27,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Integrationen! 🏠 Hier findest
 
 ## Auf einen Blick
 
-🧩 **18 Integrationen** · ✅ **12 / 18 Marketplace** · ⬇ **Downloads gesamt: 7.148**
+🧩 **19 Integrationen** · ✅ **12 / 19 Marketplace** · ⬇ **Downloads gesamt: 7.152**
 
 [Offizieller HACS-/Marketplace-Katalog](https://github.com/hacs/default/blob/8d8d745fc824f5b03bf0fb7cf1de9e857ad49ca5/integration). Gezählt werden Downloads von Release-Dateien aller veröffentlichten GitHub-Releases einschließlich Vorabversionen. Automatisch erzeugte Quellcodearchive sind ausgeschlossen. Mehrfachdownloads werden mitgezählt; die Zahlen entsprechen weder eindeutigen Nutzern noch aktiven Installationen. Datenstand: 2026-12-06 (UTC), stündliche Aktualisierung durch den Katalog-Sync.
 
@@ -37,7 +37,7 @@ Was macht die Integration? Welche Version brauche ich? Hier siehst du es auf ein
 | :--- | :---: | :---: | ---: |
 | <a href="#integration-action-eu-discounter"><img src="assets/brands/action_eu_discounter.png" height="28" alt=""> <strong>Action.com (European Non-Food-Discounter)</strong><br><sub>🇩🇪 Deutsch · 🇬🇧 English</sub></a> | <a href="#integration-action-eu-discounter">2026.12.06.6<br><sub>HA ≥ 2025.8.0</sub></a> | <a href="#integration-action-eu-discounter"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-action-eu-discounter">201</a> |
 | <a href="#integration-car-tires-season"><img src="assets/brands/car_tires_season.png" height="28" alt=""> <strong>Car Tires Season</strong><br><sub>Den richtigen Zeitpunkt für den Reifenwechsel finden.</sub></a> | <a href="#integration-car-tires-season">2026.11.19<br><sub>HA ≥ 2022.8.0</sub></a> | <a href="#integration-car-tires-season"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-car-tires-season">385</a> |
-| <a href="#integration-ubpet-cat-litter-hub"><img src="assets/brands/ubpet_cat_litter_hub.png" height="28" alt=""> <strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong><br><sub>Smarte Katzenklos und ihre Besuchsstatistik im Blick.</sub></a> | <a href="#integration-ubpet-cat-litter-hub">2026.11.20<br><sub>HA ≥ 2023.6.0</sub></a> | <a href="#integration-ubpet-cat-litter-hub"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-ubpet-cat-litter-hub">578</a> |
+| <a href="#integration-ubpet-cat-litter-hub"><img src="assets/brands/ubpet_cat_litter_hub.png" height="28" alt=""> <strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong><br><sub>Smarte Katzenklos und ihre Besuchsstatistik im Blick.</sub></a> | <a href="#integration-ubpet-cat-litter-hub">2026.11.20<br><sub>HA ≥ 2023.6.0</sub></a> | <a href="#integration-ubpet-cat-litter-hub"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-ubpet-cat-litter-hub">580</a> |
 | <a href="#integration-cigarette-vending-finder"><img src="assets/brands/cigarette_vending_finder.png" height="28" alt=""> <strong>Cigarette Vending Finder</strong><br><sub>Erfasste Zigarettenautomaten in der Nähe finden.</sub></a> | <a href="#integration-cigarette-vending-finder">2026.11.28.2<br><sub>HA ≥ 2021.11.5</sub></a> | <a href="#integration-cigarette-vending-finder"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-cigarette-vending-finder">288</a> |
 | <a href="#integration-config-entry-panel"><img src="assets/brands/config_entry_panel.png" height="28" alt=""> <strong>Config Entry Panel</strong><br><sub>Integrationseinstellungen auch für normale Nutzer.</sub></a> | <a href="#integration-config-entry-panel">2026.11.26.3<br><sub>HA ≥ 2024.7.0</sub></a> | <a href="#integration-config-entry-panel"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-config-entry-panel">209</a> |
 | <a href="#integration-custom-integration-translator"><img src="assets/brands/custom_integration_translator.png" height="28" alt=""> <strong>Custom Integration Translator</strong><br><sub>HACS-Übersetzungen Phrase für Phrase bearbeiten.</sub></a> | <a href="#integration-custom-integration-translator">2026.11.20<br><sub>HA ≥ 2023.7.0</sub></a> | <a href="#integration-custom-integration-translator"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-custom-integration-translator">493</a> |
@@ -52,7 +52,8 @@ Was macht die Integration? Welche Version brauche ich? Hier siehst du es auf ein
 | <a href="#integration-pulseaudio-loopback"><img src="assets/brands/pulseaudio_loopback.png" height="28" alt=""> <strong>PulseAudio Loopback Extended</strong><br><sub>PulseAudio-Loopback und Audio-Routing feinjustieren.</sub></a> | <a href="#integration-pulseaudio-loopback">v1.0.0<br><sub>HA ≥ 2022.4.0</sub></a> | <a href="#integration-pulseaudio-loopback"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-pulseaudio-loopback">511</a> |
 | <a href="#integration-pwa-app-studio"><img src="assets/brands/pwa_app_studio.png" height="28" alt=""> <strong>PWA Web-App Studio</strong><br><sub>Aus Dashboards eigene Web-Apps machen.</sub></a> | <a href="#integration-pwa-app-studio">2026.11.27.1<br><sub>HA ≥ 2021.12.0</sub></a> | <a href="#integration-pwa-app-studio"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-pwa-app-studio">290</a> |
 | <a href="#integration-rockstar-companion"><img src="assets/catalog.svg" height="28" alt=""> <strong>Rockstar &amp; Leonida Companion</strong><br><sub>GTA-VI-Fortschritt und Spielzeiten erfassen.</sub></a> | <a href="#integration-rockstar-companion">v0.1.0<br><sub>HA ≥ 2026.11.0</sub></a> | <a href="#integration-rockstar-companion"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-rockstar-companion">252</a> |
-| <a href="#integration-vacuum-mapguard"><img src="assets/brands/vacuum_mapguard.png" height="28" alt=""> <strong>Vacuum MapGuard</strong><br><sub>Raum für Raum reinigen, ohne die Karte zu verlieren.</sub></a> | <a href="#integration-vacuum-mapguard">v1.1.8<br><sub>HA ≥ 2026.3.0</sub></a> | <a href="#integration-vacuum-mapguard"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-vacuum-mapguard">545</a> |
+| <a href="#integration-vacuum-mapguard"><img src="assets/brands/vacuum_mapguard.png" height="28" alt=""> <strong>Vacuum MapGuard</strong><br><sub>Raum für Raum reinigen, ohne die Karte zu verlieren.</sub></a> | <a href="#integration-vacuum-mapguard">v1.1.8<br><sub>HA ≥ 2026.3.0</sub></a> | <a href="#integration-vacuum-mapguard"><span title="Im Marketplace gelistet">✅</span></a> | <a href="#integration-vacuum-mapguard">547</a> |
+| <a href="#integration-yubikey-totp-mfa"><img src="assets/brands/yubikey_totp_mfa.png" height="28" alt=""> <strong>YubiKey TOTP MFA Authentication</strong><br><sub>Du möchtest deinen Home-Assistant-Login mit einem YubiKey absichern,…</sub></a> | <a href="#integration-yubikey-totp-mfa">v1.0.0<br><sub>HA ≥ 2021.11.5</sub></a> | <a href="#integration-yubikey-totp-mfa"><span title="Benutzerdefiniertes Repository">➕</span></a> | <a href="#integration-yubikey-totp-mfa">0</a> |
 
 ✅ Im offiziellen Store gelistet · ➕ Als benutzerdefiniertes Repository hinzufügen · ❔ Unbekannt. Klicke auf einen verlinkten Wert, um direkt zur Integration zu springen.
 
@@ -162,7 +163,7 @@ Eine Home-Assistant-Integration für smarte Katzenklos, die dieselbe Cloud-API n
   <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/tag/2026.11.20"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.20&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.20" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.6.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.6.0" height="26"><br>
   <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/commit/63bdae70134f0f9c41dd0e267ea598341f8fb9c5/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-ubpet_cat_litter_hub-integration/63bdae70134f0f9c41dd0e267ea598341f8fb9c5?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=165%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 165 bestanden" height="22"><br>
   <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.11.20/ubpet_cat_litter_hub.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-ubpet_cat_litter_hub-integration/2026.11.20/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-ubpet_cat_litter_hub-integration?label=Issues" alt="Issues" height="20"></a><br>
-  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases">Downloads gesamt: 578</a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases">Downloads gesamt: 580</a><br>
   📦 <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.11.20/ubpet_cat_litter_hub.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/blob/63bdae70134f0f9c41dd0e267ea598341f8fb9c5/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration">GitHub-Repository</a>
 </p>
 
@@ -596,7 +597,7 @@ Makes `vacuum.start` clean your rooms one by one instead of running the vendor's
   <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.8"><img src="https://img.shields.io/static/v1?label=Version&amp;message=v1.1.8&amp;color=1877A5&amp;style=flat" alt="Version: v1.1.8" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.3.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2026.3.0" height="26"><br>
   <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/commit/63c7c72aef57bedb5be4d5203c8a9778cc030f8b/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-vacuum_mapguard-integration/63c7c72aef57bedb5be4d5203c8a9778cc030f8b?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=5%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 5 bestanden" height="22"><br>
   <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.8/vacuum_mapguard.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-vacuum_mapguard-integration/v1.1.8/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-vacuum_mapguard-integration?label=Issues" alt="Issues" height="20"></a><br>
-  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases">Downloads gesamt: 545</a><br>
+  <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases">Downloads gesamt: 547</a><br>
   📦 <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.8/vacuum_mapguard.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration/blob/63c7c72aef57bedb5be4d5203c8a9778cc030f8b/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-vacuum_mapguard-integration">GitHub-Repository</a>
 </p>
 
@@ -607,6 +608,35 @@ Makes `vacuum.start` clean your rooms one by one instead of running the vendor's
 - Veröffentlichter Release: [v1.1.8](https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.8)
 - Quellcode: [`integrations/vacuum_mapguard`](integrations/vacuum_mapguard) (Git-Submodul)
 - Fixierter Commit: [`63c7c72`](https://github.com/seb5594/hass-vacuum_mapguard-integration/commit/63c7c72aef57bedb5be4d5203c8a9778cc030f8b)
+
+</details>
+
+[⬆ Zurück zur Übersicht](#catalog-overview)
+
+---
+
+<a name="integration-yubikey-totp-mfa"></a>
+
+### <img src="assets/brands/yubikey_totp_mfa.png" height="48" alt=""><br>YubiKey TOTP MFA Authentication
+
+Du möchtest deinen Home-Assistant-Login mit einem YubiKey absichern, den du ohnehin nutzt? Diese Integration ergänzt die eingebaute Multi-Faktor-Authentifizierung (MFA) um **YubiKey OATH-TOTP**. Dein Passwort bleibt der erste Schritt; danach gibst du den aktuellen Einmalcode vom Schlüssel ein.
+
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-yubikey_totp_mfa_auth-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/blob/a4ff0aad50f128316b3ef25b6d6a988c575bd0b7/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.0.0"><img src="https://img.shields.io/static/v1?label=Version&amp;message=v1.0.0&amp;color=1877A5&amp;style=flat" alt="Version: v1.0.0" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202021.11.5&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2021.11.5" height="26"><br>
+  <a href="https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/commit/a4ff0aad50f128316b3ef25b6d6a988c575bd0b7/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-yubikey_totp_mfa_auth-integration/a4ff0aad50f128316b3ef25b6d6a988c575bd0b7?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a><br>
+  <a href="https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.0.0/yubikey_totp_mfa.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-yubikey_totp_mfa_auth-integration/v1.0.0/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-yubikey_totp_mfa_auth-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases">Downloads gesamt: 0</a><br>
+  📦 <a href="https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/download/v1.0.0/yubikey_totp_mfa.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/blob/a4ff0aad50f128316b3ef25b6d6a988c575bd0b7/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration">GitHub-Repository</a>
+</p>
+
+<details>
+<summary>Release- und Quellcodedetails</summary>
+
+- Domain: `yubikey_totp_mfa`
+- Veröffentlichter Release: [v1.0.0](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.0.0)
+- Quellcode: [`integrations/yubikey_totp_mfa`](integrations/yubikey_totp_mfa) (Git-Submodul)
+- Fixierter Commit: [`a4ff0aa`](https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/commit/a4ff0aad50f128316b3ef25b6d6a988c575bd0b7)
 
 </details>
 

@@ -70,5 +70,9 @@
   {
     "repository": "seb5594/hass-vacuum_mapguard-integration",
     "commit": "63c7c72aef57bedb5be4d5203c8a9778cc030f8b"
+  },
+  {
+    "repository": "seb5594/hass-yubikey_totp_mfa_auth-integration",
+    "commit": "a4ff0aad50f128316b3ef25b6d6a988c575bd0b7"
   }
 ]
