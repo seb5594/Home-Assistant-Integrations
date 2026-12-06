@@ -1,18 +1,18 @@
 [
   {
     "repository": "seb5594/hass-action_eu_discounter-integration",
-    "commit": "e532224c78899c68e9267de1667ff958452b6c07",
+    "commit": "0faf13580bda59413c8bacd890ebe8115525b4b9",
     "domain": "action_eu_discounter",
     "name": "Action.com (European Non-Food-Discounter)",
-    "version": "2026.12.06.3",
-    "release_tag": "2026.12.06.3",
-    "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.06.3",
-    "published_at": "2026-12-06T10:09:01Z",
-    "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06.3/action_eu_discounter.zip",
+    "version": "2026.12.06.4",
+    "release_tag": "2026.12.06.4",
+    "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.06.4",
+    "published_at": "2026-12-06T12:38:40Z",
+    "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06.4/action_eu_discounter.zip",
     "package": {
       "name": "action_eu_discounter.zip",
-      "url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06.3/action_eu_discounter.zip",
-      "sha256": "e82fa2ac90871fbff9c4ea8aa4e9e4fd7639b600f25e8990eb4f2aaa0d9a859a"
+      "url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06.4/action_eu_discounter.zip",
+      "sha256": "143c4c27039cb5ec0c8ef3fac3225531b9ad0c105467f0a7ead611a5904450e6"
     },
     "homeassistant": "2025.8.0",
     "description": "Home Assistant custom component round about the european non-food discounter \"Action\". If you provide your Action.com useraccount, then you can filter receipts by a keyword and get a list of receipt which matches the item name",
@@ -29,9 +29,9 @@
     "teasers": {},
     "changelog": "",
     "ci": "ci.yml",
-    "tests": "125 passed",
+    "tests": "129 passed",
     "logo": "assets/brands/action_eu_discounter.png",
-    "logo_source": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.06.3 (action_eu_discounter.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.06.4 (action_eu_discounter.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-car_tires_season-integration",
@@ -559,7 +559,7 @@
       "sha256": "c4ee8d559694165d527b26002954041b9946d676a3b59688cfa4fa221c969308"
     },
     "homeassistant": "2021.10.0",
-    "description": "Home Assistant custom component to localize missing pets provided by the German Pet Registry TASSO e.V.",
+    "description": "Unofficial Home Assistant integration for public missing-pet notices from the european pet registry TASSO e.V.",
     "readmes": {
       "en": {
         "description": "Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO e.V. and does not access private owner data.",
