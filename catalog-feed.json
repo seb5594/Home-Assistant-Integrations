@@ -5,10 +5,10 @@
       "repository": "seb5594/hass-action_eu_discounter-integration",
       "domain": "action_eu_discounter",
       "name": "Action.com (European Non-Food-Discounter)",
-      "version": "2026.12.06.4",
-      "release_tag": "2026.12.06.4",
-      "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.06.4",
-      "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06.4/action_eu_discounter.zip"
+      "version": "2026.12.06.5",
+      "release_tag": "2026.12.06.5",
+      "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.06.5",
+      "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06.5/action_eu_discounter.zip"
     },
     {
       "repository": "seb5594/hass-car_tires_season-integration",
@@ -146,13 +146,13 @@
       "package_url": "https://github.com/seb5594/hass-gta6-integration/releases/download/v0.1.0/rockstar_companion.zip"
     },
     {
-      "repository": "seb5594/hass-tasso_tierregister-integration",
+      "repository": "seb5594/hass-tasso_lost_pet_watch-integration",
       "domain": "tasso_tierregister",
       "name": "TASSO e.V. Tierregister",
       "version": "2026.12.06.1",
       "release_tag": "2026.12.06.1",
-      "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.06.1",
-      "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.06.1/tasso_tierregister.zip"
+      "release_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.1",
+      "package_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.1/tasso_tierregister.zip"
     },
     {
       "repository": "seb5594/hass-vacuum_mapguard-integration",

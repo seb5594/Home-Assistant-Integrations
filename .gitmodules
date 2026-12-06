@@ -48,7 +48,7 @@
 	url = https://github.com/seb5594/hass-gta6-integration.git
 [submodule "tasso_tierregister"]
 	path = integrations/tasso_tierregister
-	url = https://github.com/seb5594/hass-tasso_tierregister-integration.git
+	url = https://github.com/seb5594/hass-tasso_lost_pet_watch-integration.git
 [submodule "vacuum_mapguard"]
 	path = integrations/vacuum_mapguard
 	url = https://github.com/seb5594/hass-vacuum_mapguard-integration.git
