@@ -545,20 +545,20 @@
   },
   {
     "repository": "seb5594/hass-tasso_tierregister-integration",
-    "commit": "a3dbc1b691ef5d6eab265a5079d5a9a814331140",
+    "commit": "c3f09556d58f5a28ead2501e12fd12630f1b8fb9",
     "domain": "tasso_tierregister",
     "name": "TASSO e.V. Tierregister",
-    "version": "2026.12.06",
-    "release_tag": "2026.12.06",
-    "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.06",
-    "published_at": "2026-12-06T04:56:27Z",
-    "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.06/tasso_tierregister.zip",
+    "version": "2026.12.06.1",
+    "release_tag": "2026.12.06.1",
+    "release_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.06.1",
+    "published_at": "2026-12-06T05:42:53Z",
+    "package_url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.06.1/tasso_tierregister.zip",
     "package": {
       "name": "tasso_tierregister.zip",
-      "url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.06/tasso_tierregister.zip",
-      "sha256": "6fcf2a72280878816a78ef88404ff20852446952eceeabab6cea62f63807e53e"
+      "url": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/download/2026.12.06.1/tasso_tierregister.zip",
+      "sha256": "c4ee8d559694165d527b26002954041b9946d676a3b59688cfa4fa221c969308"
     },
-    "homeassistant": "2021.11.5",
+    "homeassistant": "2021.10.0",
     "description": "Home Assistant custom component to localize missing pets provided by the German Pet Registry TASSO e.V.",
     "readmes": {
       "en": {
@@ -573,9 +573,9 @@
     "teasers": {},
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
-    "tests": "2 passed",
+    "tests": "4 passed",
     "logo": "assets/brands/tasso_tierregister.png",
-    "logo_source": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.06 (tasso_tierregister.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.06.1 (tasso_tierregister.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-vacuum_mapguard-integration",
