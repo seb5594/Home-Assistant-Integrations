@@ -28,6 +28,9 @@
 [submodule "google_translator"]
 	path = integrations/google_translator
 	url = https://github.com/seb5594/hass-google_translator-integration.git
+[submodule "tasso_tierregister"]
+	path = integrations/tasso_tierregister
+	url = https://github.com/seb5594/hass-tasso_lost_pet_watch-integration.git
 [submodule "medication_monitoring"]
 	path = integrations/medication_monitoring
 	url = https://github.com/seb5594/hass-medication_monitoring-integration.git
@@ -46,9 +49,6 @@
 [submodule "rockstar_companion"]
 	path = integrations/rockstar_companion
 	url = https://github.com/seb5594/hass-gta6-integration.git
-[submodule "tasso_tierregister"]
-	path = integrations/tasso_tierregister
-	url = https://github.com/seb5594/hass-tasso_lost_pet_watch-integration.git
 [submodule "vacuum_mapguard"]
 	path = integrations/vacuum_mapguard
 	url = https://github.com/seb5594/hass-vacuum_mapguard-integration.git

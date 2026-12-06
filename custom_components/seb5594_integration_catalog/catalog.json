@@ -340,6 +340,40 @@
     "logo_source": "https://github.com/seb5594/hass-google_translator-integration/releases/tag/2026.11.26 (google_translator.zip: brand/icon.png)"
   },
   {
+    "repository": "seb5594/hass-tasso_lost_pet_watch-integration",
+    "commit": "d366ce010fd0410e35f6a1a134d1992b0cf979ef",
+    "domain": "tasso_tierregister",
+    "name": "Lost Pet Watch",
+    "version": "2026.12.06.2",
+    "release_tag": "2026.12.06.2",
+    "release_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.2",
+    "published_at": "2026-12-06T13:28:40Z",
+    "package_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.2/tasso_tierregister.zip",
+    "package": {
+      "name": "tasso_tierregister.zip",
+      "url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.2/tasso_tierregister.zip",
+      "sha256": "2dd7dacb7c607083c11b71210f908e2485f7c73b7f35e71bf278d521a48a1619"
+    },
+    "homeassistant": "2021.10.0",
+    "description": "Unofficial Home Assistant integration for public missing-pet notices from the european pet registry TASSO e.V.",
+    "readmes": {
+      "en": {
+        "description": "Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO e.V. and does not access private owner data.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Öffentliche Suchmeldungen vermisster Tiere von TASSO e.V. im eigenen Umkreis anzeigen. Unabhängiges Community-Projekt ohne Verbindung zum TASSO e.V. und ohne Zugriff auf private Halterdaten.",
+        "path": "README.de.md"
+      }
+    },
+    "teasers": {},
+    "changelog": "CHANGELOG.md",
+    "ci": "ci.yml",
+    "tests": "82 passed",
+    "logo": "assets/brands/tasso_tierregister.png",
+    "logo_source": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.2 (tasso_tierregister.zip: brand/logo.png)"
+  },
+  {
     "repository": "seb5594/hass-medication_monitoring-integration",
     "commit": "5abbdbff6e0c09d1473ff675a3056d02ee7db2fb",
     "domain": "medication_monitoring",
@@ -542,40 +576,6 @@
     "tests": "",
     "logo": "assets/catalog.svg",
     "logo_source": "Original catalog fallback symbol; not a source project brand asset."
-  },
-  {
-    "repository": "seb5594/hass-tasso_lost_pet_watch-integration",
-    "commit": "c3f09556d58f5a28ead2501e12fd12630f1b8fb9",
-    "domain": "tasso_tierregister",
-    "name": "TASSO e.V. Tierregister",
-    "version": "2026.12.06.1",
-    "release_tag": "2026.12.06.1",
-    "release_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.1",
-    "published_at": "2026-12-06T05:42:53Z",
-    "package_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.1/tasso_tierregister.zip",
-    "package": {
-      "name": "tasso_tierregister.zip",
-      "url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.1/tasso_tierregister.zip",
-      "sha256": "c4ee8d559694165d527b26002954041b9946d676a3b59688cfa4fa221c969308"
-    },
-    "homeassistant": "2021.10.0",
-    "description": "Unofficial Home Assistant integration for public missing-pet notices from the european pet registry TASSO e.V.",
-    "readmes": {
-      "en": {
-        "description": "Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO e.V. and does not access private owner data.",
-        "path": "README.md"
-      },
-      "de": {
-        "description": "Öffentliche Suchmeldungen vermisster Tiere von TASSO e.V. im eigenen Umkreis anzeigen. Unabhängiges Community-Projekt ohne Verbindung zum TASSO e.V. und ohne Zugriff auf private Halterdaten.",
-        "path": "README.de.md"
-      }
-    },
-    "teasers": {},
-    "changelog": "CHANGELOG.md",
-    "ci": "ci.yml",
-    "tests": "4 passed",
-    "logo": "assets/brands/tasso_tierregister.png",
-    "logo_source": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.1 (tasso_tierregister.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-vacuum_mapguard-integration",

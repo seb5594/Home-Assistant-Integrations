@@ -40,6 +40,10 @@
     "commit": "51e0322947a1c48ad571c05ca657e42a465c7c89"
   },
   {
+    "repository": "seb5594/hass-tasso_lost_pet_watch-integration",
+    "commit": "d366ce010fd0410e35f6a1a134d1992b0cf979ef"
+  },
+  {
     "repository": "seb5594/hass-medication_monitoring-integration",
     "commit": "5abbdbff6e0c09d1473ff675a3056d02ee7db2fb"
   },
@@ -62,10 +66,6 @@
   {
     "repository": "seb5594/hass-gta6-integration",
     "commit": "f847011148959560354e56068e6c5af80befa6d4"
-  },
-  {
-    "repository": "seb5594/hass-tasso_lost_pet_watch-integration",
-    "commit": "c3f09556d58f5a28ead2501e12fd12630f1b8fb9"
   },
   {
     "repository": "seb5594/hass-vacuum_mapguard-integration",
