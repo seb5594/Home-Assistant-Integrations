@@ -27,7 +27,7 @@ Welcome to my collection of Home Assistant integrations! 🏠 From little helper
 
 ## At a glance
 
-🧩 **18 integrations** · ✅ **12 / 18 Marketplace** · ⬇ **Total downloads: 6,762**
+🧩 **18 integrations** · ✅ **12 / 18 Marketplace** · ⬇ **Total downloads: 6,763**
 
 [Official HACS / Marketplace catalog](https://github.com/hacs/default/blob/8d8d745fc824f5b03bf0fb7cf1de9e857ad49ca5/integration). Downloads count release asset downloads across all published GitHub releases, including pre-releases. GitHub-generated source archives are excluded. Repeat downloads count again, so these figures do not measure unique users or active installations. Data checked on 2026-12-06 (UTC), refreshed by the hourly catalog sync.
 
@@ -35,7 +35,7 @@ What does the integration do? Which version do I need? Here's everything at a gl
 
 | 🧩 Integration | 📦 Release / HA | Store | ⬇ Downloads |
 | :--- | :---: | :---: | ---: |
-| <a href="#integration-action-eu-discounter"><img src="assets/brands/action_eu_discounter.png" height="28" alt=""> <strong>Action.com (European Non-Food-Discounter)</strong><br><sub>🇬🇧 English · 🇩🇪 Deutsch</sub></a> | <a href="#integration-action-eu-discounter">2026.12.06<br><sub>HA ≥ 2025.8.0</sub></a> | <a href="#integration-action-eu-discounter"><span title="Custom repository">➕</span></a> | <a href="#integration-action-eu-discounter">213</a> |
+| <a href="#integration-action-eu-discounter"><img src="assets/brands/action_eu_discounter.png" height="28" alt=""> <strong>Action.com (European Non-Food-Discounter)</strong><br><sub>🇬🇧 English · 🇩🇪 Deutsch</sub></a> | <a href="#integration-action-eu-discounter">2026.12.06<br><sub>HA ≥ 2025.8.0</sub></a> | <a href="#integration-action-eu-discounter"><span title="Custom repository">➕</span></a> | <a href="#integration-action-eu-discounter">214</a> |
 | <a href="#integration-car-tires-season"><img src="assets/brands/car_tires_season.png" height="28" alt=""> <strong>Car Tires Season</strong><br><sub>Know when it&#x27;s time to change tires.</sub></a> | <a href="#integration-car-tires-season">2026.11.19<br><sub>HA ≥ 2022.8.0</sub></a> | <a href="#integration-car-tires-season"><span title="Marketplace listed">✅</span></a> | <a href="#integration-car-tires-season">363</a> |
 | <a href="#integration-ubpet-cat-litter-hub"><img src="assets/brands/ubpet_cat_litter_hub.png" height="28" alt=""> <strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong><br><sub>Smart litter boxes and visit statistics.</sub></a> | <a href="#integration-ubpet-cat-litter-hub">2026.11.20<br><sub>HA ≥ 2023.6.0</sub></a> | <a href="#integration-ubpet-cat-litter-hub"><span title="Marketplace listed">✅</span></a> | <a href="#integration-ubpet-cat-litter-hub">556</a> |
 | <a href="#integration-cigarette-vending-finder"><img src="assets/brands/cigarette_vending_finder.png" height="28" alt=""> <strong>Cigarette Vending Finder</strong><br><sub>Locate nearby mapped cigarette vending machines.</sub></a> | <a href="#integration-cigarette-vending-finder">2026.11.28.2<br><sub>HA ≥ 2021.11.5</sub></a> | <a href="#integration-cigarette-vending-finder"><span title="Marketplace listed">✅</span></a> | <a href="#integration-cigarette-vending-finder">266</a> |
@@ -105,7 +105,7 @@ Logos come from the source projects; PulseAudio uses its asset from Home Assista
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.06"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.06&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.06" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202025.8.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2025.8.0" height="26"><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/commit/b95787c07ad454410712fae0e5156ec98106072c/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-action_eu_discounter-integration/b95787c07ad454410712fae0e5156ec98106072c?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=122%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 122 passed" height="22"><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06/action_eu_discounter.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/2026.12.06/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-action_eu_discounter-integration?label=issues" alt="issues" height="20"></a><br>
-  <strong>Custom repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Total downloads: 213</a><br>
+  <strong>Custom repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Total downloads: 214</a><br>
   📦 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06/action_eu_discounter.zip">Release package</a> · <a href="https://github.com/seb5594/hass-action_eu_discounter-integration">GitHub repository</a>
 </p>
 
