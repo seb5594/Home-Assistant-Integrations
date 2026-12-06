@@ -627,7 +627,7 @@
       "sha256": "d8894026a7582efbf4a4ef877bb0acc5a4413db03fb1b16695ad2d0111a3da8a"
     },
     "homeassistant": "2021.11.5",
-    "description": "Native Home Assistant multi-factor authentication with YubiKey OATH-TOTP, per-user enrollment, replay protection, and rate limiting.",
+    "description": "Native Home Assistant MFA using YubiKey OATH-TOTP and 44-character Yubico OTP, with per-user enrollment, replay protection, and rate limiting.",
     "readmes": {
       "en": {
         "description": "Want to use a YubiKey you already have to protect your Home Assistant sign-in? This integration adds **YubiKey OATH-TOTP** to Home Assistant's own multi-factor authentication (MFA) screen. Your password stays the first step; the key's current one-time code is the second.",
