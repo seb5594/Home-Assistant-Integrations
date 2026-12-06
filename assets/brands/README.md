@@ -19,4 +19,4 @@ Source graphics retain their original rights and licenses.
 - **PWA Web-App Studio** (`assets/brands/pwa_app_studio.png`): https://github.com/seb5594/hass-pwa_app_studio-integration/releases/tag/2026.11.27.1 (pwa_app_studio.zip: brand/icon.png)
 - **Rockstar & Leonida Companion** (`assets/catalog.svg`): Original catalog fallback symbol; not a source project brand asset.
 - **TASSO e.V. Tierregister** (`assets/brands/tasso_tierregister.png`): https://github.com/seb5594/hass-tasso_tierregister-integration/releases/tag/2026.12.05.3 (tasso_tierregister.zip: brand/logo.png)
-- **Vacuum MapGuard** (`assets/brands/vacuum_mapguard.png`): https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.4 (vacuum_mapguard.zip: brand/logo.png)
+- **Vacuum MapGuard** (`assets/brands/vacuum_mapguard.png`): https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.5 (vacuum_mapguard.zip: brand/logo.png)

@@ -579,18 +579,18 @@
   },
   {
     "repository": "seb5594/hass-vacuum_mapguard-integration",
-    "commit": "7da509aa57121a11e7cc5a6db514f545c940eb6a",
+    "commit": "c55ad240827855065f12c93cad40871782003385",
     "domain": "vacuum_mapguard",
     "name": "Vacuum MapGuard",
-    "version": "1.1.4",
-    "release_tag": "v1.1.4",
-    "release_url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.4",
-    "published_at": "2026-11-26T10:31:35Z",
-    "package_url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.4/vacuum_mapguard.zip",
+    "version": "1.1.5",
+    "release_tag": "v1.1.5",
+    "release_url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.5",
+    "published_at": "2026-12-06T04:36:07Z",
+    "package_url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.5/vacuum_mapguard.zip",
     "package": {
       "name": "vacuum_mapguard.zip",
-      "url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.4/vacuum_mapguard.zip",
-      "sha256": "997be708dd5f9d8dd0fd582461e11ad558e1ae5ae3216bb8e8ef8fa663b37211"
+      "url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.5/vacuum_mapguard.zip",
+      "sha256": "3c33daa409a10e04ba2930aae37cb1684ae7c2d0d7a9bf0e62b26632ad59b50e"
     },
     "homeassistant": "2026.3.0",
     "description": "Custom integration to prevent vacuum map changes by default vacuum.start action",
@@ -609,6 +609,6 @@
     "ci": "ci.yml",
     "tests": "5 passed",
     "logo": "assets/brands/vacuum_mapguard.png",
-    "logo_source": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.4 (vacuum_mapguard.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.5 (vacuum_mapguard.zip: brand/logo.png)"
   }
 ]

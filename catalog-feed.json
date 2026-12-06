@@ -158,10 +158,10 @@
       "repository": "seb5594/hass-vacuum_mapguard-integration",
       "domain": "vacuum_mapguard",
       "name": "Vacuum MapGuard",
-      "version": "1.1.4",
-      "release_tag": "v1.1.4",
-      "release_url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.4",
-      "package_url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.4/vacuum_mapguard.zip"
+      "version": "1.1.5",
+      "release_tag": "v1.1.5",
+      "release_url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.5",
+      "package_url": "https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/download/v1.1.5/vacuum_mapguard.zip"
     }
   ]
 }
