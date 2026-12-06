@@ -28,8 +28,8 @@
 [submodule "google_translator"]
 	path = integrations/google_translator
 	url = https://github.com/seb5594/hass-google_translator-integration.git
-[submodule "tasso_tierregister"]
-	path = integrations/tasso_tierregister
+[submodule "lost_pet_watch"]
+	path = integrations/lost_pet_watch
 	url = https://github.com/seb5594/hass-tasso_lost_pet_watch-integration.git
 [submodule "medication_monitoring"]
 	path = integrations/medication_monitoring

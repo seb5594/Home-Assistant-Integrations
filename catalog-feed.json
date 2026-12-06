@@ -93,12 +93,12 @@
     },
     {
       "repository": "seb5594/hass-tasso_lost_pet_watch-integration",
-      "domain": "tasso_tierregister",
+      "domain": "lost_pet_watch",
       "name": "Lost Pet Watch",
-      "version": "2026.12.06.2",
-      "release_tag": "2026.12.06.2",
-      "release_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.2",
-      "package_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.2/tasso_tierregister.zip"
+      "version": "2026.12.06.3",
+      "release_tag": "2026.12.06.3",
+      "release_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.3",
+      "package_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.3/lost_pet_watch.zip"
     },
     {
       "repository": "seb5594/hass-medication_monitoring-integration",

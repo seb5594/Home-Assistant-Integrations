@@ -341,18 +341,18 @@
   },
   {
     "repository": "seb5594/hass-tasso_lost_pet_watch-integration",
-    "commit": "d366ce010fd0410e35f6a1a134d1992b0cf979ef",
-    "domain": "tasso_tierregister",
+    "commit": "0db3e4585627fd03d36a7a8ab403ea2cec7b0ccd",
+    "domain": "lost_pet_watch",
     "name": "Lost Pet Watch",
-    "version": "2026.12.06.2",
-    "release_tag": "2026.12.06.2",
-    "release_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.2",
-    "published_at": "2026-12-06T13:28:40Z",
-    "package_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.2/tasso_tierregister.zip",
+    "version": "2026.12.06.3",
+    "release_tag": "2026.12.06.3",
+    "release_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.3",
+    "published_at": "2026-12-06T17:16:35Z",
+    "package_url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.3/lost_pet_watch.zip",
     "package": {
-      "name": "tasso_tierregister.zip",
-      "url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.2/tasso_tierregister.zip",
-      "sha256": "2dd7dacb7c607083c11b71210f908e2485f7c73b7f35e71bf278d521a48a1619"
+      "name": "lost_pet_watch.zip",
+      "url": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.3/lost_pet_watch.zip",
+      "sha256": "eada247aa9716bdbce1ea964b97206a72844bb7148f5b805f453aab779647cf8"
     },
     "homeassistant": "2021.10.0",
     "description": "Unofficial Home Assistant integration for public missing-pet notices from the european pet registry TASSO e.V.",
@@ -369,9 +369,9 @@
     "teasers": {},
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
-    "tests": "82 passed",
-    "logo": "assets/brands/tasso_tierregister.png",
-    "logo_source": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.2 (tasso_tierregister.zip: brand/logo.png)"
+    "tests": "4 passed",
+    "logo": "assets/brands/lost_pet_watch.png",
+    "logo_source": "https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.3 (lost_pet_watch.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-medication_monitoring-integration",
