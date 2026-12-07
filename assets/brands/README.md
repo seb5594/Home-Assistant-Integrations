@@ -15,6 +15,7 @@ Source graphics retain their original rights and licenses.
 - **Lost Pet Watch** (`assets/brands/lost_pet_watch.png`): https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.3 (lost_pet_watch.zip: brand/logo.png)
 - **Medication Monitoring** (`assets/brands/medication_monitoring.png`): https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.11.20 (medication_monitoring.zip: brand/icon.png)
 - **Ninebot E-Scooters** (`assets/brands/ninebot_e_scooters.png`): https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.11.20 (ninebot_e_scooters.zip: brand/logo.png)
+- **Notification Engine Builder** (`assets/brands/notification_engine_builder.png`): https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.07 (notification_engine_builder.zip: brand/logo.png)
 - **PERDIS Duty Roster** (`assets/brands/perdis_roster.png`): https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.03 (perdis_roster.zip: brand/logo.png)
 - **PulseAudio Loopback Extended** (`assets/brands/pulseaudio_loopback.png`): https://raw.githubusercontent.com/home-assistant/brands/2448af4760063a885f173080eb5381323b7ae9a4/core_integrations/pulseaudio_loopback/icon.png
 - **PWA Web-App Studio** (`assets/brands/pwa_app_studio.png`): https://github.com/seb5594/hass-pwa_app_studio-integration/releases/tag/2026.11.27.1 (pwa_app_studio.zip: brand/icon.png)
