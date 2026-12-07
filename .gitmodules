@@ -1,3 +1,6 @@
+[submodule "action_eu_discounter"]
+	path = integrations/action_eu_discounter
+	url = https://github.com/seb5594/hass-action_eu_discounter-integration.git
 [submodule "car_tires_season"]
 	path = integrations/car_tires_season
 	url = https://github.com/seb5594/hass-car_tires_season-integration.git
