@@ -29,7 +29,7 @@ Welcome to my collection of Home Assistant integrations! 🏠 From little helper
 
 {{STATISTICS}}
 
-What does the integration do? Which version do I need? Here's everything at a glance! Tap a project name or a metric to jump straight to its details.
+What does each integration do? The list below shows its version, Home Assistant minimum, Marketplace status and downloads. Tap a project name to open its details.
 
 {{OVERVIEW}}
 
