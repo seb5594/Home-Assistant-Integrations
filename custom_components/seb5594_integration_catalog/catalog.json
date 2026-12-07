@@ -442,40 +442,6 @@
     "logo_source": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.11.20 (ninebot_e_scooters.zip: brand/logo.png)"
   },
   {
-    "repository": "seb5594/hass-notification_engine_builder-integration",
-    "commit": "c0844c4585028985eabbe5f70aec489aac2a9830",
-    "domain": "notification_engine_builder",
-    "name": "Notification Engine Builder",
-    "version": "2026.12.07.1",
-    "release_tag": "2026.12.07.1",
-    "release_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.07.1",
-    "published_at": "2026-12-07T13:51:48Z",
-    "package_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/download/2026.12.07.1/notification_engine_builder.zip",
-    "package": {
-      "name": "notification_engine_builder.zip",
-      "url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/download/2026.12.07.1/notification_engine_builder.zip",
-      "sha256": "4eaafe0e50fa5e783929ca00b20e6a02252eded69e05223cb95e7bbd1f1ff246"
-    },
-    "homeassistant": "2026.3.0",
-    "description": "Build and route multi-channel notifications in Home Assistant with a visual sidebar editor and custom notify service.",
-    "readmes": {
-      "en": {
-        "description": "Eine modulare, per WebUI konfigurierbare Home-Assistant-Benachrichtigungszentrale (`notification_engine_builder`), inspiriert von einem zentralen `Notification-Engine`-Skript.",
-        "path": "README.md"
-      },
-      "de": {
-        "description": "Eine modulare, per WebUI konfigurierbare Home-Assistant-Benachrichtigungszentrale (`notification_engine_builder`), inspiriert von einem zentralen `Notification-Engine`-Skript.",
-        "path": "README.md"
-      }
-    },
-    "teasers": {},
-    "changelog": "",
-    "ci": "ci.yml",
-    "tests": "28 passed",
-    "logo": "assets/brands/notification_engine_builder.png",
-    "logo_source": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.07.1 (notification_engine_builder.zip: brand/logo.png)"
-  },
-  {
     "repository": "seb5594/hass-perdis_roster-integration",
     "commit": "20312daaa9767e21beaf857619bcae42ce39d770",
     "domain": "perdis_roster",
