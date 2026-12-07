@@ -1,7 +1,7 @@
 [
   {
     "repository": "seb5594/hass-action_eu_discounter-integration",
-    "commit": "186d46ecf4ea9d5b12050c527db92d196269da2e"
+    "commit": "b3eb19cfa9b97a5b4594b88231254c7425b0c595"
   },
   {
     "repository": "seb5594/hass-car_tires_season-integration",
@@ -50,10 +50,6 @@
   {
     "repository": "seb5594/hass-ninebot_e_scooters-integration",
     "commit": "3bdb2802f5743e64b5a689fee3285cf8e516a3e8"
-  },
-  {
-    "repository": "seb5594/hass-notification_engine_builder-integration",
-    "commit": "0fd6badeff9a1cfc58d60607c3096caf8ada7cdc"
   },
   {
     "repository": "seb5594/hass-perdis_roster-integration",

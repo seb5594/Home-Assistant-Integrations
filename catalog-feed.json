@@ -5,10 +5,10 @@
       "repository": "seb5594/hass-action_eu_discounter-integration",
       "domain": "action_eu_discounter",
       "name": "Action.com (European Non-Food-Discounter)",
-      "version": "2026.12.07.9",
-      "release_tag": "2026.12.07.9",
-      "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.9",
-      "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.9/action_eu_discounter.zip"
+      "version": "2026.12.07.12",
+      "release_tag": "2026.12.07.12",
+      "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.12",
+      "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.12/action_eu_discounter.zip"
     },
     {
       "repository": "seb5594/hass-car_tires_season-integration",
@@ -117,15 +117,6 @@
       "release_tag": "2026.11.20",
       "release_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.11.20",
       "package_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.11.20/ninebot_e_scooters.zip"
-    },
-    {
-      "repository": "seb5594/hass-notification_engine_builder-integration",
-      "domain": "notification_engine_builder",
-      "name": "Notification Engine Builder",
-      "version": "2026.12.08",
-      "release_tag": "2026.12.08",
-      "release_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.08",
-      "package_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/download/2026.12.08/notification_engine_builder.zip"
     },
     {
       "repository": "seb5594/hass-perdis_roster-integration",
