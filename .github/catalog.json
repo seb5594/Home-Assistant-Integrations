@@ -1,9 +1,5 @@
 [
   {
-    "repository": "seb5594/hass-action_eu_discounter-integration",
-    "commit": "836934035841ba724a96b4e01e94dca4acccb02c"
-  },
-  {
     "repository": "seb5594/hass-car_tires_season-integration",
     "commit": "8c52ca0792bb35ae622b3b28618a310e8519f142"
   },
