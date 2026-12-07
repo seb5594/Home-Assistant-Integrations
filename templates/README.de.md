@@ -29,7 +29,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Integrationen! 🏠 Hier findest
 
 {{STATISTICS}}
 
-Was macht die Integration? Die Liste zeigt Version, Home-Assistant-Mindestversion, Marketplace-Status und Downloads. Tippe auf einen Projektnamen, um die Details zu öffnen.
+Was macht die Integration? Welche Version brauche ich? Hier siehst du es auf einen Blick! Tippe auf den Projektnamen oder eine Kennzahl, um direkt zu den Details zu springen.
 
 {{OVERVIEW}}
 

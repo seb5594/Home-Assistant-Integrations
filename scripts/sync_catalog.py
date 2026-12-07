@@ -436,17 +436,23 @@ def overview_text(value, limit=None):
     return html.escape(value, quote=True).replace("|", "&#124;")
 
 
-def overview_row(item, membership, count_text, labels):
-    """One linked summary line stays readable on narrow screens."""
+def overview_row(item, description, membership, count_text, labels):
+    """All four cells lead to the same detail section; GitHub strips row click handlers."""
     target = "#" + project_anchor(item)
+    logo = html.escape(item["logo"], quote=True)
     name = overview_text(item["name"])
+    summary = overview_text(description)
     version = overview_text(item["release_tag"])
     minimum = overview_text(item["homeassistant"]) if item["homeassistant"] else "—"
     icon = {True: "✅", False: "➕", None: "❔"}[membership]
     status = labels[{True: "listed", False: "custom", None: "unknown"}[membership]]
-    homeassistant = f"HA ≥ {minimum}" if minimum != "—" else "HA version unavailable"
-    label = f'<a href="{target}"><strong>{name}</strong></a>'
-    return f"- {label} · {version} · {homeassistant} · {icon} {html.escape(status)} · ⬇ {count_text}"
+    cells = (
+        f'<img src="{logo}" height="28" alt=""> <strong>{name}</strong><br><sub>{summary}</sub>',
+        f'{version}<br><sub>HA ≥ {minimum}</sub>' if minimum != "—" else f'{version}<br><sub>HA —</sub>',
+        f'<span title="{html.escape(status, quote=True)}">{icon}</span>',
+        count_text,
+    )
+    return "| " + " | ".join(f'<a href="{target}">{cell}</a>' for cell in cells) + " |"
 
 
 def render_readme(items, statistics=None, language="en"):
@@ -456,8 +462,12 @@ def render_readme(items, statistics=None, language="en"):
     body = (ROOT / "templates" / template).read_text("utf-8")
     statistics = read_statistics() if statistics is None else statistics
     repository_statistics = statistics.get("repositories", {})
-    overview = []
+    overview = [
+        "| " + " | ".join(labels[key] for key in ("overview_project", "overview_version", "overview_marketplace", "overview_downloads")) + " |",
+        "| :--- | :---: | :---: | ---: |",
+    ]
     cards = []
+    teasers = select_teasers(items, language)
     totals, listed = [], 0
     memberships_known = 0
     for item in items:
@@ -491,7 +501,7 @@ def render_readme(items, statistics=None, language="en"):
                      f"{url}/blob/{item['commit']}/{item['changelog']}")) if item["changelog"] else ""
         doc = item.get("readmes", {}).get(language, {})
         description = doc.get("description") or html.escape(item["description"], quote=False)
-        overview.append(overview_row(item, membership, count_text, labels))
+        overview.append(overview_row(item, teasers[item["domain"]], membership, count_text, labels))
         anchor = project_anchor(item)
         doc_path = doc.get("path", "")
         doc_url = f"{url}/blob/{item['commit']}/{doc_path}" if doc_path else f"{url}/tree/{item['commit']}"
