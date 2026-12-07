@@ -122,10 +122,10 @@
       "repository": "seb5594/hass-notification_engine_builder-integration",
       "domain": "notification_engine_builder",
       "name": "Notification Engine Builder",
-      "version": "2026.12.07",
-      "release_tag": "2026.12.07",
-      "release_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.07",
-      "package_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/download/2026.12.07/notification_engine_builder.zip"
+      "version": "2026.12.07.1",
+      "release_tag": "2026.12.07.1",
+      "release_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.07.1",
+      "package_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/download/2026.12.07.1/notification_engine_builder.zip"
     },
     {
       "repository": "seb5594/hass-perdis_roster-integration",
