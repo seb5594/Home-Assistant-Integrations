@@ -1,18 +1,18 @@
 [
   {
     "repository": "seb5594/hass-action_eu_discounter-integration",
-    "commit": "a0b2a0ad4bb00f31b904151f8276b9a24ff36af4",
+    "commit": "4ed01703d2bbe08afddc49bd7282bfa54bce88e0",
     "domain": "action_eu_discounter",
     "name": "Action.com (European Non-Food-Discounter)",
-    "version": "2026.12.06.10",
-    "release_tag": "2026.12.06.10",
-    "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.06.10",
-    "published_at": "2026-12-06T21:08:57Z",
-    "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06.10/action_eu_discounter.zip",
+    "version": "2026.12.07.1",
+    "release_tag": "2026.12.07.1",
+    "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.1",
+    "published_at": "2026-12-07T02:51:41Z",
+    "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.1/action_eu_discounter.zip",
     "package": {
       "name": "action_eu_discounter.zip",
-      "url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.06.10/action_eu_discounter.zip",
-      "sha256": "cdbf1891930a9457ac95a97eb083372ca19ffa75c440d89e964c31c525067324"
+      "url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.1/action_eu_discounter.zip",
+      "sha256": "a635138aab1c1931f58a620fb7cc1576f490fef829b2abe2c183e38cca0aed2c"
     },
     "homeassistant": "2023.12.0",
     "description": "Home Assistant custom component round about the european non-food discounter \"Action\". If you provide your Action.com useraccount, then you can filter receipts by a keyword and get a list of receipt which matches the item name",
@@ -31,7 +31,7 @@
     "ci": "ci.yml",
     "tests": "130 passed",
     "logo": "assets/brands/action_eu_discounter.png",
-    "logo_source": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.06.10 (action_eu_discounter.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.1 (action_eu_discounter.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-car_tires_season-integration",
