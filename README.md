@@ -100,9 +100,9 @@ Logos come from the source projects; PulseAudio uses its asset from Home Assista
 🇬🇧 English · 🇩🇪 Deutsch
 
 <p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-action_eu_discounter-integration&amp;category=integration"><strong>Open in HACS</strong></a> · 📖 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/blob/c5a772b4db6e7ee89f71bf78cc99fd2beeceebf5/README.md">Documentation</a><br>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-action_eu_discounter-integration&amp;category=integration"><strong>Open in HACS</strong></a> · 📖 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/blob/836934035841ba724a96b4e01e94dca4acccb02c/README.md">Documentation</a><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.10"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.07.10&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.07.10" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.12.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.12.0" height="26"><br>
-  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/commit/c5a772b4db6e7ee89f71bf78cc99fd2beeceebf5/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-action_eu_discounter-integration/c5a772b4db6e7ee89f71bf78cc99fd2beeceebf5?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=138%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 138 passed" height="22"><br>
+  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/commit/836934035841ba724a96b4e01e94dca4acccb02c/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-action_eu_discounter-integration/836934035841ba724a96b4e01e94dca4acccb02c?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=138%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 138 passed" height="22"><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.10/action_eu_discounter.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/2026.12.07.10/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-action_eu_discounter-integration?label=issues" alt="issues" height="20"></a><br>
   <strong>Custom repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Total downloads: 83</a><br>
   📦 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.10/action_eu_discounter.zip">Release package</a> · <a href="https://github.com/seb5594/hass-action_eu_discounter-integration">GitHub repository</a>
@@ -114,7 +114,7 @@ Logos come from the source projects; PulseAudio uses its asset from Home Assista
 - Domain: `action_eu_discounter`
 - Published release: [2026.12.07.10](https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.10)
 - Source: [`integrations/action_eu_discounter`](integrations/action_eu_discounter) (Git submodule)
-- Pinned commit: [`c5a772b`](https://github.com/seb5594/hass-action_eu_discounter-integration/commit/c5a772b4db6e7ee89f71bf78cc99fd2beeceebf5)
+- Pinned commit: [`8369340`](https://github.com/seb5594/hass-action_eu_discounter-integration/commit/836934035841ba724a96b4e01e94dca4acccb02c)
 
 </details>
 

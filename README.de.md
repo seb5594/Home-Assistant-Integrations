@@ -99,9 +99,9 @@ Projektbeschreibungen werden bevorzugt aus der deutschen README übernommen. Ist
 🇩🇪 Deutsch · 🇬🇧 English
 
 <p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-action_eu_discounter-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/blob/c5a772b4db6e7ee89f71bf78cc99fd2beeceebf5/README.de.md">Dokumentation</a><br>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-action_eu_discounter-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/blob/836934035841ba724a96b4e01e94dca4acccb02c/README.de.md">Dokumentation</a><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.10"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.07.10&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.07.10" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.12.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.12.0" height="26"><br>
-  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/commit/c5a772b4db6e7ee89f71bf78cc99fd2beeceebf5/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-action_eu_discounter-integration/c5a772b4db6e7ee89f71bf78cc99fd2beeceebf5?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=138%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 138 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/commit/836934035841ba724a96b4e01e94dca4acccb02c/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-action_eu_discounter-integration/836934035841ba724a96b4e01e94dca4acccb02c?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=138%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 138 bestanden" height="22"><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.10/action_eu_discounter.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/2026.12.07.10/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-action_eu_discounter-integration?label=Issues" alt="Issues" height="20"></a><br>
   <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Downloads gesamt: 83</a><br>
   📦 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.10/action_eu_discounter.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-action_eu_discounter-integration">GitHub-Repository</a>
@@ -113,7 +113,7 @@ Projektbeschreibungen werden bevorzugt aus der deutschen README übernommen. Ist
 - Domain: `action_eu_discounter`
 - Veröffentlichter Release: [2026.12.07.10](https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.10)
 - Quellcode: [`integrations/action_eu_discounter`](integrations/action_eu_discounter) (Git-Submodul)
-- Fixierter Commit: [`c5a772b`](https://github.com/seb5594/hass-action_eu_discounter-integration/commit/c5a772b4db6e7ee89f71bf78cc99fd2beeceebf5)
+- Fixierter Commit: [`8369340`](https://github.com/seb5594/hass-action_eu_discounter-integration/commit/836934035841ba724a96b4e01e94dca4acccb02c)
 
 </details>
 
