@@ -52,6 +52,10 @@
     "commit": "3bdb2802f5743e64b5a689fee3285cf8e516a3e8"
   },
   {
+    "repository": "seb5594/hass-notification_engine_builder-integration",
+    "commit": "0fd6badeff9a1cfc58d60607c3096caf8ada7cdc"
+  },
+  {
     "repository": "seb5594/hass-perdis_roster-integration",
     "commit": "20312daaa9767e21beaf857619bcae42ce39d770"
   },

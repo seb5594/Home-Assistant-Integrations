@@ -9,7 +9,7 @@
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/releases/latest"><img src="https://img.shields.io/github/v/release/seb5594/Home-Assistant-Integrations?display_name=tag&amp;label=Hub-Version&amp;color=1877A5" alt="Hub-Version"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/releases"><img src="https://img.shields.io/github/downloads/seb5594/Home-Assistant-Integrations/total?label=Hub-Downloads&amp;color=1877A5" alt="Hub-Downloads"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/stargazers"><img src="https://img.shields.io/github/stars/seb5594/Home-Assistant-Integrations?label=Sterne" alt="GitHub-Sterne"></a><br>
-  <img src="https://img.shields.io/badge/Integrationen-19-1877A5" alt="19 Integrationen">
+  <img src="https://img.shields.io/badge/Integrationen-20-1877A5" alt="20 Integrationen">
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Integrations/ci.yml?branch=main&amp;label=Pr%C3%BCfungen" alt="Katalogprüfungen"></a>
   <a href="https://github.com/seb5594/Home-Assistant-Integrations/actions/workflows/update.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Integrations/update.yml?branch=main&amp;label=Katalog-Sync" alt="Katalog-Synchronisierung"></a>
 </p>
@@ -27,7 +27,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Integrationen! 🏠 Hier findest
 
 ## Auf einen Blick
 
-🧩 **19 Integrationen** · ✅ **12 / 19 Marketplace** · ⬇ **Downloads gesamt: 8.117**
+🧩 **20 Integrationen** · ✅ **12 / 20 Marketplace** · ⬇ **Downloads gesamt: 8.126**
 
 [Offizieller HACS-/Marketplace-Katalog](https://github.com/hacs/default/blob/8d8d745fc824f5b03bf0fb7cf1de9e857ad49ca5/integration). Gezählt werden Downloads von Release-Dateien aller veröffentlichten GitHub-Releases einschließlich Vorabversionen. Automatisch erzeugte Quellcodearchive sind ausgeschlossen. Mehrfachdownloads werden mitgezählt; die Zahlen entsprechen weder eindeutigen Nutzern noch aktiven Installationen. Datenstand: 2026-12-07 (UTC), stündliche Aktualisierung durch den Katalog-Sync.
 
@@ -46,6 +46,7 @@ Was macht die Integration? Die Liste zeigt Version, Home-Assistant-Mindestversio
 - <a href="#integration-lost-pet-watch"><strong>Lost Pet Watch</strong></a> · 2026.12.06.3 · HA ≥ 2021.10.0 · ➕ Benutzerdefiniertes Repository · ⬇ 265
 - <a href="#integration-medication-monitoring"><strong>Medication Monitoring</strong></a> · 2026.11.20 · HA ≥ 2022.8.0 · ➕ Benutzerdefiniertes Repository · ⬇ 591
 - <a href="#integration-ninebot-e-scooters"><strong>Ninebot E-Scooters</strong></a> · 2026.11.20 · HA ≥ 2023.2.0 · ✅ Im Marketplace gelistet · ⬇ 778
+- <a href="#integration-notification-engine-builder"><strong>Notification Engine Builder</strong></a> · 2026.12.08 · HA ≥ 2025.1.4 · ➕ Benutzerdefiniertes Repository · ⬇ 9
 - <a href="#integration-perdis-roster"><strong>PERDIS Duty Roster</strong></a> · 2026.12.03 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 436
 - <a href="#integration-pulseaudio-loopback"><strong>PulseAudio Loopback Extended</strong></a> · v1.0.0 · HA ≥ 2022.4.0 · ➕ Benutzerdefiniertes Repository · ⬇ 570
 - <a href="#integration-pwa-app-studio"><strong>PWA Web-App Studio</strong></a> · 2026.11.27.1 · HA ≥ 2021.12.0 · ✅ Im Marketplace gelistet · ⬇ 349
@@ -461,6 +462,35 @@ Local Home Assistant integration for Ninebot/Segway e-scooters and compatible Xi
 - Veröffentlichter Release: [2026.11.20](https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.11.20)
 - Quellcode: [`integrations/ninebot_e_scooters`](integrations/ninebot_e_scooters) (Git-Submodul)
 - Fixierter Commit: [`3bdb280`](https://github.com/seb5594/hass-ninebot_e_scooters-integration/commit/3bdb2802f5743e64b5a689fee3285cf8e516a3e8)
+
+</details>
+
+[⬆ Zurück zur Übersicht](#catalog-overview)
+
+---
+
+<a name="integration-notification-engine-builder"></a>
+
+### <img src="assets/brands/notification_engine_builder.png" height="48" alt=""><br>Notification Engine Builder
+
+Eine modulare Home-Assistant-Integration zum Erstellen, Konfigurieren und Verteilen von Benachrichtigungen über ein visuelles Sidebar-Panel und die Aktion notification_engine_builder.notify.
+
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-notification_engine_builder-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-notification_engine_builder-integration/blob/0fd6badeff9a1cfc58d60607c3096caf8ada7cdc/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.08"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.08&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.08" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202025.1.4&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2025.1.4" height="26"><br>
+  <a href="https://github.com/seb5594/hass-notification_engine_builder-integration/commit/0fd6badeff9a1cfc58d60607c3096caf8ada7cdc/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-notification_engine_builder-integration/0fd6badeff9a1cfc58d60607c3096caf8ada7cdc?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=28%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 28 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-notification_engine_builder-integration/releases/download/2026.12.08/notification_engine_builder.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-notification_engine_builder-integration/2026.12.08/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-notification_engine_builder-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-notification_engine_builder-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-notification_engine_builder-integration/releases">Downloads gesamt: 9</a><br>
+  📦 <a href="https://github.com/seb5594/hass-notification_engine_builder-integration/releases/download/2026.12.08/notification_engine_builder.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-notification_engine_builder-integration">GitHub-Repository</a>
+</p>
+
+<details>
+<summary>Release- und Quellcodedetails</summary>
+
+- Domain: `notification_engine_builder`
+- Veröffentlichter Release: [2026.12.08](https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.08)
+- Quellcode: [`integrations/notification_engine_builder`](integrations/notification_engine_builder) (Git-Submodul)
+- Fixierter Commit: [`0fd6bad`](https://github.com/seb5594/hass-notification_engine_builder-integration/commit/0fd6badeff9a1cfc58d60607c3096caf8ada7cdc)
 
 </details>
 

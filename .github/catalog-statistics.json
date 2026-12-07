@@ -54,6 +54,10 @@
       "marketplace": true,
       "downloads": 778
     },
+    "seb5594/hass-notification_engine_builder-integration": {
+      "marketplace": false,
+      "downloads": 9
+    },
     "seb5594/hass-perdis_roster-integration": {
       "marketplace": true,
       "downloads": 436
