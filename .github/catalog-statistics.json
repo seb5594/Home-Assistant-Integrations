@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "catalog_commit": "8d8d745fc824f5b03bf0fb7cf1de9e857ad49ca5",
   "repositories": {
     "seb5594/hass-action_eu_discounter-integration": {
       "marketplace": false,
-      "downloads": 91
+      "downloads": 93
     },
     "seb5594/hass-car_tires_season-integration": {
       "marketplace": true,
@@ -53,6 +53,10 @@
     "seb5594/hass-ninebot_e_scooters-integration": {
       "marketplace": true,
       "downloads": 781
+    },
+    "seb5594/hass-notification_engine_builder-integration": {
+      "marketplace": false,
+      "downloads": 11
     },
     "seb5594/hass-perdis_roster-integration": {
       "marketplace": true,
