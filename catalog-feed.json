@@ -5,10 +5,10 @@
       "repository": "seb5594/hass-action_eu_discounter-integration",
       "domain": "action_eu_discounter",
       "name": "Action.com (European Non-Food-Discounter)",
-      "version": "2026.12.07.14",
-      "release_tag": "2026.12.07.14",
-      "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.14",
-      "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.14/action_eu_discounter.zip"
+      "version": "2026.12.07.15",
+      "release_tag": "2026.12.07.15",
+      "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.07.15",
+      "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.07.15/action_eu_discounter.zip"
     },
     {
       "repository": "seb5594/hass-car_tires_season-integration",
