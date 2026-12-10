@@ -113,10 +113,10 @@
       "repository": "seb5594/hass-ninebot_e_scooters-integration",
       "domain": "ninebot_e_scooters",
       "name": "Ninebot E-Scooters",
-      "version": "2026.12.10",
-      "release_tag": "2026.12.10",
-      "release_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10",
-      "package_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.10/ninebot_e_scooters.zip"
+      "version": "2026.12.10.1",
+      "release_tag": "2026.12.10.1",
+      "release_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10.1",
+      "package_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.10.1/ninebot_e_scooters.zip"
     },
     {
       "repository": "seb5594/hass-perdis_roster-integration",

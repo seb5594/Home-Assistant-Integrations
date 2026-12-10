@@ -409,18 +409,18 @@
   },
   {
     "repository": "seb5594/hass-ninebot_e_scooters-integration",
-    "commit": "65f8dc58701b08e5ce3a049b620f672796003006",
+    "commit": "cdc29e92dc855e14555f08df1711d0b5e9e18113",
     "domain": "ninebot_e_scooters",
     "name": "Ninebot E-Scooters",
-    "version": "2026.12.10",
-    "release_tag": "2026.12.10",
-    "release_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10",
-    "published_at": "2026-12-10T14:39:19Z",
-    "package_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.10/ninebot_e_scooters.zip",
+    "version": "2026.12.10.1",
+    "release_tag": "2026.12.10.1",
+    "release_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10.1",
+    "published_at": "2026-12-10T15:05:26Z",
+    "package_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.10.1/ninebot_e_scooters.zip",
     "package": {
       "name": "ninebot_e_scooters.zip",
-      "url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.10/ninebot_e_scooters.zip",
-      "sha256": "dca8fac471d6bfb57ceb123a8af6ef0a7df5368f4a089e195de0585c3eb13e94"
+      "url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.10.1/ninebot_e_scooters.zip",
+      "sha256": "65888fe9e1a66b69e722e63fabe26c509d3af508aded71705d7ce1232f17c36c"
     },
     "homeassistant": "2023.2.0",
     "description": "A custom integration for Ninebot and Xiaomi E-Scooter's in Home Assistant",
@@ -439,7 +439,7 @@
     "ci": "ci.yml",
     "tests": "328 passed",
     "logo": "assets/brands/ninebot_e_scooters.png",
-    "logo_source": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10 (ninebot_e_scooters.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10.1 (ninebot_e_scooters.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-perdis_roster-integration",
