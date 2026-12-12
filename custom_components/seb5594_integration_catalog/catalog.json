@@ -442,6 +442,40 @@
     "logo_source": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10.1 (ninebot_e_scooters.zip: brand/logo.png)"
   },
   {
+    "repository": "seb5594/hass-notification_engine_builder-integration",
+    "commit": "2d59ab37fd634f7253ae54d87d9c4f88a4e82bf6",
+    "domain": "notification_engine_builder",
+    "name": "Notification Engine Builder",
+    "version": "2026.12.12.1",
+    "release_tag": "2026.12.12.1",
+    "release_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.12.1",
+    "published_at": "2026-12-12T15:38:02Z",
+    "package_url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/download/2026.12.12.1/notification_engine_builder.zip",
+    "package": {
+      "name": "notification_engine_builder.zip",
+      "url": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/download/2026.12.12.1/notification_engine_builder.zip",
+      "sha256": "3ce7df665e95cf0073b7e49d32bdfbd744f0b97c4d7474ca4945f65529fdfa42"
+    },
+    "homeassistant": "2025.1.4",
+    "description": "Build and route multi-channel notifications in Home Assistant with a visual sidebar editor and custom notify service.",
+    "readmes": {
+      "en": {
+        "description": "Notification Engine Builder is a local Home Assistant integration for routing one short notification action to the right people and services. It combines a responsive sidebar panel, a contact and WhatsApp address book, service discovery, and reusable Home Assistant action profiles.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Notification Engine Builder ist eine lokale Home-Assistant-Integration für den Versand einer Nachricht an die passenden Personen und Dienste. Das responsive Sidebar-Panel verbindet Adressbuch, WhatsApp-Telefonbuch, Diensterkennung und wiederverwendbare Home-Assistant-Aktionsprofile.",
+        "path": "README.de.md"
+      }
+    },
+    "teasers": {},
+    "changelog": "",
+    "ci": "ci.yml",
+    "tests": "",
+    "logo": "assets/brands/notification_engine_builder.png",
+    "logo_source": "https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.12.1 (notification_engine_builder.zip: brand/logo.png)"
+  },
+  {
     "repository": "seb5594/hass-perdis_roster-integration",
     "commit": "20312daaa9767e21beaf857619bcae42ce39d770",
     "domain": "perdis_roster",
