@@ -171,18 +171,18 @@
   },
   {
     "repository": "seb5594/hass-custom_integrations_translator-integration",
-    "commit": "062eb6ad9e6351cc82f73b69c927805c6b06222b",
+    "commit": "5d07e4d593e19d874ee79d2747c14078dfdd7c1f",
     "domain": "custom_integration_translator",
     "name": "Custom Integration Translator",
-    "version": "2026.11.20",
-    "release_tag": "2026.11.20",
-    "release_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.11.20",
-    "published_at": "2026-11-20T00:39:01Z",
-    "package_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.11.20/custom_integration_translator.zip",
+    "version": "2026.12.12.1",
+    "release_tag": "2026.12.12.1",
+    "release_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.12.1",
+    "published_at": "2026-12-12T15:25:52Z",
+    "package_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.12.12.1/custom_integration_translator.zip",
     "package": {
       "name": "custom_integration_translator.zip",
-      "url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.11.20/custom_integration_translator.zip",
-      "sha256": "3c872250b8afeaa4ff184db44bd84595a400f1a54367bee0c9d9b5b7073b3f7c"
+      "url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.12.12.1/custom_integration_translator.zip",
+      "sha256": "b7f5868891fcd1e461b5aaa3e2622b6828b41a834fd89fd0e5b61be8305cbf3e"
     },
     "homeassistant": "2023.7.0",
     "description": "Translate custom Home Assistant integrations with DeepL, phrase selection, usage previews and recoverable originals.",
@@ -201,7 +201,7 @@
     "ci": "ci.yml",
     "tests": "14 passed",
     "logo": "assets/brands/custom_integration_translator.png",
-    "logo_source": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.11.20 (custom_integration_translator.zip: brand/icon.png)"
+    "logo_source": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.12.1 (custom_integration_translator.zip: brand/icon.png)"
   },
   {
     "repository": "seb5594/hass-deepl_translator-integration",
