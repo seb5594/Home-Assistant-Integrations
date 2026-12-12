@@ -51,9 +51,9 @@
       "domain": "custom_integration_translator",
       "name": "Custom Integration Translator",
       "version": "2026.12.12.1",
-      "release_tag": "2026.12.12.1",
-      "release_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.12.1",
-      "package_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.12.12.1/custom_integration_translator.zip"
+      "release_tag": "v2026.12.12.1",
+      "release_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/v2026.12.12.1",
+      "package_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/v2026.12.12.1/custom_integration_translator.zip"
     },
     {
       "repository": "seb5594/hass-deepl_translator-integration",

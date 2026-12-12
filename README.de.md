@@ -38,7 +38,7 @@ Was macht die Integration? Die Liste zeigt Version, Home-Assistant-Mindestversio
 - <a href="#integration-ubpet-cat-litter-hub"><strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong></a> · 2026.11.20 · HA ≥ 2023.6.0 · ✅ Im Marketplace gelistet · ⬇ 676
 - <a href="#integration-cigarette-vending-finder"><strong>Cigarette Vending Finder</strong></a> · 2026.11.28.2 · HA ≥ 2021.11.5 · ✅ Im Marketplace gelistet · ⬇ 372
 - <a href="#integration-config-entry-panel"><strong>Config Entry Panel</strong></a> · 2026.11.26.3 · HA ≥ 2024.7.0 · ✅ Im Marketplace gelistet · ⬇ 293
-- <a href="#integration-custom-integration-translator"><strong>Custom Integration Translator</strong></a> · 2026.12.12.1 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 578
+- <a href="#integration-custom-integration-translator"><strong>Custom Integration Translator</strong></a> · v2026.12.12.1 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 578
 - <a href="#integration-deepl-translator"><strong>DeepL Translator</strong></a> · 2026.11.20 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 607
 - <a href="#integration-escpos-printer"><strong>ESC/POS Thermal Printer</strong></a> · 2026.11.26 · HA ≥ 2026.5.0 · ➕ Benutzerdefiniertes Repository · ⬇ 411
 - <a href="#integration-escpos-designer"><strong>ESC/POS Thermal Printer Designer</strong></a> · 2026.11.27.1 · HA ≥ 2024.12.0 · ✅ Im Marketplace gelistet · ⬇ 419
@@ -245,18 +245,18 @@ Ergänze die Übersetzungen deiner HACS-Integrationen direkt in Home Assistant. 
 
 <p>
   📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-custom_integrations_translator-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/5d07e4d593e19d874ee79d2747c14078dfdd7c1f/README.de.md">Dokumentation</a><br>
-  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.12.1"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.12.1&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.12.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/v2026.12.12.1"><img src="https://img.shields.io/static/v1?label=Version&amp;message=v2026.12.12.1&amp;color=1877A5&amp;style=flat" alt="Version: v2026.12.12.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
   <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/commit/5d07e4d593e19d874ee79d2747c14078dfdd7c1f/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-custom_integrations_translator-integration/5d07e4d593e19d874ee79d2747c14078dfdd7c1f?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=14%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 14 bestanden" height="22"><br>
-  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.12.12.1/custom_integration_translator.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-custom_integrations_translator-integration/2026.12.12.1/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-custom_integrations_translator-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/v2026.12.12.1/custom_integration_translator.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-custom_integrations_translator-integration/v2026.12.12.1/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-custom_integrations_translator-integration?label=Issues" alt="Issues" height="20"></a><br>
   <strong>Im Marketplace gelistet</strong> · ⬇ <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases">Downloads gesamt: 578</a><br>
-  📦 <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.12.12.1/custom_integration_translator.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/5d07e4d593e19d874ee79d2747c14078dfdd7c1f/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration">GitHub-Repository</a>
+  📦 <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/v2026.12.12.1/custom_integration_translator.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/5d07e4d593e19d874ee79d2747c14078dfdd7c1f/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration">GitHub-Repository</a>
 </p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
 
 - Domain: `custom_integration_translator`
-- Veröffentlichter Release: [2026.12.12.1](https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.12.1)
+- Veröffentlichter Release: [v2026.12.12.1](https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/v2026.12.12.1)
 - Quellcode: [`integrations/custom_integration_translator`](integrations/custom_integration_translator) (Git-Submodul)
 - Fixierter Commit: [`5d07e4d`](https://github.com/seb5594/hass-custom_integrations_translator-integration/commit/5d07e4d593e19d874ee79d2747c14078dfdd7c1f)
 

@@ -38,7 +38,7 @@ What does each integration do? The list below shows its version, Home Assistant 
 - <a href="#integration-ubpet-cat-litter-hub"><strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong></a> · 2026.11.20 · HA ≥ 2023.6.0 · ✅ Marketplace listed · ⬇ 676
 - <a href="#integration-cigarette-vending-finder"><strong>Cigarette Vending Finder</strong></a> · 2026.11.28.2 · HA ≥ 2021.11.5 · ✅ Marketplace listed · ⬇ 372
 - <a href="#integration-config-entry-panel"><strong>Config Entry Panel</strong></a> · 2026.11.26.3 · HA ≥ 2024.7.0 · ✅ Marketplace listed · ⬇ 293
-- <a href="#integration-custom-integration-translator"><strong>Custom Integration Translator</strong></a> · 2026.12.12.1 · HA ≥ 2023.7.0 · ✅ Marketplace listed · ⬇ 578
+- <a href="#integration-custom-integration-translator"><strong>Custom Integration Translator</strong></a> · v2026.12.12.1 · HA ≥ 2023.7.0 · ✅ Marketplace listed · ⬇ 578
 - <a href="#integration-deepl-translator"><strong>DeepL Translator</strong></a> · 2026.11.20 · HA ≥ 2023.7.0 · ✅ Marketplace listed · ⬇ 607
 - <a href="#integration-escpos-printer"><strong>ESC/POS Thermal Printer</strong></a> · 2026.11.26 · HA ≥ 2026.5.0 · ➕ Custom repository · ⬇ 411
 - <a href="#integration-escpos-designer"><strong>ESC/POS Thermal Printer Designer</strong></a> · 2026.11.27.1 · HA ≥ 2024.12.0 · ✅ Marketplace listed · ⬇ 419
@@ -246,18 +246,18 @@ Translate individual phrases in HACS integrations from within Home Assistant. Co
 
 <p>
   📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-custom_integrations_translator-integration&amp;category=integration"><strong>Open in HACS</strong></a> · 📖 <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/5d07e4d593e19d874ee79d2747c14078dfdd7c1f/README.md">Documentation</a><br>
-  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.12.1"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.12.1&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.12.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/v2026.12.12.1"><img src="https://img.shields.io/static/v1?label=release&amp;message=v2026.12.12.1&amp;color=1877A5&amp;style=flat" alt="release: v2026.12.12.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
   <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/commit/5d07e4d593e19d874ee79d2747c14078dfdd7c1f/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-custom_integrations_translator-integration/5d07e4d593e19d874ee79d2747c14078dfdd7c1f?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=14%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 14 passed" height="22"><br>
-  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.12.12.1/custom_integration_translator.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-custom_integrations_translator-integration/2026.12.12.1/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-custom_integrations_translator-integration?label=issues" alt="issues" height="20"></a><br>
+  <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/v2026.12.12.1/custom_integration_translator.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-custom_integrations_translator-integration/v2026.12.12.1/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-custom_integrations_translator-integration?label=issues" alt="issues" height="20"></a><br>
   <strong>Marketplace listed</strong> · ⬇ <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases">Total downloads: 578</a><br>
-  📦 <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.12.12.1/custom_integration_translator.zip">Release package</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/5d07e4d593e19d874ee79d2747c14078dfdd7c1f/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration">GitHub repository</a>
+  📦 <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/v2026.12.12.1/custom_integration_translator.zip">Release package</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration/blob/5d07e4d593e19d874ee79d2747c14078dfdd7c1f/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-custom_integrations_translator-integration">GitHub repository</a>
 </p>
 
 <details>
 <summary>Release and source details</summary>
 
 - Domain: `custom_integration_translator`
-- Published release: [2026.12.12.1](https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.12.1)
+- Published release: [v2026.12.12.1](https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/v2026.12.12.1)
 - Source: [`integrations/custom_integration_translator`](integrations/custom_integration_translator) (Git submodule)
 - Pinned commit: [`5d07e4d`](https://github.com/seb5594/hass-custom_integrations_translator-integration/commit/5d07e4d593e19d874ee79d2747c14078dfdd7c1f)
 
