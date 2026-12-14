@@ -477,18 +477,18 @@
   },
   {
     "repository": "seb5594/hass-perdis_roster-integration",
-    "commit": "5a76655ec63193e0ac70ab93ee6ec15dd74c5f93",
+    "commit": "72fe089ab36e1b6527920ce69ca481e71930d319",
     "domain": "perdis_roster",
     "name": "PERDIS Duty Roster",
-    "version": "2026.12.14",
-    "release_tag": "2026.12.14",
-    "release_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.14",
-    "published_at": "2026-12-14T15:56:30Z",
-    "package_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.14/perdis_roster.zip",
+    "version": "2026.12.14.1",
+    "release_tag": "2026.12.14.1",
+    "release_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.14.1",
+    "published_at": "2026-12-14T16:18:17Z",
+    "package_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.14.1/perdis_roster.zip",
     "package": {
       "name": "perdis_roster.zip",
-      "url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.14/perdis_roster.zip",
-      "sha256": "5e1c2473ad83fc0e96d1a59e0c295e788a39d6619c713b67b1223b15c4debc79"
+      "url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.14.1/perdis_roster.zip",
+      "sha256": "b6d38cdb6b6268426bb68106d6833dfebd7fec8f4e0f90f2753c7c5794505475"
     },
     "homeassistant": "2023.7.0",
     "description": "Home Assistant custom component for the enterprise software Perdis by INIT",
@@ -507,7 +507,7 @@
     "ci": "ci.yml",
     "tests": "74 passed",
     "logo": "assets/brands/perdis_roster.png",
-    "logo_source": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.14 (perdis_roster.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.14.1 (perdis_roster.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-pulseaudio_loopback_extended-integration",
