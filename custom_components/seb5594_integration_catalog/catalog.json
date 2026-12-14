@@ -204,6 +204,40 @@
     "logo_source": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/v2026.12.12.1 (custom_integration_translator.zip: brand/icon.png)"
   },
   {
+    "repository": "seb5594/hass-lovelace_dashboard_sound-integration",
+    "commit": "af4063a98e6ce2a5407365d810c59cf7a82c7a40",
+    "domain": "dashboard_sound",
+    "name": "Dashboard Sound",
+    "version": "2026.12.14",
+    "release_tag": "2026.12.14",
+    "release_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14",
+    "published_at": "2026-12-14T23:11:08Z",
+    "package_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14/dashboard_sound.zip",
+    "package": {
+      "name": "dashboard_sound.zip",
+      "url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14/dashboard_sound.zip",
+      "sha256": "025d45d904de4236680d757a9f068e2a975a04838a310baf1aea186c5cf73642"
+    },
+    "homeassistant": "2024.4.0",
+    "description": "Custom Home Assistant integration that plays audio files when Lovelace dashboards are opened.",
+    "readmes": {
+      "en": {
+        "description": "A custom Home Assistant integration that plays audio files when you navigate to a Lovelace dashboard. Perfect for welcome jingles, notification sounds, ambient audio – or for trolling your relatives with their most hated earworm on a loop.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Eine Custom Home Assistant Integration, die Audiodateien abspielt, wenn ein Lovelace-Dashboard geöffnet wird. Perfekt für Willkommensjingles, Benachrichtigungstöne, Ambient-Audio – oder um Verwandte mit ihrem meistgehassten Ohrwurm in Dauerschleife in den Wahnsinn zu treiben.",
+        "path": "README.de.md"
+      }
+    },
+    "teasers": {},
+    "changelog": "CHANGELOG.md",
+    "ci": "ci.yml",
+    "tests": "",
+    "logo": "assets/catalog.svg",
+    "logo_source": "Original catalog fallback symbol; not a source project brand asset."
+  },
+  {
     "repository": "seb5594/hass-deepl_translator-integration",
     "commit": "2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109",
     "domain": "deepl_translator",

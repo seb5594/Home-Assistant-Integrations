@@ -24,6 +24,10 @@
     "commit": "5d07e4d593e19d874ee79d2747c14078dfdd7c1f"
   },
   {
+    "repository": "seb5594/hass-lovelace_dashboard_sound-integration",
+    "commit": "af4063a98e6ce2a5407365d810c59cf7a82c7a40"
+  },
+  {
     "repository": "seb5594/hass-deepl_translator-integration",
     "commit": "2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109"
   },

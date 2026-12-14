@@ -56,6 +56,15 @@
       "package_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/v2026.12.12.1/custom_integration_translator.zip"
     },
     {
+      "repository": "seb5594/hass-lovelace_dashboard_sound-integration",
+      "domain": "dashboard_sound",
+      "name": "Dashboard Sound",
+      "version": "2026.12.14",
+      "release_tag": "2026.12.14",
+      "release_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14",
+      "package_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14/dashboard_sound.zip"
+    },
+    {
       "repository": "seb5594/hass-deepl_translator-integration",
       "domain": "deepl_translator",
       "name": "DeepL Translator",

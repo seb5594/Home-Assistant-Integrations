@@ -16,6 +16,9 @@
 [submodule "custom_integration_translator"]
 	path = integrations/custom_integration_translator
 	url = https://github.com/seb5594/hass-custom_integrations_translator-integration.git
+[submodule "dashboard_sound"]
+	path = integrations/dashboard_sound
+	url = https://github.com/seb5594/hass-lovelace_dashboard_sound-integration.git
 [submodule "deepl_translator"]
 	path = integrations/deepl_translator
 	url = https://github.com/seb5594/hass-deepl_translator-integration.git
