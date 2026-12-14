@@ -59,10 +59,10 @@
       "repository": "seb5594/hass-lovelace_dashboard_sound-integration",
       "domain": "dashboard_sound",
       "name": "Dashboard Sound",
-      "version": "2026.12.14",
-      "release_tag": "2026.12.14",
-      "release_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14",
-      "package_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14/dashboard_sound.zip"
+      "version": "2026.12.14.1",
+      "release_tag": "2026.12.14.1",
+      "release_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14.1",
+      "package_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14.1/dashboard_sound.zip"
     },
     {
       "repository": "seb5594/hass-deepl_translator-integration",

@@ -39,7 +39,7 @@ Was macht die Integration? Die Liste zeigt Version, Home-Assistant-Mindestversio
 - <a href="#integration-cigarette-vending-finder"><strong>Cigarette Vending Finder</strong></a> · 2026.11.28.2 · HA ≥ 2021.11.5 · ✅ Im Marketplace gelistet · ⬇ 419
 - <a href="#integration-config-entry-panel"><strong>Config Entry Panel</strong></a> · 2026.11.26.3 · HA ≥ 2024.7.0 · ✅ Im Marketplace gelistet · ⬇ 337
 - <a href="#integration-custom-integration-translator"><strong>Custom Integration Translator</strong></a> · v2026.12.12.1 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 652
-- <a href="#integration-dashboard-sound"><strong>Dashboard Sound</strong></a> · 2026.12.14 · HA ≥ 2024.4.0 · ➕ Benutzerdefiniertes Repository · ⬇ 3
+- <a href="#integration-dashboard-sound"><strong>Dashboard Sound</strong></a> · 2026.12.14.1 · HA ≥ 2024.4.0 · ➕ Benutzerdefiniertes Repository · ⬇ 3
 - <a href="#integration-deepl-translator"><strong>DeepL Translator</strong></a> · 2026.11.20 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 659
 - <a href="#integration-escpos-printer"><strong>ESC/POS Thermal Printer</strong></a> · 2026.11.26 · HA ≥ 2026.5.0 · ➕ Benutzerdefiniertes Repository · ⬇ 453
 - <a href="#integration-escpos-designer"><strong>ESC/POS Thermal Printer Designer</strong></a> · 2026.11.27.1 · HA ≥ 2024.12.0 · ✅ Im Marketplace gelistet · ⬇ 469
@@ -275,21 +275,21 @@ Ergänze die Übersetzungen deiner HACS-Integrationen direkt in Home Assistant. 
 Eine Custom Home Assistant Integration, die Audiodateien abspielt, wenn ein Lovelace-Dashboard geöffnet wird. Perfekt für Willkommensjingles, Benachrichtigungstöne, Ambient-Audio – oder um Verwandte mit ihrem meistgehassten Ohrwurm in Dauerschleife in den Wahnsinn zu treiben.
 
 <p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-lovelace_dashboard_sound-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/blob/af4063a98e6ce2a5407365d810c59cf7a82c7a40/README.de.md">Dokumentation</a><br>
-  <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.14&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.14" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202024.4.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2024.4.0" height="26"><br>
-  <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/commit/af4063a98e6ce2a5407365d810c59cf7a82c7a40/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-lovelace_dashboard_sound-integration/af4063a98e6ce2a5407365d810c59cf7a82c7a40?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a><br>
-  <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14/dashboard_sound.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-lovelace_dashboard_sound-integration/2026.12.14/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-lovelace_dashboard_sound-integration?label=Issues" alt="Issues" height="20"></a><br>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-lovelace_dashboard_sound-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/blob/b8ac9237e2f275538dce539fbbfbf591e534ce3c/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14.1"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.14.1&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.14.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202024.4.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2024.4.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/commit/b8ac9237e2f275538dce539fbbfbf591e534ce3c/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-lovelace_dashboard_sound-integration/b8ac9237e2f275538dce539fbbfbf591e534ce3c?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=9%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 9 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14.1/dashboard_sound.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-lovelace_dashboard_sound-integration/2026.12.14.1/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-lovelace_dashboard_sound-integration?label=Issues" alt="Issues" height="20"></a><br>
   <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases">Downloads gesamt: 3</a><br>
-  📦 <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14/dashboard_sound.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/blob/af4063a98e6ce2a5407365d810c59cf7a82c7a40/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration">GitHub-Repository</a>
+  📦 <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14.1/dashboard_sound.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/blob/b8ac9237e2f275538dce539fbbfbf591e534ce3c/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-lovelace_dashboard_sound-integration">GitHub-Repository</a>
 </p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
 
 - Domain: `dashboard_sound`
-- Veröffentlichter Release: [2026.12.14](https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14)
+- Veröffentlichter Release: [2026.12.14.1](https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14.1)
 - Quellcode: [`integrations/dashboard_sound`](integrations/dashboard_sound) (Git-Submodul)
-- Fixierter Commit: [`af4063a`](https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/commit/af4063a98e6ce2a5407365d810c59cf7a82c7a40)
+- Fixierter Commit: [`b8ac923`](https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/commit/b8ac9237e2f275538dce539fbbfbf591e534ce3c)
 
 </details>
 

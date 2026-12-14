@@ -205,18 +205,18 @@
   },
   {
     "repository": "seb5594/hass-lovelace_dashboard_sound-integration",
-    "commit": "af4063a98e6ce2a5407365d810c59cf7a82c7a40",
+    "commit": "b8ac9237e2f275538dce539fbbfbf591e534ce3c",
     "domain": "dashboard_sound",
     "name": "Dashboard Sound",
-    "version": "2026.12.14",
-    "release_tag": "2026.12.14",
-    "release_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14",
-    "published_at": "2026-12-14T23:11:08Z",
-    "package_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14/dashboard_sound.zip",
+    "version": "2026.12.14.1",
+    "release_tag": "2026.12.14.1",
+    "release_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14.1",
+    "published_at": "2026-12-14T23:32:44Z",
+    "package_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14.1/dashboard_sound.zip",
     "package": {
       "name": "dashboard_sound.zip",
-      "url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14/dashboard_sound.zip",
-      "sha256": "025d45d904de4236680d757a9f068e2a975a04838a310baf1aea186c5cf73642"
+      "url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.14.1/dashboard_sound.zip",
+      "sha256": "5e0ca67bac329d650eab4d5fce2297a710f19ba5fdf1560240245785b3f9dc8a"
     },
     "homeassistant": "2024.4.0",
     "description": "Custom Home Assistant integration that plays audio files when Lovelace dashboards are opened.",
@@ -233,7 +233,7 @@
     "teasers": {},
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
-    "tests": "",
+    "tests": "9 passed",
     "logo": "assets/catalog.svg",
     "logo_source": "Original catalog fallback symbol; not a source project brand asset."
   },
