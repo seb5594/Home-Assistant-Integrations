@@ -48,7 +48,7 @@ What does each integration do? The list below shows its version, Home Assistant 
 - <a href="#integration-medication-monitoring"><strong>Medication Monitoring</strong></a> · 2026.11.20 · HA ≥ 2022.8.0 · ➕ Custom repository · ⬇ 659
 - <a href="#integration-ninebot-e-scooters"><strong>Ninebot E-Scooters</strong></a> · 2026.12.10.1 · HA ≥ 2023.2.0 · ✅ Marketplace listed · ⬇ 915
 - <a href="#integration-notification-engine-builder"><strong>Notification Engine Builder</strong></a> · 2026.12.12.1 · HA ≥ 2025.1.4 · ➕ Custom repository · ⬇ 54
-- <a href="#integration-perdis-roster"><strong>PERDIS Duty Roster</strong></a> · 2026.12.14.5 · HA ≥ 2023.7.0 · ✅ Marketplace listed · ⬇ 552
+- <a href="#integration-perdis-roster"><strong>PERDIS Duty Roster</strong></a> · 2026.12.14.6 · HA ≥ 2023.7.0 · ✅ Marketplace listed · ⬇ 552
 - <a href="#integration-pulseaudio-loopback"><strong>PulseAudio Loopback Extended</strong></a> · v1.0.0 · HA ≥ 2022.4.0 · ➕ Custom repository · ⬇ 638
 - <a href="#integration-pwa-app-studio"><strong>PWA Web-App Studio</strong></a> · 2026.11.27.1 · HA ≥ 2021.12.0 · ✅ Marketplace listed · ⬇ 442
 - <a href="#integration-rockstar-companion"><strong>Rockstar &amp; Leonida Companion</strong></a> · v0.1.0 · HA ≥ 2026.11.0 · ➕ Custom repository · ⬇ 378
@@ -536,21 +536,21 @@ Notification Engine Builder is a local Home Assistant integration for routing on
 I wanted my duty roster in Home Assistant: when I have to get up, when the shift starts, how long the rest will be – without opening the portal all the time. So I built this integration. If you feel the same, feel free to use it.
 
 <p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-perdis_roster-integration&amp;category=integration"><strong>Open in HACS</strong></a> · 📖 <a href="https://github.com/seb5594/hass-perdis_roster-integration/blob/cd0fde95f024c6ffc4902f9d41db576455cd6a3a/README.md">Documentation</a><br>
-  <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.14.5"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.14.5&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.14.5" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
-  <a href="https://github.com/seb5594/hass-perdis_roster-integration/commit/cd0fde95f024c6ffc4902f9d41db576455cd6a3a/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-perdis_roster-integration/cd0fde95f024c6ffc4902f9d41db576455cd6a3a?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=74%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 74 passed" height="22"><br>
-  <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.14.5/perdis_roster.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-perdis_roster-integration/2026.12.14.5/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-perdis_roster-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-perdis_roster-integration?label=issues" alt="issues" height="20"></a><br>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-perdis_roster-integration&amp;category=integration"><strong>Open in HACS</strong></a> · 📖 <a href="https://github.com/seb5594/hass-perdis_roster-integration/blob/cd46e50c4c8a82a6dc312e49f64c43b9b43122a6/README.md">Documentation</a><br>
+  <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.14.6"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.14.6&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.14.6" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.7.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.7.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-perdis_roster-integration/commit/cd46e50c4c8a82a6dc312e49f64c43b9b43122a6/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-perdis_roster-integration/cd46e50c4c8a82a6dc312e49f64c43b9b43122a6?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=74%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 74 passed" height="22"><br>
+  <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.14.6/perdis_roster.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-perdis_roster-integration/2026.12.14.6/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-perdis_roster-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-perdis_roster-integration?label=issues" alt="issues" height="20"></a><br>
   <strong>Marketplace listed</strong> · ⬇ <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases">Total downloads: 552</a><br>
-  📦 <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.14.5/perdis_roster.zip">Release package</a> · <a href="https://github.com/seb5594/hass-perdis_roster-integration/blob/cd0fde95f024c6ffc4902f9d41db576455cd6a3a/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-perdis_roster-integration">GitHub repository</a>
+  📦 <a href="https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.14.6/perdis_roster.zip">Release package</a> · <a href="https://github.com/seb5594/hass-perdis_roster-integration/blob/cd46e50c4c8a82a6dc312e49f64c43b9b43122a6/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-perdis_roster-integration">GitHub repository</a>
 </p>
 
 <details>
 <summary>Release and source details</summary>
 
 - Domain: `perdis_roster`
-- Published release: [2026.12.14.5](https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.14.5)
+- Published release: [2026.12.14.6](https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.14.6)
 - Source: [`integrations/perdis_roster`](integrations/perdis_roster) (Git submodule)
-- Pinned commit: [`cd0fde9`](https://github.com/seb5594/hass-perdis_roster-integration/commit/cd0fde95f024c6ffc4902f9d41db576455cd6a3a)
+- Pinned commit: [`cd46e50`](https://github.com/seb5594/hass-perdis_roster-integration/commit/cd46e50c4c8a82a6dc312e49f64c43b9b43122a6)
 
 </details>
 
