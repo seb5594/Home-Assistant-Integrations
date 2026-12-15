@@ -205,18 +205,18 @@
   },
   {
     "repository": "seb5594/hass-lovelace_dashboard_sound-integration",
-    "commit": "9ce3e50f1b78620a5db8898ceb1babeb4efe06e6",
+    "commit": "3f044c81995dcf085cc39df3bf7ec25747d4b16e",
     "domain": "dashboard_sound",
     "name": "Dashboard Sound",
-    "version": "2026.12.15.1",
-    "release_tag": "2026.12.15.1",
-    "release_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.15.1",
-    "published_at": "2026-12-15T00:17:29Z",
-    "package_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.15.1/dashboard_sound.zip",
+    "version": "2026.12.15.2",
+    "release_tag": "2026.12.15.2",
+    "release_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.15.2",
+    "published_at": "2026-12-15T00:29:15Z",
+    "package_url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.15.2/dashboard_sound.zip",
     "package": {
       "name": "dashboard_sound.zip",
-      "url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.15.1/dashboard_sound.zip",
-      "sha256": "3a00c1e448a7e7bf998ecc5fc3e5189310d9f02605e7d192d598e1b1e1c6a1f8"
+      "url": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/download/2026.12.15.2/dashboard_sound.zip",
+      "sha256": "6c64c48d1a834d49c692db03ed584508daef30aa27441384a46cd932a6f4cc46"
     },
     "homeassistant": "2024.4.0",
     "description": "Custom Home Assistant integration that plays audio files when Lovelace dashboards are opened.",
@@ -235,7 +235,7 @@
     "ci": "ci.yml",
     "tests": "9 passed",
     "logo": "assets/brands/dashboard_sound.png",
-    "logo_source": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.15.1 (dashboard_sound.zip: icon.png)"
+    "logo_source": "https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.15.2 (dashboard_sound.zip: icon.png)"
   },
   {
     "repository": "seb5594/hass-deepl_translator-integration",
