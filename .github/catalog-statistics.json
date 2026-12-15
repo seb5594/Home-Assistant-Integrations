@@ -4,11 +4,11 @@
   "repositories": {
     "seb5594/hass-action_eu_discounter-integration": {
       "marketplace": false,
-      "downloads": 219
+      "downloads": 222
     },
     "seb5594/hass-car_tires_season-integration": {
       "marketplace": true,
-      "downloads": 532
+      "downloads": 535
     },
     "seb5594/hass-ubpet_cat_litter_hub-integration": {
       "marketplace": true,
@@ -16,15 +16,15 @@
     },
     "seb5594/hass-cigarette_vending_finder-integration": {
       "marketplace": true,
-      "downloads": 434
+      "downloads": 437
     },
     "seb5594/hass-config_entry_panel-integration": {
       "marketplace": true,
-      "downloads": 352
+      "downloads": 355
     },
     "seb5594/hass-custom_integrations_translator-integration": {
       "marketplace": true,
-      "downloads": 667
+      "downloads": 670
     },
     "seb5594/hass-lovelace_dashboard_sound-integration": {
       "marketplace": false,
@@ -32,11 +32,11 @@
     },
     "seb5594/hass-deepl_translator-integration": {
       "marketplace": true,
-      "downloads": 674
+      "downloads": 677
     },
     "seb5594/hass-escpos-thermal-printer-integration": {
       "marketplace": false,
-      "downloads": 468
+      "downloads": 471
     },
     "seb5594/hass-escpos-thermal-printing-designer-integration": {
       "marketplace": true,
