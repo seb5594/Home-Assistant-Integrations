@@ -8,7 +8,7 @@ Source graphics retain their original rights and licenses.
 - **Cigarette Vending Finder** (`assets/brands/cigarette_vending_finder.png`): https://github.com/seb5594/hass-cigarette_vending_finder-integration/releases/tag/2026.11.28.2 (cigarette_vending_finder.zip: brand/logo.png)
 - **Config Entry Panel** (`assets/brands/config_entry_panel.png`): https://github.com/seb5594/hass-config_entry_panel-integration/releases/tag/2026.11.26.3 (config_entry_panel.zip: brand/logo.png)
 - **Custom Integration Translator** (`assets/brands/custom_integration_translator.png`): https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/v2026.12.12.1 (custom_integration_translator.zip: brand/icon.png)
-- **Dashboard Sound** (`assets/brands/dashboard_sound.png`): https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.14.3 (dashboard_sound.zip: icon.png)
+- **Dashboard Sound** (`assets/brands/dashboard_sound.png`): https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.15 (dashboard_sound.zip: icon.png)
 - **DeepL Translator** (`assets/brands/deepl_translator.png`): https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.11.20 (deepl_translator.zip: brand/logo.png)
 - **ESC/POS Thermal Printer** (`assets/brands/escpos_printer.png`): https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.11.26 (escpos_printer.zip: brand/logo.png)
 - **ESC/POS Thermal Printer Designer** (`assets/brands/escpos_designer.png`): https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/tag/2026.11.27.1 (escpos_designer.zip: brand/logo.png)
