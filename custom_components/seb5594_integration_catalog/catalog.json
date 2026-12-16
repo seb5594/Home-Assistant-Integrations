@@ -511,18 +511,18 @@
   },
   {
     "repository": "seb5594/hass-perdis_roster-integration",
-    "commit": "ce5dedd5764849834ee65ce060e2addc64742e4b",
+    "commit": "93eefa2896b5ff97c3668bcd3a2999b8e8f752e5",
     "domain": "perdis_roster",
     "name": "PERDIS Duty Roster",
-    "version": "2026.12.16.6",
-    "release_tag": "2026.12.16.6",
-    "release_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.16.6",
-    "published_at": "2026-12-16T19:46:08Z",
-    "package_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.16.6/perdis_roster.zip",
+    "version": "2026.12.16.7",
+    "release_tag": "2026.12.16.7",
+    "release_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.16.7",
+    "published_at": "2026-12-16T19:59:58Z",
+    "package_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.16.7/perdis_roster.zip",
     "package": {
       "name": "perdis_roster.zip",
-      "url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.16.6/perdis_roster.zip",
-      "sha256": "cb17baafb0d104a518ad16da3fe5fc4ef48960ea36b76b5f8aa16ea73aeeebd0"
+      "url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.16.7/perdis_roster.zip",
+      "sha256": "e5a50288e7f413d13f593087f8df7d7056539ef810cf2f60de7b2dcd0bc5b020"
     },
     "homeassistant": "2023.7.0",
     "description": "Home Assistant custom component for the enterprise software Perdis by INIT",
@@ -541,7 +541,7 @@
     "ci": "ci.yml",
     "tests": "74 passed",
     "logo": "assets/brands/perdis_roster.png",
-    "logo_source": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.16.6 (perdis_roster.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.16.7 (perdis_roster.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-pulseaudio_loopback_extended-integration",
