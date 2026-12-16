@@ -1,7 +1,7 @@
 [
   {
     "repository": "seb5594/hass-action_eu_discounter-integration",
-    "commit": "06eb95474bc9d42f172ec33faaaaa7fb40d3abde"
+    "commit": "7718b0d619ab0687a1ecac73ee310dd252547bdf"
   },
   {
     "repository": "seb5594/hass-car_tires_season-integration",
@@ -61,7 +61,7 @@
   },
   {
     "repository": "seb5594/hass-perdis_roster-integration",
-    "commit": "d9edb9665ecd3b539e86a157be766981b06fdd6d"
+    "commit": "894ea1c894a41bc5dd778ed022937919fe78e634"
   },
   {
     "repository": "seb5594/hass-pulseaudio_loopback_extended-integration",

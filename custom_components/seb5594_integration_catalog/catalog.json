@@ -1,18 +1,18 @@
 [
   {
     "repository": "seb5594/hass-action_eu_discounter-integration",
-    "commit": "06eb95474bc9d42f172ec33faaaaa7fb40d3abde",
+    "commit": "7718b0d619ab0687a1ecac73ee310dd252547bdf",
     "domain": "action_eu_discounter",
     "name": "Action.com (European Non-Food-Discounter)",
-    "version": "2026.12.16.4",
-    "release_tag": "2026.12.16.4",
-    "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16.4",
-    "published_at": "2026-12-16T17:11:27Z",
-    "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16.4/action_eu_discounter.zip",
+    "version": "2026.12.16.5",
+    "release_tag": "2026.12.16.5",
+    "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16.5",
+    "published_at": "2026-12-16T17:53:52Z",
+    "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16.5/action_eu_discounter.zip",
     "package": {
       "name": "action_eu_discounter.zip",
-      "url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16.4/action_eu_discounter.zip",
-      "sha256": "2e22eea53b194e48866450e33319e50575d350e8d20d719a0e6216fb4517b061"
+      "url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16.5/action_eu_discounter.zip",
+      "sha256": "12d6053b52bff06b41137dd37a47b7d2908d44497c764579b42639b0a911f7b2"
     },
     "homeassistant": "2023.12.0",
     "description": "Home Assistant custom component round about the european non-food discounter \"Action\". If you provide your Action.com useraccount, then you can filter receipts by a keyword and get a list of receipt which matches the item name",
@@ -31,7 +31,7 @@
     "ci": "ci.yml",
     "tests": "157 passed",
     "logo": "assets/brands/action_eu_discounter.png",
-    "logo_source": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16.4 (action_eu_discounter.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16.5 (action_eu_discounter.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-car_tires_season-integration",
@@ -511,18 +511,18 @@
   },
   {
     "repository": "seb5594/hass-perdis_roster-integration",
-    "commit": "d9edb9665ecd3b539e86a157be766981b06fdd6d",
+    "commit": "894ea1c894a41bc5dd778ed022937919fe78e634",
     "domain": "perdis_roster",
     "name": "PERDIS Duty Roster",
-    "version": "2026.12.16",
-    "release_tag": "2026.12.16",
-    "release_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.16",
-    "published_at": "2026-12-16T17:41:49Z",
-    "package_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.16/perdis_roster.zip",
+    "version": "2026.12.16.1",
+    "release_tag": "2026.12.16.1",
+    "release_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.16.1",
+    "published_at": "2026-12-16T17:54:02Z",
+    "package_url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.16.1/perdis_roster.zip",
     "package": {
       "name": "perdis_roster.zip",
-      "url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.16/perdis_roster.zip",
-      "sha256": "e554370c45ed3eb1706acf6da6f431d585868afcd1c05635354dc892c250450f"
+      "url": "https://github.com/seb5594/hass-perdis_roster-integration/releases/download/2026.12.16.1/perdis_roster.zip",
+      "sha256": "a8b2cd191abaa9e19f5be76072028039f097e67ea9af63505c6f9cc64feb7717"
     },
     "homeassistant": "2023.7.0",
     "description": "Home Assistant custom component for the enterprise software Perdis by INIT",
@@ -541,7 +541,7 @@
     "ci": "ci.yml",
     "tests": "74 passed",
     "logo": "assets/brands/perdis_roster.png",
-    "logo_source": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.16 (perdis_roster.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.16.1 (perdis_roster.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-pulseaudio_loopback_extended-integration",
