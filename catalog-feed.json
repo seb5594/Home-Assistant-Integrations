@@ -5,10 +5,10 @@
       "repository": "seb5594/hass-action_eu_discounter-integration",
       "domain": "action_eu_discounter",
       "name": "Action.com (European Non-Food-Discounter)",
-      "version": "2026.12.16",
-      "release_tag": "2026.12.16",
-      "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16",
-      "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16/action_eu_discounter.zip"
+      "version": "2026.12.16.2",
+      "release_tag": "2026.12.16.2",
+      "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16.2",
+      "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16.2/action_eu_discounter.zip"
     },
     {
       "repository": "seb5594/hass-car_tires_season-integration",
@@ -86,10 +86,10 @@
       "repository": "seb5594/hass-escpos-thermal-printing-designer-integration",
       "domain": "escpos_designer",
       "name": "ESC/POS Thermal Printer Designer",
-      "version": "2026.11.27.1",
-      "release_tag": "2026.11.27.1",
-      "release_url": "https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/tag/2026.11.27.1",
-      "package_url": "https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/download/2026.11.27.1/escpos_designer.zip"
+      "version": "2026.12.16",
+      "release_tag": "2026.12.16",
+      "release_url": "https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/tag/2026.12.16",
+      "package_url": "https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/download/2026.12.16/escpos_designer.zip"
     },
     {
       "repository": "seb5594/hass-google_translator-integration",
