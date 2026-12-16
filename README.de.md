@@ -27,13 +27,13 @@ Willkommen in meiner Sammlung an Home-Assistant-Integrationen! 🏠 Hier findest
 
 ## Auf einen Blick
 
-🧩 **21 Integrationen** · ✅ **12 / 21 Marketplace** · ⬇ **Downloads gesamt: 10.228**
+🧩 **21 Integrationen** · ✅ **12 / 21 Marketplace** · ⬇ **Downloads gesamt: 10.232**
 
 [Offizieller HACS-/Marketplace-Katalog](https://github.com/hacs/default/blob/01c42f0df68f6a3660e3fea8cdeec6ad5079ef8a/integration). Gezählt werden Downloads von Release-Dateien aller veröffentlichten GitHub-Releases einschließlich Vorabversionen. Automatisch erzeugte Quellcodearchive sind ausgeschlossen. Mehrfachdownloads werden mitgezählt; die Zahlen entsprechen weder eindeutigen Nutzern noch aktiven Installationen. Datenstand: 2026-12-16 (UTC), stündliche Aktualisierung durch den Katalog-Sync.
 
 Was macht die Integration? Die Liste zeigt Version, Home-Assistant-Mindestversion, Marketplace-Status und Downloads. Tippe auf einen Projektnamen, um die Details zu öffnen.
 
-- <a href="#integration-action-eu-discounter"><strong>Action.com (European Non-Food-Discounter)</strong></a> · 2026.12.16.2 · HA ≥ 2023.12.0 · ➕ Benutzerdefiniertes Repository · ⬇ 230
+- <a href="#integration-action-eu-discounter"><strong>Action.com (European Non-Food-Discounter)</strong></a> · 2026.12.16.3 · HA ≥ 2023.12.0 · ➕ Benutzerdefiniertes Repository · ⬇ 234
 - <a href="#integration-car-tires-season"><strong>Car Tires Season</strong></a> · 2026.11.19 · HA ≥ 2022.8.0 · ✅ Im Marketplace gelistet · ⬇ 538
 - <a href="#integration-ubpet-cat-litter-hub"><strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong></a> · 2026.11.20 · HA ≥ 2023.6.0 · ✅ Im Marketplace gelistet · ⬇ 757
 - <a href="#integration-cigarette-vending-finder"><strong>Cigarette Vending Finder</strong></a> · 2026.11.28.2 · HA ≥ 2021.11.5 · ✅ Im Marketplace gelistet · ⬇ 441
@@ -101,21 +101,21 @@ Projektbeschreibungen werden bevorzugt aus der deutschen README übernommen. Ist
 🇩🇪 Deutsch · 🇬🇧 English
 
 <p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-action_eu_discounter-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/blob/e33a21afc5413bd13adca943dc276dd6f166cc9e/README.de.md">Dokumentation</a><br>
-  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16.2"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.16.2&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.16.2" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.12.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.12.0" height="26"><br>
-  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/commit/e33a21afc5413bd13adca943dc276dd6f166cc9e/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-action_eu_discounter-integration/e33a21afc5413bd13adca943dc276dd6f166cc9e?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=156%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 156 bestanden" height="22"><br>
-  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16.2/action_eu_discounter.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/2026.12.16.2/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-action_eu_discounter-integration?label=Issues" alt="Issues" height="20"></a><br>
-  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Downloads gesamt: 230</a><br>
-  📦 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16.2/action_eu_discounter.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-action_eu_discounter-integration">GitHub-Repository</a>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-action_eu_discounter-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/blob/8a25dc397a98db788b20137fc1cfd5473c898e93/README.de.md">Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16.3"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.16.3&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.16.3" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.12.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.12.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/commit/8a25dc397a98db788b20137fc1cfd5473c898e93/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-action_eu_discounter-integration/8a25dc397a98db788b20137fc1cfd5473c898e93?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=157%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 157 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16.3/action_eu_discounter.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/2026.12.16.3/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-action_eu_discounter-integration?label=Issues" alt="Issues" height="20"></a><br>
+  <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Downloads gesamt: 234</a><br>
+  📦 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.16.3/action_eu_discounter.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-action_eu_discounter-integration">GitHub-Repository</a>
 </p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
 
 - Domain: `action_eu_discounter`
-- Veröffentlichter Release: [2026.12.16.2](https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16.2)
+- Veröffentlichter Release: [2026.12.16.3](https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.16.3)
 - Quellcode: [`integrations/action_eu_discounter`](integrations/action_eu_discounter) (Git-Submodul)
-- Fixierter Commit: [`e33a21a`](https://github.com/seb5594/hass-action_eu_discounter-integration/commit/e33a21afc5413bd13adca943dc276dd6f166cc9e)
+- Fixierter Commit: [`8a25dc3`](https://github.com/seb5594/hass-action_eu_discounter-integration/commit/8a25dc397a98db788b20137fc1cfd5473c898e93)
 
 </details>
 
