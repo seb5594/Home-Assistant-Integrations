@@ -1,18 +1,18 @@
 [
   {
     "repository": "seb5594/hass-action_eu_discounter-integration",
-    "commit": "e99ba8dea4e10b62206ee4e56af84b545699b829",
+    "commit": "b64de65bbcc76c7bb4c7d09b393735f24e9d2891",
     "domain": "action_eu_discounter",
     "name": "Action.com (European Non-Food-Discounter)",
-    "version": "2026.12.17",
-    "release_tag": "2026.12.17",
-    "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.17",
-    "published_at": "2026-12-17T21:14:05Z",
-    "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.17/action_eu_discounter.zip",
+    "version": "2026.12.17.1",
+    "release_tag": "2026.12.17.1",
+    "release_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.17.1",
+    "published_at": "2026-12-17T23:12:03Z",
+    "package_url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.17.1/action_eu_discounter.zip",
     "package": {
       "name": "action_eu_discounter.zip",
-      "url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.17/action_eu_discounter.zip",
-      "sha256": "68e5cb742dd65f6036924e48104021c5d9cb36f9506b3617dc16c10bbabb3af8"
+      "url": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.17.1/action_eu_discounter.zip",
+      "sha256": "df4d3e61ee7a55c67c79a3c3045582184ea779cb85ab5533e9166f0b075edc37"
     },
     "homeassistant": "2023.12.0",
     "description": "Track Action.com weekly deals, new arrivals, recalls and nearby stores in Home Assistant with personalized alerts. Unofficial integration.",
@@ -31,7 +31,7 @@
     "ci": "ci.yml",
     "tests": "157 passed",
     "logo": "assets/brands/action_eu_discounter.png",
-    "logo_source": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.17 (action_eu_discounter.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.17.1 (action_eu_discounter.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-car_tires_season-integration",
@@ -66,40 +66,6 @@
     "tests": "60 passed",
     "logo": "assets/brands/car_tires_season.png",
     "logo_source": "https://github.com/seb5594/hass-car_tires_season-integration/releases/tag/2026.11.19 (car_tires_season.zip: brand/icon.png)"
-  },
-  {
-    "repository": "seb5594/hass-ubpet_cat_litter_hub-integration",
-    "commit": "63bdae70134f0f9c41dd0e267ea598341f8fb9c5",
-    "domain": "ubpet_cat_litter_hub",
-    "name": "Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant",
-    "version": "2026.11.20",
-    "release_tag": "2026.11.20",
-    "release_url": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/tag/2026.11.20",
-    "published_at": "2026-11-20T00:42:01Z",
-    "package_url": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.11.20/ubpet_cat_litter_hub.zip",
-    "package": {
-      "name": "ubpet_cat_litter_hub.zip",
-      "url": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.11.20/ubpet_cat_litter_hub.zip",
-      "sha256": "2f99b5f93c0e660a16928cd785b1f74a1242cfdb541fd86174289d6f37b1e607"
-    },
-    "homeassistant": "2023.6.0",
-    "description": "Home Assistant / HACS integration for smart cat litter boxes that use the UBPet / AIRROBO cloud: UPET, UBPet, AIR PET, AIRROBO, Robotail and Meowant. Multi-account, multi-region, 20 languages, MQTT push and visit statistics.",
-    "readmes": {
-      "en": {
-        "description": "A Home Assistant integration for smart cat litter boxes that share the UBPet / AIRROBO cloud API: **UPET, UBPet, AIR PET, AIRROBO, Robotail and Meowant**. Several accounts, providers and account regions run side by side in one integration, each with its own connection.",
-        "path": "README.md"
-      },
-      "de": {
-        "description": "Eine Home-Assistant-Integration für smarte Katzenklos, die dieselbe Cloud-API nutzen: **UPET, UBPet, AIR PET, AIRROBO, Robotail und Meowant**. Mehrere Konten, Anbieter und Kontoregionen laufen nebeneinander in einer Integration, jedes mit eigener Verbindung.",
-        "path": "README.de.md"
-      }
-    },
-    "teasers": {},
-    "changelog": "CHANGELOG.md",
-    "ci": "ci.yml",
-    "tests": "165 passed",
-    "logo": "assets/brands/ubpet_cat_litter_hub.png",
-    "logo_source": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/tag/2026.11.20 (ubpet_cat_litter_hub.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-cigarette_vending_finder-integration",

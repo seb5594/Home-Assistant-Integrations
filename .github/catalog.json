@@ -1,15 +1,11 @@
 [
   {
     "repository": "seb5594/hass-action_eu_discounter-integration",
-    "commit": "e99ba8dea4e10b62206ee4e56af84b545699b829"
+    "commit": "b64de65bbcc76c7bb4c7d09b393735f24e9d2891"
   },
   {
     "repository": "seb5594/hass-car_tires_season-integration",
     "commit": "8c52ca0792bb35ae622b3b28618a310e8519f142"
-  },
-  {
-    "repository": "seb5594/hass-ubpet_cat_litter_hub-integration",
-    "commit": "63bdae70134f0f9c41dd0e267ea598341f8fb9c5"
   },
   {
     "repository": "seb5594/hass-cigarette_vending_finder-integration",
