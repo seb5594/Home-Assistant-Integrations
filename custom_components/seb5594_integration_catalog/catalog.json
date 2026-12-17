@@ -273,18 +273,18 @@
   },
   {
     "repository": "seb5594/hass-escpos-thermal-printer-integration",
-    "commit": "3e8050575b64f0d8de1bee356fa94e39c7c3cd86",
+    "commit": "33eab5febb006417769b3dc89a0c99787c53f637",
     "domain": "escpos_printer",
     "name": "ESC/POS Thermal Printer",
-    "version": "2026.11.26",
-    "release_tag": "2026.11.26",
-    "release_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.11.26",
-    "published_at": "2026-11-26T15:18:08Z",
-    "package_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.11.26/escpos_printer.zip",
+    "version": "2026.12.17",
+    "release_tag": "2026.12.17",
+    "release_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17",
+    "published_at": "2026-12-17T21:29:39Z",
+    "package_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17/escpos_printer.zip",
     "package": {
       "name": "escpos_printer.zip",
-      "url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.11.26/escpos_printer.zip",
-      "sha256": "9622619f9123997f8509b404c6380424afa8ed3d5555142449ad963ed268559d"
+      "url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17/escpos_printer.zip",
+      "sha256": "60ef0c77b9815bfdc834f4ff474b0e302f1dacc70a8a57bea53c3bd13eb0056e"
     },
     "homeassistant": "2026.5.0",
     "description": "Home Assistant / HACS integration for network/usb/serial/bluetooth  thermal printers",
@@ -300,10 +300,10 @@
     },
     "teasers": {},
     "changelog": "CHANGELOG.md",
-    "ci": "",
-    "tests": "",
+    "ci": "ci.yml",
+    "tests": "1558 passed",
     "logo": "assets/brands/escpos_printer.png",
-    "logo_source": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.11.26 (escpos_printer.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17 (escpos_printer.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-escpos-thermal-printing-designer-integration",

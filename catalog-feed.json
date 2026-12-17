@@ -77,10 +77,10 @@
       "repository": "seb5594/hass-escpos-thermal-printer-integration",
       "domain": "escpos_printer",
       "name": "ESC/POS Thermal Printer",
-      "version": "2026.11.26",
-      "release_tag": "2026.11.26",
-      "release_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.11.26",
-      "package_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.11.26/escpos_printer.zip"
+      "version": "2026.12.17",
+      "release_tag": "2026.12.17",
+      "release_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17",
+      "package_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17/escpos_printer.zip"
     },
     {
       "repository": "seb5594/hass-escpos-thermal-printing-designer-integration",
