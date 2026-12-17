@@ -29,7 +29,7 @@ Willkommen in meiner Sammlung an Home-Assistant-Integrationen! 🏠 Hier findest
 
 🧩 **20 Integrationen** · ✅ **11 / 20 Marketplace** · ⬇ **Downloads gesamt: 10.050**
 
-[Offizieller HACS-/Marketplace-Katalog](https://github.com/hacs/default/blob/c0c44c3b6a13f17c93e49ae3de558d8b6e7c3163/integration). Gezählt werden Downloads von Release-Dateien aller veröffentlichten GitHub-Releases einschließlich Vorabversionen. Automatisch erzeugte Quellcodearchive sind ausgeschlossen. Mehrfachdownloads werden mitgezählt; die Zahlen entsprechen weder eindeutigen Nutzern noch aktiven Installationen. Datenstand: 2026-12-17 (UTC), stündliche Aktualisierung durch den Katalog-Sync.
+[Offizieller HACS-/Marketplace-Katalog](https://github.com/hacs/default/blob/6fe33c6d0dcfecaab96cbab3408ffdf7bb11c830/integration). Gezählt werden Downloads von Release-Dateien aller veröffentlichten GitHub-Releases einschließlich Vorabversionen. Automatisch erzeugte Quellcodearchive sind ausgeschlossen. Mehrfachdownloads werden mitgezählt; die Zahlen entsprechen weder eindeutigen Nutzern noch aktiven Installationen. Datenstand: 2026-12-17 (UTC), stündliche Aktualisierung durch den Katalog-Sync.
 
 Was macht die Integration? Die Liste zeigt Version, Home-Assistant-Mindestversion, Marketplace-Status und Downloads. Tippe auf einen Projektnamen, um die Details zu öffnen.
 
