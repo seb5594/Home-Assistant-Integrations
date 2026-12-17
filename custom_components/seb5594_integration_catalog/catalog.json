@@ -15,7 +15,7 @@
       "sha256": "68e5cb742dd65f6036924e48104021c5d9cb36f9506b3617dc16c10bbabb3af8"
     },
     "homeassistant": "2023.12.0",
-    "description": "Home Assistant custom component round about the european non-food discounter \"Action\". If you provide your Action.com useraccount, then you can filter receipts by a keyword and get a list of receipt which matches the item name",
+    "description": "Track Action.com weekly deals, new arrivals, recalls and nearby stores in Home Assistant with personalized alerts. Unofficial integration.",
     "readmes": {
       "en": {
         "description": "🇬🇧 English · 🇩🇪 Deutsch",
@@ -49,7 +49,7 @@
       "sha256": "456a8d45b3863533dc01afa1637268f5c4f16823cec27ad411a584abbeb1b2dd"
     },
     "homeassistant": "2022.8.0",
-    "description": "A custom Home Assistant component for predicting when to change car tires based on the season",
+    "description": "Get seasonal tire change reminders in Home Assistant based on local weather and country-specific winter tire rules.",
     "readmes": {
       "en": {
         "description": "Tells you when it is time to switch between summer and winter tires. The integration combines the winter tire rules of your country (many of them have fixed dates, some only apply when the roads are wintry), the weather forecast or your own outdoor temperature sensor, and the plain calendar. The result is a sensor you can use in automations, plus an optional persistent notification when the tires on your car no longer match the season.",
@@ -117,7 +117,7 @@
       "sha256": "787922aaa1fa88d7fb1ee5598f868dd69553b8e1dca388cd91467ce78da99f54"
     },
     "homeassistant": "2021.11.5",
-    "description": "Home Assistant custom component to find cigarettes vending machines around your home location or next one by person entity",
+    "description": "Find mapped cigarette vending machines near a person or location in Home Assistant.",
     "readmes": {
       "en": {
         "description": "Find the nearest **mapped** cigarette vending machines from a Home Assistant location or a person's current coordinates. OpenStreetMap/Overpass supplies international coverage without an API key. The integration cannot promise that every real machine is mapped, still operating, or accessible at the time of your visit.",
@@ -151,7 +151,7 @@
       "sha256": "7976bb183c93ea895615d3fc53e8bb4d35b265967e4ed4f73000dcd9321943a2"
     },
     "homeassistant": "2024.7.0",
-    "description": "A custom Home Assistant component to modify the config entry option permission hidden by a gear to allow regular users to see and set integration settings",
+    "description": "Let selected non-admin users view and change integration options through a dedicated Home Assistant panel.",
     "readmes": {
       "en": {
         "description": "A custom Home Assistant component to modify the config entry option permission hidden by a gear, to allow regular users to see and set integration settings.",
@@ -185,7 +185,7 @@
       "sha256": "737e236042cc101a47e65458e38b28ee3b4fdad79f60c0985da91d6bc3721e29"
     },
     "homeassistant": "2023.7.0",
-    "description": "Translate custom Home Assistant integrations with DeepL, phrase selection, usage previews and recoverable originals.",
+    "description": "Translate custom integrations inside Home Assistant, compare source and target phrases and fill missing translations.",
     "readmes": {
       "en": {
         "description": "Translate individual phrases in HACS integrations from within Home Assistant. Compare source and target text, fill missing phrases or retranslate a selection using your existing DeepL or Google Translator account, or both.",
@@ -219,7 +219,7 @@
       "sha256": "6c64c48d1a834d49c692db03ed584508daef30aa27441384a46cd932a6f4cc46"
     },
     "homeassistant": "2024.4.0",
-    "description": "Custom Home Assistant integration that plays audio files when Lovelace dashboards are opened.",
+    "description": "Play a sound when you open a Lovelace dashboard in Home Assistant.",
     "readmes": {
       "en": {
         "description": "A custom Home Assistant integration that plays audio files when you navigate to a Lovelace dashboard. Perfect for welcome jingles, notification sounds, ambient audio – or for trolling your relatives with their most hated earworm on a loop.",
@@ -253,7 +253,7 @@
       "sha256": "696f97bda83720527435ee53df169cf365fe6c44a3d37ee8c9933ab295d29389"
     },
     "homeassistant": "2023.7.0",
-    "description": "DeepL translation for Home Assistant: API and MCP backends, structured text translation, caching and usage sensors.",
+    "description": "Translate text and structured files in Home Assistant via the DeepL API or MCP and track your remaining character quota.",
     "readmes": {
       "en": {
         "description": "Use DeepL from anywhere in Home Assistant: translate texts and files from automations, scripts, dashboards or other integrations, and keep an eye on how much of your character quota is left. It works with the free API plan (keys ending in `:fx`) as well as with a regular DeepL API subscription.",
@@ -287,7 +287,7 @@
       "sha256": "6aa5e5d929e2869e4be8004d1639a9e61b10d805b363e9b6420c1b4cd98d6d0a"
     },
     "homeassistant": "2026.5.0",
-    "description": "Home Assistant / HACS integration for network/usb/serial/bluetooth  thermal printers",
+    "description": "Print receipts, labels and QR codes from Home Assistant via ESC/POS printers over USB, Bluetooth, serial, CUPS or the network.",
     "readmes": {
       "en": {
         "description": "Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, CUPS, USB, Bluetooth, or serial thermal printer and start printing in minutes.",
@@ -321,7 +321,7 @@
       "sha256": "5443c781998fae68adad9d38f853009b46dbbc5e0b1298f89128ee8846a72086"
     },
     "homeassistant": "2024.12.0",
-    "description": "Design and print labels, shopping lists, QR codes and notes on ESC/POS thermal printers – with a Material designer panel for Home Assistant.",
+    "description": "Design printable labels, shopping lists and QR codes in Home Assistant for the ESC/POS Thermal Printer integration.",
     "readmes": {
       "en": {
         "description": "**▶ Try the live demo** – the real designer in your browser, no installation needed. Nothing is printed there; \"Print\" saves a PNG.",
@@ -355,7 +355,7 @@
       "sha256": "f1e1c4a6ca867771087af51edd2179751441c5c7639e678916742df098d05227"
     },
     "homeassistant": "2023.7.0",
-    "description": "Google Translator for Home Assistant",
+    "description": "Translate text and structured files with Google Translate in Home Assistant and track character usage.",
     "readmes": {
       "en": {
         "description": "Use Google Translate from anywhere in Home Assistant: translate texts and structured files from automations, scripts, dashboards or other integrations, and keep an eye on how many characters you have used this month. It works **without an account**, and with an API key for the official Cloud Translation API if you want a service with a contract.",
@@ -389,7 +389,7 @@
       "sha256": "eada247aa9716bdbce1ea964b97206a72844bb7148f5b805f453aab779647cf8"
     },
     "homeassistant": "2021.10.0",
-    "description": "Unofficial Home Assistant integration for public missing-pet notices from the european pet registry TASSO e.V.",
+    "description": "Find public TASSO e.V. missing-pet notices near a chosen location in Home Assistant. Unofficial community integration.",
     "readmes": {
       "en": {
         "description": "Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO e.V. and does not access private owner data.",
@@ -423,7 +423,7 @@
       "sha256": "bc4afb1c95255a0f9daf1613cb336b0f8b48a34e2447c8150abf538b69ca38c1"
     },
     "homeassistant": "2022.8.0",
-    "description": "Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no extra apps required.",
+    "description": "Track scheduled and as-needed medication locally in Home Assistant with dose reminders and overdue alerts.",
     "readmes": {
       "en": {
         "description": "Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no app required.",
@@ -457,7 +457,7 @@
       "sha256": "65888fe9e1a66b69e722e63fabe26c509d3af508aded71705d7ce1232f17c36c"
     },
     "homeassistant": "2023.2.0",
-    "description": "A custom integration for Ninebot and Xiaomi E-Scooter's in Home Assistant",
+    "description": "Monitor Xiaomi and Ninebot electric scooters over Bluetooth Low Energy in Home Assistant. Tested on the Xiaomi Mi Scooter 1S.",
     "readmes": {
       "en": {
         "description": "Local Home Assistant integration for Ninebot/Segway e-scooters and compatible Xiaomi models. No cloud account required.",
@@ -491,7 +491,7 @@
       "sha256": "3ce7df665e95cf0073b7e49d32bdfbd744f0b97c4d7474ca4945f65529fdfa42"
     },
     "homeassistant": "2025.1.4",
-    "description": "Build and route multi-channel notifications in Home Assistant with a visual sidebar editor and custom notify service.",
+    "description": "Route Home Assistant notifications to the right people and devices from a single action with locally configured rules.",
     "readmes": {
       "en": {
         "description": "Notification Engine Builder is a local Home Assistant integration for routing one short notification action to the right people and services. It combines a responsive sidebar panel, a contact and WhatsApp address book, service discovery, and reusable Home Assistant action profiles.",
@@ -525,7 +525,7 @@
       "sha256": "90f1afdb840cec4b262a01d2cdb2211a99f09f13f37060c36d26d7d6ca193b9b"
     },
     "homeassistant": "2023.7.0",
-    "description": "Home Assistant custom component for the enterprise software Perdis by INIT",
+    "description": "Bring PERDIS duty rosters into Home Assistant for shift schedules, wake-up times and rest periods.",
     "readmes": {
       "en": {
         "description": "I wanted my duty roster in Home Assistant: when I have to get up, when the shift starts, how long the rest will be – without opening the portal all the time. So I built this integration. If you feel the same, feel free to use it.",
@@ -559,7 +559,7 @@
       "sha256": "f01642f2c72338f2db8188afe3be8ac4c3b2f3ab4723f9df7870f27d84357ab7"
     },
     "homeassistant": "2022.4.0",
-    "description": "A extended integration of the builtin pulseaudio_loopback component from home assistant core to fullfill my needs",
+    "description": "Control PulseAudio loopback routes in Home Assistant and fine-tune audio sources, sinks and latency.",
     "readmes": {
       "en": {
         "description": "This is a custom component for Home Assistant that extends the original PulseAudio Loopback integration by adding advanced audio routing parameters.",
@@ -593,7 +593,7 @@
       "sha256": "946ad09044473f70511c2e7cd966ae942a78e6fa97df6c2205ef4ceb425dfcb8"
     },
     "homeassistant": "2021.12.0",
-    "description": "Home Assistant custom integration to create progressive web apps (pwa)",
+    "description": "Create installable web apps for individual Home Assistant dashboards and views on phones and wall tablets.",
     "readmes": {
       "en": {
         "description": "Want a kitchen dashboard on a wall tablet, a garden view on your phone, or a few controls for visitors? PWA Web-App Studio turns an existing Home Assistant dashboard or a selection of Lovelace cards into a web app. Each app gets its own link, icon, colors and access settings.",
@@ -627,7 +627,7 @@
       "sha256": "79fa5528be9dd291ab09b4f45f7e86b3873c48207ea2861e4c94822920d81056"
     },
     "homeassistant": "2026.11.0",
-    "description": "Home Assistant custom component for GTA 6 by Rockstar Games",
+    "description": "Track GTA VI progress and use game activity in Home Assistant automations with Rockstar & Leonida Companion.",
     "readmes": {
       "en": {
         "description": "Track your GTA VI progress and turn game activity into Home Assistant automations. Rockstar &amp; Leonida Companion is a community integration that can run with just the local tracker. Existing gaming entities add play detection and session tracking.",
