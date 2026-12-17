@@ -68,6 +68,40 @@
     "logo_source": "https://github.com/seb5594/hass-car_tires_season-integration/releases/tag/2026.11.19 (car_tires_season.zip: brand/icon.png)"
   },
   {
+    "repository": "seb5594/hass-ubpet_cat_litter_hub-integration",
+    "commit": "d0893eab2062cf7e3e7712a1b9841c9cd801c726",
+    "domain": "ubpet_cat_litter_hub",
+    "name": "Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant",
+    "version": "2026.12.17",
+    "release_tag": "2026.12.17",
+    "release_url": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/tag/2026.12.17",
+    "published_at": "2026-12-17T23:37:27Z",
+    "package_url": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.12.17/ubpet_cat_litter_hub.zip",
+    "package": {
+      "name": "ubpet_cat_litter_hub.zip",
+      "url": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.12.17/ubpet_cat_litter_hub.zip",
+      "sha256": "95f007c6c37f74f9bb3468bf369faf487879ba8aa7d7889efd84acbe57dcfb97"
+    },
+    "homeassistant": "2023.6.0",
+    "description": "Home Assistant / HACS integration for smart cat litter boxes that use the UBPet / AIRROBO cloud: UPET, UBPet, AIR PET, AIRROBO, Robotail and Meowant. Multi-account, multi-region, 20 languages, MQTT push and visit statistics.",
+    "readmes": {
+      "en": {
+        "description": "A Home Assistant integration for smart cat litter boxes that share the UBPet / AIRROBO cloud API: **UPET, UBPet, AIR PET, AIRROBO, Robotail and Meowant**. Several accounts, providers and account regions run side by side in one integration, each with its own connection.",
+        "path": "README.md"
+      },
+      "de": {
+        "description": "Eine Home-Assistant-Integration für smarte Katzenklos, die dieselbe Cloud-API nutzen: **UPET, UBPet, AIR PET, AIRROBO, Robotail und Meowant**. Mehrere Konten, Anbieter und Kontoregionen laufen nebeneinander in einer Integration, jedes mit eigener Verbindung.",
+        "path": "README.de.md"
+      }
+    },
+    "teasers": {},
+    "changelog": "CHANGELOG.md",
+    "ci": "ci.yml",
+    "tests": "185 passed",
+    "logo": "assets/brands/ubpet_cat_litter_hub.png",
+    "logo_source": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/tag/2026.12.17 (ubpet_cat_litter_hub.zip: brand/logo.png)"
+  },
+  {
     "repository": "seb5594/hass-cigarette_vending_finder-integration",
     "commit": "47a2656808dc00ee20d512f5726879b059dd07bc",
     "domain": "cigarette_vending_finder",

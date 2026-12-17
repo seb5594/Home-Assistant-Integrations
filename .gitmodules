@@ -4,6 +4,9 @@
 [submodule "car_tires_season"]
 	path = integrations/car_tires_season
 	url = https://github.com/seb5594/hass-car_tires_season-integration.git
+[submodule "ubpet_cat_litter_hub"]
+	path = integrations/ubpet_cat_litter_hub
+	url = https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration.git
 [submodule "cigarette_vending_finder"]
 	path = integrations/cigarette_vending_finder
 	url = https://github.com/seb5594/hass-cigarette_vending_finder-integration.git

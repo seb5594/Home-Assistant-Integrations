@@ -8,6 +8,10 @@
     "commit": "8c52ca0792bb35ae622b3b28618a310e8519f142"
   },
   {
+    "repository": "seb5594/hass-ubpet_cat_litter_hub-integration",
+    "commit": "d0893eab2062cf7e3e7712a1b9841c9cd801c726"
+  },
+  {
     "repository": "seb5594/hass-cigarette_vending_finder-integration",
     "commit": "47a2656808dc00ee20d512f5726879b059dd07bc"
   },

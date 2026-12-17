@@ -20,6 +20,15 @@
       "package_url": "https://github.com/seb5594/hass-car_tires_season-integration/releases/download/2026.11.19/car_tires_season.zip"
     },
     {
+      "repository": "seb5594/hass-ubpet_cat_litter_hub-integration",
+      "domain": "ubpet_cat_litter_hub",
+      "name": "Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant",
+      "version": "2026.12.17",
+      "release_tag": "2026.12.17",
+      "release_url": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/tag/2026.12.17",
+      "package_url": "https://github.com/seb5594/hass-ubpet_cat_litter_hub-integration/releases/download/2026.12.17/ubpet_cat_litter_hub.zip"
+    },
+    {
       "repository": "seb5594/hass-cigarette_vending_finder-integration",
       "domain": "cigarette_vending_finder",
       "name": "Cigarette Vending Finder",
