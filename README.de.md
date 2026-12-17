@@ -41,7 +41,7 @@ Was macht die Integration? Die Liste zeigt Version, Home-Assistant-Mindestversio
 - <a href="#integration-custom-integration-translator"><strong>Custom Integration Translator</strong></a> · v2026.12.12.1 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 697
 - <a href="#integration-dashboard-sound"><strong>Dashboard Sound</strong></a> · 2026.12.15.2 · HA ≥ 2024.4.0 · ➕ Benutzerdefiniertes Repository · ⬇ 60
 - <a href="#integration-deepl-translator"><strong>DeepL Translator</strong></a> · 2026.11.20 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 704
-- <a href="#integration-escpos-printer"><strong>ESC/POS Thermal Printer</strong></a> · 2026.12.17 · HA ≥ 2026.5.0 · ➕ Benutzerdefiniertes Repository · ⬇ 497
+- <a href="#integration-escpos-printer"><strong>ESC/POS Thermal Printer</strong></a> · 2026.12.17.1 · HA ≥ 2026.5.0 · ➕ Benutzerdefiniertes Repository · ⬇ 497
 - <a href="#integration-escpos-designer"><strong>ESC/POS Thermal Printer Designer</strong></a> · 2026.12.16 · HA ≥ 2024.12.0 · ✅ Im Marketplace gelistet · ⬇ 530
 - <a href="#integration-google-translator"><strong>Google Translator</strong></a> · 2026.11.26 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 576
 - <a href="#integration-lost-pet-watch"><strong>Lost Pet Watch</strong></a> · 2026.12.06.3 · HA ≥ 2021.10.0 · ➕ Benutzerdefiniertes Repository · ⬇ 377
@@ -330,24 +330,24 @@ DeepL überall in Home Assistant nutzen: Texte und Dateien aus Automatisierungen
 
 ### <img src="assets/brands/escpos_printer.png" height="48" alt=""><br>ESC/POS Thermal Printer
 
-Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, USB, bluetooth, or serial thermal printer and start printing in minutes.
+Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, CUPS, USB, Bluetooth, or serial thermal printer and start printing in minutes.
 
 <p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-escpos-thermal-printer-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/blob/33eab5febb006417769b3dc89a0c99787c53f637/README.md">Englische Dokumentation</a><br>
-  <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.17&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.17" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.5.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2026.5.0" height="26"><br>
-  <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/commit/33eab5febb006417769b3dc89a0c99787c53f637/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-escpos-thermal-printer-integration/33eab5febb006417769b3dc89a0c99787c53f637?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=1558%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 1558 bestanden" height="22"><br>
-  <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17/escpos_printer.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printer-integration/2026.12.17/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-escpos-thermal-printer-integration?label=Issues" alt="Issues" height="20"></a><br>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-escpos-thermal-printer-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/blob/1c67617109010232a94ad3bbf26bc81c7a4162af/README.md">Englische Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17.1"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.17.1&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.17.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202026.5.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2026.5.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/commit/1c67617109010232a94ad3bbf26bc81c7a4162af/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-escpos-thermal-printer-integration/1c67617109010232a94ad3bbf26bc81c7a4162af?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=1560%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 1560 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17.1/escpos_printer.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-escpos-thermal-printer-integration/2026.12.17.1/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-escpos-thermal-printer-integration?label=Issues" alt="Issues" height="20"></a><br>
   <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases">Downloads gesamt: 497</a><br>
-  📦 <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17/escpos_printer.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/blob/33eab5febb006417769b3dc89a0c99787c53f637/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration">GitHub-Repository</a>
+  📦 <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17.1/escpos_printer.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration/blob/1c67617109010232a94ad3bbf26bc81c7a4162af/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-escpos-thermal-printer-integration">GitHub-Repository</a>
 </p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
 
 - Domain: `escpos_printer`
-- Veröffentlichter Release: [2026.12.17](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17)
+- Veröffentlichter Release: [2026.12.17.1](https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17.1)
 - Quellcode: [`integrations/escpos_printer`](integrations/escpos_printer) (Git-Submodul)
-- Fixierter Commit: [`33eab5f`](https://github.com/seb5594/hass-escpos-thermal-printer-integration/commit/33eab5febb006417769b3dc89a0c99787c53f637)
+- Fixierter Commit: [`1c67617`](https://github.com/seb5594/hass-escpos-thermal-printer-integration/commit/1c67617109010232a94ad3bbf26bc81c7a4162af)
 
 </details>
 

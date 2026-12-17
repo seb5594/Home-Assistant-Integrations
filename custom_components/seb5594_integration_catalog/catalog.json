@@ -273,37 +273,37 @@
   },
   {
     "repository": "seb5594/hass-escpos-thermal-printer-integration",
-    "commit": "33eab5febb006417769b3dc89a0c99787c53f637",
+    "commit": "1c67617109010232a94ad3bbf26bc81c7a4162af",
     "domain": "escpos_printer",
     "name": "ESC/POS Thermal Printer",
-    "version": "2026.12.17",
-    "release_tag": "2026.12.17",
-    "release_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17",
-    "published_at": "2026-12-17T21:29:39Z",
-    "package_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17/escpos_printer.zip",
+    "version": "2026.12.17.1",
+    "release_tag": "2026.12.17.1",
+    "release_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17.1",
+    "published_at": "2026-12-17T21:59:15Z",
+    "package_url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17.1/escpos_printer.zip",
     "package": {
       "name": "escpos_printer.zip",
-      "url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17/escpos_printer.zip",
-      "sha256": "809383d1e34128b0c618a406069b36cdeb6023803052575e88e96db82c185476"
+      "url": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/download/2026.12.17.1/escpos_printer.zip",
+      "sha256": "6aa5e5d929e2869e4be8004d1639a9e61b10d805b363e9b6420c1b4cd98d6d0a"
     },
     "homeassistant": "2026.5.0",
     "description": "Home Assistant / HACS integration for network/usb/serial/bluetooth  thermal printers",
     "readmes": {
       "en": {
-        "description": "Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, USB, bluetooth, or serial thermal printer and start printing in minutes.",
+        "description": "Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, CUPS, USB, Bluetooth, or serial thermal printer and start printing in minutes.",
         "path": "README.md"
       },
       "de": {
-        "description": "Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, USB, bluetooth, or serial thermal printer and start printing in minutes.",
+        "description": "Print receipts, labels, QR codes, and more from Home Assistant automations. Connect any ESC/POS capable network, CUPS, USB, Bluetooth, or serial thermal printer and start printing in minutes.",
         "path": "README.md"
       }
     },
     "teasers": {},
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
-    "tests": "1558 passed",
+    "tests": "1560 passed",
     "logo": "assets/brands/escpos_printer.png",
-    "logo_source": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17 (escpos_printer.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17.1 (escpos_printer.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-escpos-thermal-printing-designer-integration",
