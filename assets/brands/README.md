@@ -13,7 +13,6 @@ Source graphics retain their original rights and licenses.
 - **ESC/POS Thermal Printer** (`assets/brands/escpos_printer.png`): https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17.1 (escpos_printer.zip: brand/logo.png)
 - **ESC/POS Thermal Printer Designer** (`assets/brands/escpos_designer.png`): https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/tag/2026.12.16 (escpos_designer.zip: brand/logo.png)
 - **Google Translator** (`assets/brands/google_translator.png`): https://github.com/seb5594/hass-google_translator-integration/releases/tag/2026.11.26 (google_translator.zip: brand/icon.png)
-- **Lost Pet Watch** (`assets/brands/lost_pet_watch.png`): https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.3 (lost_pet_watch.zip: brand/logo.png)
 - **Medication Monitoring** (`assets/brands/medication_monitoring.png`): https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.11.20 (medication_monitoring.zip: brand/icon.png)
 - **Ninebot E-Scooters** (`assets/brands/ninebot_e_scooters.png`): https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10.1 (ninebot_e_scooters.zip: brand/logo.png)
 - **Notification Engine Builder** (`assets/brands/notification_engine_builder.png`): https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.12.1 (notification_engine_builder.zip: brand/logo.png)
@@ -21,5 +20,6 @@ Source graphics retain their original rights and licenses.
 - **PulseAudio Loopback Extended** (`assets/brands/pulseaudio_loopback.png`): https://raw.githubusercontent.com/home-assistant/brands/2448af4760063a885f173080eb5381323b7ae9a4/core_integrations/pulseaudio_loopback/icon.png
 - **PWA Web-App Studio** (`assets/brands/pwa_app_studio.png`): https://github.com/seb5594/hass-pwa_app_studio-integration/releases/tag/2026.11.27.1 (pwa_app_studio.zip: brand/icon.png)
 - **Rockstar & Leonida Companion** (`assets/catalog.svg`): Original catalog fallback symbol; not a source project brand asset.
+- **TASSO Lost Pet Watch** (`assets/brands/lost_pet_watch.png`): https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.21 (lost_pet_watch.zip: brand/logo.png)
 - **Vacuum MapGuard** (`assets/brands/vacuum_mapguard.png`): https://github.com/seb5594/hass-vacuum_mapguard-integration/releases/tag/v1.1.8 (vacuum_mapguard.zip: brand/logo.png)
 - **YubiKey OTP MFA Authentication** (`assets/brands/yubikey_totp_mfa.png`): https://github.com/seb5594/hass-yubikey_totp_mfa_auth-integration/releases/tag/v1.1.0 (yubikey_totp_mfa.zip: brand/logo.png)

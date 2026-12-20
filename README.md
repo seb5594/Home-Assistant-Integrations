@@ -44,7 +44,6 @@ What does each integration do? The list below shows its version, Home Assistant 
 - <a href="#integration-escpos-printer"><strong>ESC/POS Thermal Printer</strong></a> · 2026.12.17.1 · HA ≥ 2026.5.0 · ➕ Custom repository · ⬇ 535
 - <a href="#integration-escpos-designer"><strong>ESC/POS Thermal Printer Designer</strong></a> · 2026.12.16 · HA ≥ 2024.12.0 · ✅ Marketplace listed · ⬇ 572
 - <a href="#integration-google-translator"><strong>Google Translator</strong></a> · 2026.11.26 · HA ≥ 2023.7.0 · ✅ Marketplace listed · ⬇ 615
-- <a href="#integration-lost-pet-watch"><strong>Lost Pet Watch</strong></a> · 2026.12.06.3 · HA ≥ 2021.10.0 · ➕ Custom repository · ⬇ 410
 - <a href="#integration-medication-monitoring"><strong>Medication Monitoring</strong></a> · 2026.11.20 · HA ≥ 2022.8.0 · ➕ Custom repository · ⬇ 734
 - <a href="#integration-ninebot-e-scooters"><strong>Ninebot E-Scooters</strong></a> · 2026.12.10.1 · HA ≥ 2023.2.0 · ✅ Marketplace listed · ⬇ 1,005
 - <a href="#integration-notification-engine-builder"><strong>Notification Engine Builder</strong></a> · 2026.12.12.1 · HA ≥ 2025.1.4 · ➕ Custom repository · ⬇ 129
@@ -52,6 +51,7 @@ What does each integration do? The list below shows its version, Home Assistant 
 - <a href="#integration-pulseaudio-loopback"><strong>PulseAudio Loopback Extended</strong></a> · v1.0.0 · HA ≥ 2022.4.0 · ➕ Custom repository · ⬇ 713
 - <a href="#integration-pwa-app-studio"><strong>PWA Web-App Studio</strong></a> · 2026.11.27.1 · HA ≥ 2021.12.0 · ✅ Marketplace listed · ⬇ 517
 - <a href="#integration-rockstar-companion"><strong>Rockstar &amp; Leonida Companion</strong></a> · v0.1.0 · HA ≥ 2026.11.0 · ➕ Custom repository · ⬇ 453
+- <a href="#integration-lost-pet-watch"><strong>TASSO Lost Pet Watch</strong></a> · 2026.12.21 · HA ≥ 2021.12.10 · ➕ Custom repository · ⬇ 410
 - <a href="#integration-vacuum-mapguard"><strong>Vacuum MapGuard</strong></a> · v1.1.8 · HA ≥ 2026.3.0 · ✅ Marketplace listed · ⬇ 765
 - <a href="#integration-yubikey-totp-mfa"><strong>YubiKey OTP MFA Authentication</strong></a> · v1.1.0 · HA ≥ 2021.11.5 · ➕ Custom repository · ⬇ 208
 
@@ -414,35 +414,6 @@ Use Google Translate from anywhere in Home Assistant: translate texts and struct
 
 ---
 
-<a name="integration-lost-pet-watch"></a>
-
-### <img src="assets/brands/lost_pet_watch.png" height="48" alt=""><br>Lost Pet Watch
-
-Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO e.V. and does not access private owner data.
-
-<p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-tasso_lost_pet_watch-integration&amp;category=integration"><strong>Open in HACS</strong></a> · 📖 <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/blob/0db3e4585627fd03d36a7a8ab403ea2cec7b0ccd/README.md">Documentation</a><br>
-  <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.3"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.06.3&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.06.3" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202021.10.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2021.10.0" height="26"><br>
-  <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/commit/0db3e4585627fd03d36a7a8ab403ea2cec7b0ccd/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-tasso_lost_pet_watch-integration/0db3e4585627fd03d36a7a8ab403ea2cec7b0ccd?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=4%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 4 passed" height="22"><br>
-  <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.3/lost_pet_watch.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-tasso_lost_pet_watch-integration/2026.12.06.3/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-tasso_lost_pet_watch-integration?label=issues" alt="issues" height="20"></a><br>
-  <strong>Custom repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases">Total downloads: 410</a><br>
-  📦 <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.06.3/lost_pet_watch.zip">Release package</a> · <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/blob/0db3e4585627fd03d36a7a8ab403ea2cec7b0ccd/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration">GitHub repository</a>
-</p>
-
-<details>
-<summary>Release and source details</summary>
-
-- Domain: `lost_pet_watch`
-- Published release: [2026.12.06.3](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.06.3)
-- Source: [`integrations/lost_pet_watch`](integrations/lost_pet_watch) (Git submodule)
-- Pinned commit: [`0db3e45`](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/commit/0db3e4585627fd03d36a7a8ab403ea2cec7b0ccd)
-
-</details>
-
-[⬆ Back to overview](#catalog-overview)
-
----
-
 <a name="integration-medication-monitoring"></a>
 
 ### <img src="assets/brands/medication_monitoring.png" height="48" alt=""><br>Medication Monitoring
@@ -639,6 +610,35 @@ Track your GTA VI progress and turn game activity into Home Assistant automation
 - Published release: [v0.1.0](https://github.com/seb5594/hass-gta6-integration/releases/tag/v0.1.0)
 - Source: [`integrations/rockstar_companion`](integrations/rockstar_companion) (Git submodule)
 - Pinned commit: [`f847011`](https://github.com/seb5594/hass-gta6-integration/commit/f847011148959560354e56068e6c5af80befa6d4)
+
+</details>
+
+[⬆ Back to overview](#catalog-overview)
+
+---
+
+<a name="integration-lost-pet-watch"></a>
+
+### <img src="assets/brands/lost_pet_watch.png" height="48" alt=""><br>TASSO Lost Pet Watch
+
+Find public missing-pet notices from **TASSO e.V.** near a chosen location. This independent community integration is not affiliated with TASSO e.V. and does not access private owner data.
+
+<p>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-tasso_lost_pet_watch-integration&amp;category=integration"><strong>Open in HACS</strong></a> · 📖 <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/blob/8ae50012ba74e9f6aa726e5f15b60a779d2100ba/README.md">Documentation</a><br>
+  <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.21"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.21&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.21" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202021.12.10&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2021.12.10" height="26"><br>
+  <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/commit/8ae50012ba74e9f6aa726e5f15b60a779d2100ba/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-tasso_lost_pet_watch-integration/8ae50012ba74e9f6aa726e5f15b60a779d2100ba?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=6%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 6 passed" height="22"><br>
+  <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.21/lost_pet_watch.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-tasso_lost_pet_watch-integration/2026.12.21/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-tasso_lost_pet_watch-integration?label=issues" alt="issues" height="20"></a><br>
+  <strong>Custom repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases">Total downloads: 410</a><br>
+  📦 <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/download/2026.12.21/lost_pet_watch.zip">Release package</a> · <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/blob/8ae50012ba74e9f6aa726e5f15b60a779d2100ba/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-tasso_lost_pet_watch-integration">GitHub repository</a>
+</p>
+
+<details>
+<summary>Release and source details</summary>
+
+- Domain: `lost_pet_watch`
+- Published release: [2026.12.21](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/releases/tag/2026.12.21)
+- Source: [`integrations/lost_pet_watch`](integrations/lost_pet_watch) (Git submodule)
+- Pinned commit: [`8ae5001`](https://github.com/seb5594/hass-tasso_lost_pet_watch-integration/commit/8ae50012ba74e9f6aa726e5f15b60a779d2100ba)
 
 </details>
 
