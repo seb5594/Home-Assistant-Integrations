@@ -375,28 +375,28 @@
   },
   {
     "repository": "seb5594/hass-medication_monitoring-integration",
-    "commit": "5abbdbff6e0c09d1473ff675a3056d02ee7db2fb",
+    "commit": "0a700485685cbd06bda440f3f9f8cfdde0f10366",
     "domain": "medication_monitoring",
     "name": "Medication Monitoring",
-    "version": "2026.11.20",
-    "release_tag": "2026.11.20",
-    "release_url": "https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.11.20",
-    "published_at": "2026-11-20T00:15:24Z",
-    "package_url": "https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.11.20/medication_monitoring.zip",
+    "version": "2026.12.21",
+    "release_tag": "2026.12.21",
+    "release_url": "https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.12.21",
+    "published_at": "2026-12-21T08:14:29Z",
+    "package_url": "https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.12.21/medication_monitoring.zip",
     "package": {
       "name": "medication_monitoring.zip",
-      "url": "https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.11.20/medication_monitoring.zip",
-      "sha256": "bc4afb1c95255a0f9daf1613cb336b0f8b48a34e2447c8150abf538b69ca38c1"
+      "url": "https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.12.21/medication_monitoring.zip",
+      "sha256": "af6bbd115ab1f686f1c2e4f2ed5b339a9cae51755a6ded9aa68054a5202ea323"
     },
     "homeassistant": "2022.8.0",
     "description": "Track scheduled and as-needed medication locally in Home Assistant with dose reminders and overdue alerts.",
     "readmes": {
       "en": {
-        "description": "Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no app required.",
+        "description": "Medication adherence for the whole household: every person gets their own medications, reminders that escalate as long as a dose stays open, and family members who are alerted when an important dose is late or missed — entirely local, no cloud, no extra app.",
         "path": "README.md"
       },
       "de": {
-        "description": "Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no app required.",
+        "description": "Medication adherence for the whole household: every person gets their own medications, reminders that escalate as long as a dose stays open, and family members who are alerted when an important dose is late or missed — entirely local, no cloud, no extra app.",
         "path": "README.md"
       }
     },
@@ -405,7 +405,7 @@
     "ci": "ci.yml",
     "tests": "15 passed",
     "logo": "assets/brands/medication_monitoring.png",
-    "logo_source": "https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.11.20 (medication_monitoring.zip: brand/icon.png)"
+    "logo_source": "https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.12.21 (medication_monitoring.zip: brand/icon.png)"
   },
   {
     "repository": "seb5594/hass-ninebot_e_scooters-integration",

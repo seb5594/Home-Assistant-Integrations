@@ -44,7 +44,7 @@ Was macht die Integration? Die Liste zeigt Version, Home-Assistant-Mindestversio
 - <a href="#integration-escpos-printer"><strong>ESC/POS Thermal Printer</strong></a> · 2026.12.17.1 · HA ≥ 2026.5.0 · ➕ Benutzerdefiniertes Repository · ⬇ 547
 - <a href="#integration-escpos-designer"><strong>ESC/POS Thermal Printer Designer</strong></a> · 2026.12.16 · HA ≥ 2024.12.0 · ✅ Im Marketplace gelistet · ⬇ 584
 - <a href="#integration-google-translator"><strong>Google Translator</strong></a> · 2026.11.26 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 627
-- <a href="#integration-medication-monitoring"><strong>Medication Monitoring</strong></a> · 2026.11.20 · HA ≥ 2022.8.0 · ➕ Benutzerdefiniertes Repository · ⬇ 746
+- <a href="#integration-medication-monitoring"><strong>Medication Monitoring</strong></a> · 2026.12.21 · HA ≥ 2022.8.0 · ➕ Benutzerdefiniertes Repository · ⬇ 746
 - <a href="#integration-ninebot-e-scooters"><strong>Ninebot E-Scooters</strong></a> · 2026.12.21 · HA ≥ 2023.2.0 · ✅ Im Marketplace gelistet · ⬇ 1.019
 - <a href="#integration-notification-engine-builder"><strong>Notification Engine Builder</strong></a> · 2026.12.12.1 · HA ≥ 2025.1.4 · ➕ Benutzerdefiniertes Repository · ⬇ 141
 - <a href="#integration-perdis-roster"><strong>PERDIS Duty Roster</strong></a> · 2026.12.16.8 · HA ≥ 2023.7.0 · ✅ Im Marketplace gelistet · ⬇ 669
@@ -417,24 +417,24 @@ Nutze Google Übersetzer überall in Home Assistant: Übersetze Texte und strukt
 
 ### <img src="assets/brands/medication_monitoring.png" height="48" alt=""><br>Medication Monitoring
 
-Track medications, scheduled doses, streaks, and overdue alerts — entirely local, no cloud, no app required.
+Medication adherence for the whole household: every person gets their own medications, reminders that escalate as long as a dose stays open, and family members who are alerted when an important dose is late or missed — entirely local, no cloud, no extra app.
 
 <p>
-  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-medication_monitoring-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-medication_monitoring-integration/blob/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/README.md">Englische Dokumentation</a><br>
-  <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.11.20"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.11.20&amp;color=1877A5&amp;style=flat" alt="Version: 2026.11.20" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202022.8.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2022.8.0" height="26"><br>
-  <a href="https://github.com/seb5594/hass-medication_monitoring-integration/commit/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-medication_monitoring-integration/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=15%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 15 bestanden" height="22"><br>
-  <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.11.20/medication_monitoring.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-medication_monitoring-integration/2026.11.20/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-medication_monitoring-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-medication_monitoring-integration?label=Issues" alt="Issues" height="20"></a><br>
+  📲 <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=seb5594&amp;repository=hass-medication_monitoring-integration&amp;category=integration"><strong>In HACS öffnen</strong></a> · 📖 <a href="https://github.com/seb5594/hass-medication_monitoring-integration/blob/0a700485685cbd06bda440f3f9f8cfdde0f10366/README.md">Englische Dokumentation</a><br>
+  <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.12.21"><img src="https://img.shields.io/static/v1?label=Version&amp;message=2026.12.21&amp;color=1877A5&amp;style=flat" alt="Version: 2026.12.21" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202022.8.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2022.8.0" height="26"><br>
+  <a href="https://github.com/seb5594/hass-medication_monitoring-integration/commit/0a700485685cbd06bda440f3f9f8cfdde0f10366/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-medication_monitoring-integration/0a700485685cbd06bda440f3f9f8cfdde0f10366?label=Release-Pr%C3%BCfungen" alt="Release-Prüfungen" height="22"></a> <img src="https://img.shields.io/static/v1?label=Tests&amp;message=15%20bestanden&amp;color=2F855A&amp;style=flat" alt="Tests: 15 bestanden" height="22"><br>
+  <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.12.21/medication_monitoring.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-medication_monitoring-integration/2026.12.21/total?label=Downloads" alt="Downloads" height="20"></a> <a href="https://github.com/seb5594/hass-medication_monitoring-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-medication_monitoring-integration?label=Issues" alt="Issues" height="20"></a><br>
   <strong>Benutzerdefiniertes Repository</strong> · ⬇ <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases">Downloads gesamt: 746</a><br>
-  📦 <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.11.20/medication_monitoring.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-medication_monitoring-integration/blob/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-medication_monitoring-integration">GitHub-Repository</a>
+  📦 <a href="https://github.com/seb5594/hass-medication_monitoring-integration/releases/download/2026.12.21/medication_monitoring.zip">Release-Paket</a> · <a href="https://github.com/seb5594/hass-medication_monitoring-integration/blob/0a700485685cbd06bda440f3f9f8cfdde0f10366/CHANGELOG.md">Änderungen</a> · <a href="https://github.com/seb5594/hass-medication_monitoring-integration">GitHub-Repository</a>
 </p>
 
 <details>
 <summary>Release- und Quellcodedetails</summary>
 
 - Domain: `medication_monitoring`
-- Veröffentlichter Release: [2026.11.20](https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.11.20)
+- Veröffentlichter Release: [2026.12.21](https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.12.21)
 - Quellcode: [`integrations/medication_monitoring`](integrations/medication_monitoring) (Git-Submodul)
-- Fixierter Commit: [`5abbdbf`](https://github.com/seb5594/hass-medication_monitoring-integration/commit/5abbdbff6e0c09d1473ff675a3056d02ee7db2fb)
+- Fixierter Commit: [`0a70048`](https://github.com/seb5594/hass-medication_monitoring-integration/commit/0a700485685cbd06bda440f3f9f8cfdde0f10366)
 
 </details>
 
