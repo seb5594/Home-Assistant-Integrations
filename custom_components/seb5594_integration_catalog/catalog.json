@@ -409,21 +409,21 @@
   },
   {
     "repository": "seb5594/hass-ninebot_e_scooters-integration",
-    "commit": "cdc29e92dc855e14555f08df1711d0b5e9e18113",
+    "commit": "805005735f248c87e227977bb08c8b314aba6304",
     "domain": "ninebot_e_scooters",
     "name": "Ninebot E-Scooters",
-    "version": "2026.12.10.1",
-    "release_tag": "2026.12.10.1",
-    "release_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10.1",
-    "published_at": "2026-12-10T15:05:26Z",
-    "package_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.10.1/ninebot_e_scooters.zip",
+    "version": "2026.12.21",
+    "release_tag": "2026.12.21",
+    "release_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.21",
+    "published_at": "2026-12-21T08:11:22Z",
+    "package_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.21/ninebot_e_scooters.zip",
     "package": {
       "name": "ninebot_e_scooters.zip",
-      "url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.10.1/ninebot_e_scooters.zip",
-      "sha256": "65888fe9e1a66b69e722e63fabe26c509d3af508aded71705d7ce1232f17c36c"
+      "url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.21/ninebot_e_scooters.zip",
+      "sha256": "127488eb94813b8224e4b36e4e54a52fba9b7d468288cb98f7ce55e2c3704c08"
     },
     "homeassistant": "2023.2.0",
-    "description": "Monitor Xiaomi and Ninebot electric scooters over Bluetooth Low Energy in Home Assistant. Tested on the Xiaomi Mi Scooter 1S.",
+    "description": "Monitor Xiaomi and Ninebot electric scooters over Bluetooth Low Energy in Home Assistant. Tested on the Xiaomi Mi Scooter 1S / Pro2 and Ninebot E2 Pro.",
     "readmes": {
       "en": {
         "description": "Local Home Assistant integration for Ninebot/Segway e-scooters and compatible Xiaomi models. No cloud account required.",
@@ -437,9 +437,9 @@
     "teasers": {},
     "changelog": "CHANGELOG.md",
     "ci": "ci.yml",
-    "tests": "328 passed",
+    "tests": "427 passed",
     "logo": "assets/brands/ninebot_e_scooters.png",
-    "logo_source": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.10.1 (ninebot_e_scooters.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.21 (ninebot_e_scooters.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-notification_engine_builder-integration",
