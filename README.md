@@ -27,14 +27,14 @@ Welcome to my collection of Home Assistant integrations! 🏠 From little helper
 
 ## At a glance
 
-🧩 **21 integrations** · ✅ **13 / 21 Marketplace** · ⬇ **Total downloads: 11,903**
+🧩 **21 integrations** · ✅ **13 / 21 Marketplace** · ⬇ **Total downloads: 11,909**
 
 [Official HACS / Marketplace catalog](https://github.com/hacs/default/blob/3e4c4befbd89cecebc5423df95922f0deafc9871/integration). Downloads count release asset downloads across all published GitHub releases, including pre-releases. GitHub-generated source archives are excluded. Repeat downloads count again, so these figures do not measure unique users or active installations. Data checked on 2026-12-21 (UTC), refreshed by the hourly catalog sync.
 
 What does each integration do? The list below shows its version, Home Assistant minimum, Marketplace status and downloads. Tap a project name to open its details.
 
-- <a href="#integration-action-eu-discounter"><strong>Action.com (European Non-Food-Discounter)</strong></a> · 2026.12.17.1 · HA ≥ 2023.12.0 · ✅ Marketplace listed · ⬇ 339
-- <a href="#integration-car-tires-season"><strong>Car Tires Season</strong></a> · 2026.11.19 · HA ≥ 2022.8.0 · ✅ Marketplace listed · ⬇ 611
+- <a href="#integration-action-eu-discounter"><strong>Action.com (European Non-Food-Discounter)</strong></a> · 2026.12.17.1 · HA ≥ 2023.12.0 · ✅ Marketplace listed · ⬇ 342
+- <a href="#integration-car-tires-season"><strong>Car Tires Season</strong></a> · 2026.11.19 · HA ≥ 2022.8.0 · ✅ Marketplace listed · ⬇ 614
 - <a href="#integration-ubpet-cat-litter-hub"><strong>Cat Litter Hub – UPET / UBPet / AIRROBO / Robotail / Meowant</strong></a> · 2026.12.17 · HA ≥ 2023.6.0 · ✅ Marketplace listed · ⬇ 878
 - <a href="#integration-cigarette-vending-finder"><strong>Cigarette Vending Finder</strong></a> · 2026.11.28.2 · HA ≥ 2021.11.5 · ✅ Marketplace listed · ⬇ 512
 - <a href="#integration-config-entry-panel"><strong>Config Entry Panel</strong></a> · 2026.11.26.3 · HA ≥ 2024.7.0 · ✅ Marketplace listed · ⬇ 429
@@ -106,7 +106,7 @@ Logos come from the source projects; PulseAudio uses its asset from Home Assista
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/tag/2026.12.17.1"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.12.17.1&amp;color=1877A5&amp;style=flat" alt="release: 2026.12.17.1" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202023.12.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2023.12.0" height="26"><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/commit/b64de65bbcc76c7bb4c7d09b393735f24e9d2891/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-action_eu_discounter-integration/b64de65bbcc76c7bb4c7d09b393735f24e9d2891?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=157%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 157 passed" height="22"><br>
   <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.17.1/action_eu_discounter.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-action_eu_discounter-integration/2026.12.17.1/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-action_eu_discounter-integration?label=issues" alt="issues" height="20"></a><br>
-  <strong>Marketplace listed</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Total downloads: 339</a><br>
+  <strong>Marketplace listed</strong> · ⬇ <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases">Total downloads: 342</a><br>
   📦 <a href="https://github.com/seb5594/hass-action_eu_discounter-integration/releases/download/2026.12.17.1/action_eu_discounter.zip">Release package</a> · <a href="https://github.com/seb5594/hass-action_eu_discounter-integration">GitHub repository</a>
 </p>
 
@@ -135,7 +135,7 @@ Tells you when it is time to switch between summer and winter tires. The integra
   <a href="https://github.com/seb5594/hass-car_tires_season-integration/releases/tag/2026.11.19"><img src="https://img.shields.io/static/v1?label=release&amp;message=2026.11.19&amp;color=1877A5&amp;style=flat" alt="release: 2026.11.19" height="26"></a> <img src="https://img.shields.io/static/v1?label=Home%20Assistant&amp;message=%E2%89%A5%202022.8.0&amp;color=1877A5&amp;style=flat" alt="Home Assistant: ≥ 2022.8.0" height="26"><br>
   <a href="https://github.com/seb5594/hass-car_tires_season-integration/commit/8c52ca0792bb35ae622b3b28618a310e8519f142/checks"><img src="https://img.shields.io/github/check-runs/seb5594/hass-car_tires_season-integration/8c52ca0792bb35ae622b3b28618a310e8519f142?label=release%20checks" alt="release checks" height="22"></a> <img src="https://img.shields.io/static/v1?label=tests&amp;message=60%20passed&amp;color=2F855A&amp;style=flat" alt="tests: 60 passed" height="22"><br>
   <a href="https://github.com/seb5594/hass-car_tires_season-integration/releases/download/2026.11.19/car_tires_season.zip"><img src="https://img.shields.io/github/downloads/seb5594/hass-car_tires_season-integration/2026.11.19/total?label=downloads" alt="downloads" height="20"></a> <a href="https://github.com/seb5594/hass-car_tires_season-integration/issues"><img src="https://img.shields.io/github/issues/seb5594/hass-car_tires_season-integration?label=issues" alt="issues" height="20"></a><br>
-  <strong>Marketplace listed</strong> · ⬇ <a href="https://github.com/seb5594/hass-car_tires_season-integration/releases">Total downloads: 611</a><br>
+  <strong>Marketplace listed</strong> · ⬇ <a href="https://github.com/seb5594/hass-car_tires_season-integration/releases">Total downloads: 614</a><br>
   📦 <a href="https://github.com/seb5594/hass-car_tires_season-integration/releases/download/2026.11.19/car_tires_season.zip">Release package</a> · <a href="https://github.com/seb5594/hass-car_tires_season-integration/blob/8c52ca0792bb35ae622b3b28618a310e8519f142/CHANGELOG.md">Changelog</a> · <a href="https://github.com/seb5594/hass-car_tires_season-integration">GitHub repository</a>
 </p>
 

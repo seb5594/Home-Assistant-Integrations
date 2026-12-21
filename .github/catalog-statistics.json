@@ -4,11 +4,11 @@
   "repositories": {
     "seb5594/hass-action_eu_discounter-integration": {
       "marketplace": true,
-      "downloads": 339
+      "downloads": 342
     },
     "seb5594/hass-car_tires_season-integration": {
       "marketplace": true,
-      "downloads": 611
+      "downloads": 614
     },
     "seb5594/hass-ubpet_cat_litter_hub-integration": {
       "marketplace": true,
