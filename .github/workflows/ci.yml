@@ -59,4 +59,8 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: pip install pytest-homeassistant-custom-component==${{ matrix.test-plugin }} zeroconf==${{ matrix.zeroconf }}
+      # The test plugin leaves the Bluetooth packages open, and its fixtures break with newer ones than Core pins.
+      - run: |
+          core=$(python -c 'from homeassistant import __path__ as core; print(core[0])')
+          pip install habluetooth --constraint "$core/package_constraints.txt"
       - run: pytest -q tests_ha
