@@ -409,18 +409,18 @@
   },
   {
     "repository": "seb5594/hass-ninebot_e_scooters-integration",
-    "commit": "805005735f248c87e227977bb08c8b314aba6304",
+    "commit": "b54705513b3869f59494f783483173912f42161f",
     "domain": "ninebot_e_scooters",
     "name": "Ninebot E-Scooters",
-    "version": "2026.12.21",
-    "release_tag": "2026.12.21",
-    "release_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.21",
-    "published_at": "2026-12-21T08:11:22Z",
-    "package_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.21/ninebot_e_scooters.zip",
+    "version": "2026.12.23",
+    "release_tag": "2026.12.23",
+    "release_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.23",
+    "published_at": "2026-12-23T00:43:51Z",
+    "package_url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.23/ninebot_e_scooters.zip",
     "package": {
       "name": "ninebot_e_scooters.zip",
-      "url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.21/ninebot_e_scooters.zip",
-      "sha256": "127488eb94813b8224e4b36e4e54a52fba9b7d468288cb98f7ce55e2c3704c08"
+      "url": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/download/2026.12.23/ninebot_e_scooters.zip",
+      "sha256": "d1b304dec3b65f25f4c0ede836e833b10274b588895c5ddc9be413478fbc3b50"
     },
     "homeassistant": "2023.2.0",
     "description": "Monitor Xiaomi and Ninebot electric scooters over Bluetooth Low Energy in Home Assistant. Tested on the Xiaomi Mi Scooter 1S / Pro2 and Ninebot E2 Pro.",
@@ -439,7 +439,7 @@
     "ci": "ci.yml",
     "tests": "427 passed",
     "logo": "assets/brands/ninebot_e_scooters.png",
-    "logo_source": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.21 (ninebot_e_scooters.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.23 (ninebot_e_scooters.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-notification_engine_builder-integration",

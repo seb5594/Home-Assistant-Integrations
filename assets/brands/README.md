@@ -14,7 +14,7 @@ Source graphics retain their original rights and licenses.
 - **ESC/POS Thermal Printer Designer** (`assets/brands/escpos_designer.png`): https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/tag/2026.12.16 (escpos_designer.zip: brand/logo.png)
 - **Google Translator** (`assets/brands/google_translator.png`): https://github.com/seb5594/hass-google_translator-integration/releases/tag/2026.11.26 (google_translator.zip: brand/icon.png)
 - **Medication Monitoring** (`assets/brands/medication_monitoring.png`): https://github.com/seb5594/hass-medication_monitoring-integration/releases/tag/2026.12.21 (medication_monitoring.zip: brand/icon.png)
-- **Ninebot E-Scooters** (`assets/brands/ninebot_e_scooters.png`): https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.21 (ninebot_e_scooters.zip: brand/logo.png)
+- **Ninebot E-Scooters** (`assets/brands/ninebot_e_scooters.png`): https://github.com/seb5594/hass-ninebot_e_scooters-integration/releases/tag/2026.12.23 (ninebot_e_scooters.zip: brand/logo.png)
 - **Notification Engine Builder** (`assets/brands/notification_engine_builder.png`): https://github.com/seb5594/hass-notification_engine_builder-integration/releases/tag/2026.12.12.1 (notification_engine_builder.zip: brand/logo.png)
 - **PERDIS Duty Roster** (`assets/brands/perdis_roster.png`): https://github.com/seb5594/hass-perdis_roster-integration/releases/tag/2026.12.16.8 (perdis_roster.zip: brand/logo.png)
 - **PulseAudio Loopback Extended** (`assets/brands/pulseaudio_loopback.png`): https://raw.githubusercontent.com/home-assistant/brands/2448af4760063a885f173080eb5381323b7ae9a4/core_integrations/pulseaudio_loopback/icon.png
