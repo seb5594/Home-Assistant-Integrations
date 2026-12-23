@@ -27,11 +27,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
+      # Reuse the shared engine instead of duplicating workflow code in every project.
       - uses: actions/checkout@v7
         with:
           repository: seb5594/hass-workflows
           ref: main
-          token: ${{ secrets.ORCHESTRATION_PAT }}
+          token: ${{ secrets.ORCHESTRATION_PAT || github.token }}
           path: .engine
           persist-credentials: false
       - uses: ./.engine/.actions/catalog-release
