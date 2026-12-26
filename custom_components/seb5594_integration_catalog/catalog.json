@@ -239,18 +239,18 @@
   },
   {
     "repository": "seb5594/hass-deepl_translator-integration",
-    "commit": "2a39e2aaa061d432a8ff7fa9df2a88d39e5e7109",
+    "commit": "08038d12cb321ade12b44c7adce53874133511f5",
     "domain": "deepl_translator",
     "name": "DeepL Translator",
-    "version": "2026.11.20",
-    "release_tag": "2026.11.20",
-    "release_url": "https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.11.20",
-    "published_at": "2026-11-20T00:38:57Z",
-    "package_url": "https://github.com/seb5594/hass-deepl_translator-integration/releases/download/2026.11.20/deepl_translator.zip",
+    "version": "2026.12.26",
+    "release_tag": "2026.12.26",
+    "release_url": "https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.12.26",
+    "published_at": "2026-12-26T12:55:02Z",
+    "package_url": "https://github.com/seb5594/hass-deepl_translator-integration/releases/download/2026.12.26/deepl_translator.zip",
     "package": {
       "name": "deepl_translator.zip",
-      "url": "https://github.com/seb5594/hass-deepl_translator-integration/releases/download/2026.11.20/deepl_translator.zip",
-      "sha256": "696f97bda83720527435ee53df169cf365fe6c44a3d37ee8c9933ab295d29389"
+      "url": "https://github.com/seb5594/hass-deepl_translator-integration/releases/download/2026.12.26/deepl_translator.zip",
+      "sha256": "66809f1112a41c07fd6faf96601f5f3d855cc8089b0e4c260bd27da321da4a89"
     },
     "homeassistant": "2023.7.0",
     "description": "Translate text and structured files in Home Assistant via the DeepL API or MCP and track your remaining character quota.",
@@ -269,7 +269,7 @@
     "ci": "ci.yml",
     "tests": "40 passed",
     "logo": "assets/brands/deepl_translator.png",
-    "logo_source": "https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.11.20 (deepl_translator.zip: brand/logo.png)"
+    "logo_source": "https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.12.26 (deepl_translator.zip: brand/logo.png)"
   },
   {
     "repository": "seb5594/hass-escpos-thermal-printer-integration",

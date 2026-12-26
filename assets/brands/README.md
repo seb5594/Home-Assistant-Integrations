@@ -9,7 +9,7 @@ Source graphics retain their original rights and licenses.
 - **Config Entry Panel** (`assets/brands/config_entry_panel.png`): https://github.com/seb5594/hass-config_entry_panel-integration/releases/tag/2026.11.26.3 (config_entry_panel.zip: brand/logo.png)
 - **Custom Integration Translator** (`assets/brands/custom_integration_translator.png`): https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.26 (custom_integration_translator.zip: brand/icon.png)
 - **Dashboard Sound** (`assets/brands/dashboard_sound.png`): https://github.com/seb5594/hass-lovelace_dashboard_sound-integration/releases/tag/2026.12.15.2 (dashboard_sound.zip: icon.png)
-- **DeepL Translator** (`assets/brands/deepl_translator.png`): https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.11.20 (deepl_translator.zip: brand/logo.png)
+- **DeepL Translator** (`assets/brands/deepl_translator.png`): https://github.com/seb5594/hass-deepl_translator-integration/releases/tag/2026.12.26 (deepl_translator.zip: brand/logo.png)
 - **ESC/POS Thermal Printer** (`assets/brands/escpos_printer.png`): https://github.com/seb5594/hass-escpos-thermal-printer-integration/releases/tag/2026.12.17.1 (escpos_printer.zip: brand/logo.png)
 - **ESC/POS Thermal Printer Designer** (`assets/brands/escpos_designer.png`): https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration/releases/tag/2026.12.16 (escpos_designer.zip: brand/logo.png)
 - **Google Translator** (`assets/brands/google_translator.png`): https://github.com/seb5594/hass-google_translator-integration/releases/tag/2026.11.26 (google_translator.zip: brand/icon.png)
