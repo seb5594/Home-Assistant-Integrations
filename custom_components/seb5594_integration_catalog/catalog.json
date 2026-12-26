@@ -171,18 +171,18 @@
   },
   {
     "repository": "seb5594/hass-custom_integrations_translator-integration",
-    "commit": "5d07e4d593e19d874ee79d2747c14078dfdd7c1f",
+    "commit": "20b065a2de769eab1242ddcc83557ee1d5cb2453",
     "domain": "custom_integration_translator",
     "name": "Custom Integration Translator",
-    "version": "2026.12.12.1",
-    "release_tag": "v2026.12.12.1",
-    "release_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/v2026.12.12.1",
-    "published_at": "2026-12-12T15:26:50Z",
-    "package_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/v2026.12.12.1/custom_integration_translator.zip",
+    "version": "2026.12.26",
+    "release_tag": "2026.12.26",
+    "release_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.26",
+    "published_at": "2026-12-26T10:23:00Z",
+    "package_url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.12.26/custom_integration_translator.zip",
     "package": {
       "name": "custom_integration_translator.zip",
-      "url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/v2026.12.12.1/custom_integration_translator.zip",
-      "sha256": "737e236042cc101a47e65458e38b28ee3b4fdad79f60c0985da91d6bc3721e29"
+      "url": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/download/2026.12.26/custom_integration_translator.zip",
+      "sha256": "6b36fd8ec01d61b9023d12f03159ee327cd1716b45a60173fa68b7ed8d904a10"
     },
     "homeassistant": "2023.7.0",
     "description": "Translate custom integrations inside Home Assistant, compare source and target phrases and fill missing translations.",
@@ -201,7 +201,7 @@
     "ci": "ci.yml",
     "tests": "14 passed",
     "logo": "assets/brands/custom_integration_translator.png",
-    "logo_source": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/v2026.12.12.1 (custom_integration_translator.zip: brand/icon.png)"
+    "logo_source": "https://github.com/seb5594/hass-custom_integrations_translator-integration/releases/tag/2026.12.26 (custom_integration_translator.zip: brand/icon.png)"
   },
   {
     "repository": "seb5594/hass-lovelace_dashboard_sound-integration",
