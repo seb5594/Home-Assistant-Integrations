@@ -29,7 +29,7 @@ Welcome to my collection of Home Assistant integrations! 🏠 From little helper
 
 🧩 **21 integrations** · ✅ **13 / 21 Marketplace** · ⬇ **Total downloads: 13,332**
 
-[Official HACS / Marketplace catalog](https://github.com/hacs/default/blob/727b240254984b99e6221d8fc03214dd9a618759/integration). Downloads count release asset downloads across all published GitHub releases, including pre-releases. GitHub-generated source archives are excluded. Repeat downloads count again, so these figures do not measure unique users or active installations. Data checked on 2026-12-28 (UTC), refreshed by the hourly catalog sync.
+[Official HACS / Marketplace catalog](https://github.com/hacs/default/blob/f63997b9ae0491c25a146dbaaef8d814c535fc00/integration). Downloads count release asset downloads across all published GitHub releases, including pre-releases. GitHub-generated source archives are excluded. Repeat downloads count again, so these figures do not measure unique users or active installations. Data checked on 2026-12-28 (UTC), refreshed by the hourly catalog sync.
 
 What does each integration do? The list below shows its version, Home Assistant minimum, Marketplace status and downloads. Tap a project name to open its details.
 
