@@ -37,7 +37,8 @@ REPO_PATTERN = re.compile(r"^(hass-.+-integration|Home-Assistant-.+-Integration)
 BRAND_SOURCES = {
     "pulseaudio_loopback": (
         "https://raw.githubusercontent.com/home-assistant/brands/"
-        "2448af4760063a885f173080eb5381323b7ae9a4/core_integrations/pulseaudio_loopback/icon.png"
+        "2448af4760063a885f173080eb5381323b7ae9a4/core_integrations/pulseaudio_loopback/icon.png",
+        "b17453753709c20916a314c46dca076e3dc8e4440602f21e4823bcff18e26aaa",
     ),
 }
 
@@ -284,6 +285,13 @@ def inspect_repository(repo):
         "logo": "assets/catalog.svg",
         "logo_source": "Original catalog fallback symbol; not a source project brand asset.",
     }
+    apply_logo(item, package_files, package_prefix, filename)
+    return item
+
+
+def apply_logo(item, package_files, package_prefix, filename):
+    """Prefer packaged branding; reuse a fallback only if its pinned digest matches."""
+    domain = item["domain"]
     for logo in ("brand/logo.png", "brand/icon.png", "logo.png", "icon.png"):
         if package_prefix + logo in package_files:
             asset = f"assets/brands/{domain}.png"
@@ -291,13 +299,19 @@ def inspect_repository(repo):
             (ROOT / asset).write_bytes(package_files[package_prefix + logo])
             item["logo"] = asset
             item["logo_source"] = f"{item['release_url']} ({filename}: {logo})"
-            break
+            return
     if item["logo"] == "assets/catalog.svg" and domain in BRAND_SOURCES:
+        url, digest = BRAND_SOURCES[domain]
         asset = f"assets/brands/{domain}.png"
-        (ROOT / asset).write_bytes(fetch(BRAND_SOURCES[domain]))
+        path = ROOT / asset
+        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            data = fetch(url)
+            if hashlib.sha256(data).hexdigest() != digest:
+                raise ValueError(f"{domain}: pinned brand digest mismatch")
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
         item["logo"] = asset
-        item["logo_source"] = BRAND_SOURCES[domain]
-    return item
+        item["logo_source"] = url
 
 
 def read_package(data):

@@ -1,10 +1,15 @@
 """Validate the checked-in public catalog and its presentation."""
 
+import hashlib
 import html
 import json
 import re
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+
+from scripts import sync_catalog
 
 from scripts.sync_catalog import (
     TEASERS,
@@ -150,3 +155,93 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(item["release_tag"].removeprefix("v"), item["version"])
             self.assertIn(f"/releases/download/{item['release_tag']}/", item["package_url"])
             self.assertRegex(item["package"]["sha256"], r"^[a-f0-9]{64}$")
+
+
+class BrandLogoTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        self.domain = "test_brand"
+        self.data = b"immutable upstream brand bytes"
+        self.url = "https://example.invalid/pinned/icon.png"
+        self.asset = f"assets/brands/{self.domain}.png"
+        self.path = self.root / self.asset
+        self.item = {
+            "domain": self.domain,
+            "release_url": "https://example.invalid/release",
+            "logo": "assets/catalog.svg",
+            "logo_source": "fallback",
+        }
+        digest = hashlib.sha256(self.data).hexdigest()
+        for replacement in (patch.object(sync_catalog, "ROOT", self.root),
+                            patch.object(sync_catalog, "BRAND_SOURCES", {self.domain: (self.url, digest)})):
+            replacement.start()
+            self.addCleanup(replacement.stop)
+
+    def apply_logo(self, package_files=None):
+        sync_catalog.apply_logo(self.item, package_files or {}, "component/", "integration.zip")
+
+    def write_local(self, data):
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_bytes(data)
+
+    def test_pinned_local_file_is_reused_without_network(self):
+        self.write_local(self.data)
+        with patch.object(sync_catalog, "fetch", side_effect=AssertionError("unexpected network")) as fetch:
+            self.apply_logo()
+        fetch.assert_not_called()
+        self.assertEqual(self.path.read_bytes(), self.data)
+        self.assertEqual(self.item["logo"], self.asset)
+        self.assertEqual(self.item["logo_source"], self.url)
+
+    def test_missing_and_changed_local_file_use_verified_download(self):
+        for before in (None, b"wrong bytes"):
+            with self.subTest(before=before):
+                if before is None:
+                    self.path.unlink(missing_ok=True)
+                else:
+                    self.write_local(before)
+                self.item["logo"] = "assets/catalog.svg"
+                with patch.object(sync_catalog, "fetch", return_value=self.data) as fetch:
+                    self.apply_logo()
+                fetch.assert_called_once_with(self.url)
+                self.assertEqual(self.path.read_bytes(), self.data)
+                self.assertEqual(self.item["logo_source"], self.url)
+
+    def test_invalid_fetch_does_not_replace_file_or_publish_metadata(self):
+        self.write_local(b"previous bytes")
+        with patch.object(sync_catalog, "fetch", return_value=b"wrong download"):
+            with self.assertRaisesRegex(ValueError, "pinned brand digest mismatch"):
+                self.apply_logo()
+        self.assertEqual(self.path.read_bytes(), b"previous bytes")
+        self.assertEqual(self.item["logo"], "assets/catalog.svg")
+        self.assertEqual(self.item["logo_source"], "fallback")
+
+    def test_unavailable_source_does_not_replace_file(self):
+        self.write_local(b"previous bytes")
+        with patch.object(sync_catalog, "fetch", side_effect=OSError("unavailable")):
+            with self.assertRaisesRegex(OSError, "unavailable"):
+                self.apply_logo()
+        self.assertEqual(self.path.read_bytes(), b"previous bytes")
+        self.assertEqual(self.item["logo"], "assets/catalog.svg")
+
+    def test_packaged_logo_takes_precedence_over_verified_local_fallback(self):
+        self.write_local(self.data)
+        package = {"component/brand/logo.png": b"packaged logo",
+                   "component/brand/icon.png": b"packaged icon"}
+        with patch.object(sync_catalog, "fetch", side_effect=AssertionError("unexpected network")) as fetch:
+            self.apply_logo(package)
+        fetch.assert_not_called()
+        self.assertEqual(self.path.read_bytes(), b"packaged logo")
+        self.assertEqual(self.item["logo"], self.asset)
+        self.assertEqual(self.item["logo_source"],
+                         "https://example.invalid/release (integration.zip: brand/logo.png)")
+
+    def test_unmapped_domain_keeps_generic_fallback(self):
+        self.item["domain"] = "other"
+        with patch.object(sync_catalog, "fetch", side_effect=AssertionError("unexpected network")) as fetch:
+            self.apply_logo()
+        fetch.assert_not_called()
+        self.assertEqual(self.item["logo"], "assets/catalog.svg")
+        self.assertFalse(self.path.exists())
