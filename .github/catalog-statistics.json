@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "catalog_commit": "5f793489265b0d2576d55797dcb7deb601df93dc",
+  "catalog_commit": "861b94315acc4741b9730475f40aafa04e99b9c3",
   "repositories": {
     "seb5594/hass-action_eu_discounter-integration": {
       "marketplace": true,
